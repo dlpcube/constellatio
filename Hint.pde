@@ -53,6 +53,6 @@ class Hint {
     }
 
     boolean matches(String input) {
-        return input.trin().replaceAll("\\s+", " ").equalsIgnoreCase(answer);
+        return input.trim().replaceAll("\\s+", " ").equalsIgnoreCase(answer);
     }
 }
