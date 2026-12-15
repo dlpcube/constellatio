@@ -13,9 +13,12 @@ abstract class Phase {
     abstract int hintCost(int k); // cost of the k-th hint
     void onHint(int level) {}
 
+    int hintsUsed = 0;
+
     void requestHint() {
         if (hintLevel >= maxHints) return;
         hintLevel++;
+        hintsUsed++;
         penalty += hintCost(hintLevel);
         onHint(hintLevel);
     }

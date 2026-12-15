@@ -1,6 +1,10 @@
 class Constellation {
     String name, season;
     boolean isBonus = false;
+    
+    String title = "";
+    String nycText = "";
+    ArrayList<String> info = new ArrayList<String>();
     ArrayList<Star> stars = new ArrayList<Star>();
     ArrayList<Link> links = new ArrayList<Link>();
     ArrayList<Star> quizStars = new ArrayList<Star>();

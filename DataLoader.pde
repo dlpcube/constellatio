@@ -1,15 +1,24 @@
-// DataLoader.pde — reads data/constellations.json and turns it into Constellation objects (built by build_constellations.py)
+// DataLoader.pde — reads data/constellations.json and turns it into Constellation objects
+// Caluclated by python file using 
 // Does not calculate the links between stars; 
 class DataLoader {
 
   ArrayList<Constellation> loadAll(String file) {
     ArrayList<Constellation> list = new ArrayList<Constellation>();
     JSONArray arr = loadJSONObject(file).getJSONArray("constellations");
+    JSONObject infoFile = loadJSONObject("info.json"); // where the paragaph text lives
 
     for (int i = 0; i < arr.size(); i++) {
+
+      // creating JSON object
       JSONObject o = arr.getJSONObject(i);
       Constellation c = new Constellation(o.getString("name"), o.getString("season"));
+      JSONArray paras = infoFile.getJSONArray(c.name);
+      if (paras != null) for (int k = 0; k < paras.size(); k++) c.info.add(paras.getString(k));
       c.isBonus = o.getBoolean("bonus");
+
+      c.title   = o.getString("title", "");
+      c.nycText = o.getJSONObject("nyc").getString("text", "");
 
       // figure stars
       JSONArray stars = o.getJSONArray("stars");

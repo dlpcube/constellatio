@@ -1,4892 +1,4579 @@
 {
- "canvas": [
-  1200,
-  800
- ],
- "play_height": 620,
- "sources": [
-  "HYG Database v4.1 (astronexus, CC BY-SA 4.0)",
-  "Stellarium modern sky culture (GPL-2.0)"
- ],
- "constellations": [
-  {
-   "abbr": "UMa",
-   "name": "Ursa Major",
-   "season": "Year-round",
-   "bonus": false,
-   "center": {
-    "ra_hours": 10.8405,
-    "dec_deg": 54.9056
-   },
-   "scale_px_per_deg": 21.17,
-   "field_mag_limit": 5.28,
-   "stars": [
+  "canvas": [1200, 800],
+  "play_height": 620,
+  "sources": [
+    "HYG Database v4.1 (astronexus, CC BY-SA 4.0)",
+    "Stellarium modern sky culture (GPL-2.0)"
+  ],
+  "constellations": [
     {
-     "name": "Alkaid",
-     "hip": 67301,
-     "x": 90.0,
-     "y": 205.8,
-     "mag": 1.85,
-     "color": "#dce7ff"
+      "abbr": "UMa",
+      "name": "Ursa Major",
+      "season": "Year-round",
+      "bonus": false,
+      "center": {
+        "ra_hours": 10.8405,
+        "dec_deg": 54.9056
+      },
+      "scale_px_per_deg": 21.17,
+      "field_mag_limit": 5.28,
+      "title": "The Great Bear",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 17.4,
+        "az_deg": 30.7,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look northeast, low in the sky. Never sets in New York."
+      },
+      "stars": [
+        {
+          "name": "Alkaid",
+          "hip": 67301,
+          "x": 90.0,
+          "y": 205.8,
+          "mag": 1.85,
+          "color": "#dce7ff"
+        },
+        {
+          "name": "Mizar",
+          "hip": 65378,
+          "x": 245.2,
+          "y": 146.4,
+          "mag": 2.23,
+          "color": "#e3ebff"
+        },
+        {
+          "name": "Alioth",
+          "hip": 62956,
+          "x": 345.7,
+          "y": 173.5,
+          "mag": 1.76,
+          "color": "#e0e9ff"
+        },
+        {
+          "name": "Megrez",
+          "hip": 59774,
+          "x": 466.6,
+          "y": 196.0,
+          "mag": 3.32,
+          "color": "#e4ecff"
+        },
+        {
+          "name": "Dubhe",
+          "hip": 54061,
+          "x": 677.6,
+          "y": 133.0,
+          "mag": 1.81,
+          "color": "#ffebdc"
+        },
+        {
+          "name": "Merak",
+          "hip": 53910,
+          "x": 677.7,
+          "y": 247.6,
+          "mag": 2.34,
+          "color": "#e2ebff"
+        },
+        {
+          "name": "Phecda",
+          "hip": 58001,
+          "x": 512.4,
+          "y": 282.9,
+          "mag": 2.41,
+          "color": "#e3ebff"
+        },
+        {
+          "name": "Taiyangshou",
+          "hip": 57399,
+          "x": 511.5,
+          "y": 413.0,
+          "mag": 3.69,
+          "color": "#ffe8d6"
+        },
+        {
+          "name": "ψ UMa",
+          "hip": 54539,
+          "x": 637.3,
+          "y": 500.1,
+          "mag": 3.0,
+          "color": "#ffe9d8"
+        },
+        {
+          "name": "Tania Borealis",
+          "hip": 50372,
+          "x": 843.4,
+          "y": 530.5,
+          "mag": 3.45,
+          "color": "#e2ebff"
+        },
+        {
+          "name": "Tania Australis",
+          "hip": 50801,
+          "x": 825.8,
+          "y": 563.8,
+          "mag": 3.06,
+          "color": "#ffdec4"
+        },
+        {
+          "name": "φ UMa",
+          "hip": 48402,
+          "x": 892.3,
+          "y": 278.6,
+          "mag": 4.55,
+          "color": "#e2ebff"
+        },
+        {
+          "name": "θ UMa",
+          "hip": 46853,
+          "x": 966.4,
+          "y": 313.7,
+          "mag": 3.17,
+          "color": "#fffefc"
+        },
+        {
+          "name": "Alkaphrah",
+          "hip": 44471,
+          "x": 1101.6,
+          "y": 376.0,
+          "mag": 3.57,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "Talitha",
+          "hip": 44127,
+          "x": 1110.0,
+          "y": 351.6,
+          "mag": 3.12,
+          "color": "#ecf1ff"
+        },
+        {
+          "name": "υ UMa",
+          "hip": 48319,
+          "x": 873.2,
+          "y": 173.7,
+          "mag": 3.78,
+          "color": "#f0f3ff"
+        },
+        {
+          "name": "Muscida",
+          "hip": 41704,
+          "x": 1072.0,
+          "y": 56.2,
+          "mag": 3.35,
+          "color": "#fff1e6"
+        },
+        {
+          "name": "23 UMa",
+          "hip": 46733,
+          "x": 901.4,
+          "y": 75.9,
+          "mag": 3.65,
+          "color": "#f6f6ff"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [4, 5],
+        [5, 6],
+        [6, 3],
+        [6, 7],
+        [7, 8],
+        [8, 9],
+        [8, 10],
+        [5, 11],
+        [11, 12],
+        [12, 13],
+        [12, 14],
+        [11, 15],
+        [15, 16],
+        [16, 17],
+        [17, 4]
+      ],
+      "quiz": [4, 5, 1],
+      "field": [
+        {
+          "x": 155.5,
+          "y": 539.8,
+          "mag": 2.89,
+          "color": "#dce7ff",
+          "con": "CVn",
+          "name": "Cor Caroli"
+        },
+        {
+          "x": 1161.5,
+          "y": 487.0,
+          "mag": 3.96,
+          "color": "#fffffd",
+          "con": "Lyn"
+        },
+        {
+          "x": 284.2,
+          "y": 505.3,
+          "mag": 4.24,
+          "color": "#fffaf5",
+          "con": "CVn",
+          "name": "Chara"
+        },
+        {
+          "x": 1046.3,
+          "y": 290.2,
+          "mag": 4.46,
+          "color": "#f0f3ff",
+          "con": "UMa"
+        },
+        {
+          "x": 957.8,
+          "y": 307.6,
+          "mag": 4.47,
+          "color": "#e2ebff",
+          "con": "UMa"
+        },
+        {
+          "x": 41.5,
+          "y": 95.6,
+          "mag": 4.53,
+          "color": "#edf1ff",
+          "con": "Boo"
+        },
+        {
+          "x": 1166.6,
+          "y": 569.6,
+          "mag": 4.56,
+          "color": "#ffecdd",
+          "con": "Lyn"
+        },
+        {
+          "x": 191.1,
+          "y": 118.9,
+          "mag": 4.63,
+          "color": "#ffdec3",
+          "con": "UMa"
+        },
+        {
+          "x": 697.2,
+          "y": 531.0,
+          "mag": 4.66,
+          "color": "#dfe9ff",
+          "con": "UMa"
+        },
+        {
+          "x": 947.0,
+          "y": 48.8,
+          "mag": 4.67,
+          "color": "#f8f8ff",
+          "con": "UMa"
+        },
+        {
+          "x": 132.6,
+          "y": 240.5,
+          "mag": 4.68,
+          "color": "#e7eeff",
+          "con": "CVn"
+        },
+        {
+          "x": 85.7,
+          "y": 449.9,
+          "mag": 4.72,
+          "color": "#f2f4ff",
+          "con": "CVn"
+        },
+        {
+          "x": 782.7,
+          "y": 591.0,
+          "mag": 4.72,
+          "color": "#ecf1ff",
+          "con": "UMa"
+        },
+        {
+          "x": 25.0,
+          "y": 95.9,
+          "mag": 4.75,
+          "color": "#edf1ff",
+          "con": "Boo"
+        },
+        {
+          "x": 402.1,
+          "y": 300.2,
+          "mag": 4.76,
+          "color": "#fff0e5",
+          "con": "CVn"
+        },
+        {
+          "x": 1004.3,
+          "y": 248.8,
+          "mag": 4.8,
+          "color": "#ebf0ff",
+          "con": "UMa"
+        },
+        {
+          "x": 1031.8,
+          "y": 575.8,
+          "mag": 4.81,
+          "color": "#ffeddf",
+          "con": "Lyn"
+        },
+        {
+          "x": 769.8,
+          "y": 254.7,
+          "mag": 4.82,
+          "color": "#fffcf8",
+          "con": "UMa"
+        },
+        {
+          "x": 330.2,
+          "y": 155.9,
+          "mag": 4.93,
+          "color": "#f7f7ff",
+          "con": "UMa"
+        },
+        {
+          "x": 769.7,
+          "y": 48.1,
+          "mag": 4.94,
+          "color": "#dee9ff",
+          "con": "UMa"
+        },
+        {
+          "x": 97.3,
+          "y": 466.6,
+          "mag": 4.94,
+          "color": "#ffebdc",
+          "con": "CVn"
+        },
+        {
+          "x": 584.1,
+          "y": 518.3,
+          "mag": 4.99,
+          "color": "#ffeddf",
+          "con": "UMa"
+        },
+        {
+          "x": 298.5,
+          "y": 567.7,
+          "mag": 5.01,
+          "color": "#ffeee1",
+          "con": "CVn"
+        },
+        {
+          "x": 673.5,
+          "y": 592.2,
+          "mag": 5.03,
+          "color": "#fff8f3",
+          "con": "UMa",
+          "name": "Chalawan"
+        },
+        {
+          "x": 941.8,
+          "y": 446.3,
+          "mag": 5.08,
+          "color": "#fff9f3",
+          "con": "UMa"
+        },
+        {
+          "x": 894.7,
+          "y": 210.8,
+          "mag": 5.09,
+          "color": "#ffdfc4",
+          "con": "UMa"
+        },
+        {
+          "x": 928.6,
+          "y": 561.6,
+          "mag": 5.11,
+          "color": "#fffefb",
+          "con": "LMi"
+        },
+        {
+          "x": 729.9,
+          "y": 47.6,
+          "mag": 5.12,
+          "color": "#ffe7d5",
+          "con": "UMa"
+        },
+        {
+          "x": 701.5,
+          "y": 286.3,
+          "mag": 5.12,
+          "color": "#ffe4ce",
+          "con": "UMa"
+        },
+        {
+          "x": 198.9,
+          "y": 259.4,
+          "mag": 5.14,
+          "color": "#dfe9ff",
+          "con": "CVn"
+        },
+        {
+          "x": 1178.6,
+          "y": 432.1,
+          "mag": 5.15,
+          "color": "#ffeee0",
+          "con": "Lyn"
+        },
+        {
+          "x": 755.1,
+          "y": 232.2,
+          "mag": 5.16,
+          "color": "#f5f6ff",
+          "con": "UMa"
+        },
+        {
+          "x": 954.7,
+          "y": 95.1,
+          "mag": 5.18,
+          "color": "#fff9f4",
+          "con": "UMa"
+        },
+        {
+          "x": 736.6,
+          "y": 464.9,
+          "mag": 5.18,
+          "color": "#f3f5ff",
+          "con": "UMa"
+        },
+        {
+          "x": 78.7,
+          "y": 580.7,
+          "mag": 5.2,
+          "color": "#dee8ff",
+          "con": "CVn"
+        },
+        {
+          "x": 426.5,
+          "y": 503.0,
+          "mag": 5.22,
+          "color": "#f0f3ff",
+          "con": "UMa"
+        },
+        {
+          "x": 18.1,
+          "y": 151.5,
+          "mag": 5.26,
+          "color": "#ffdec3",
+          "con": "Boo"
+        },
+        {
+          "x": 542.4,
+          "y": 247.0,
+          "mag": 5.27,
+          "color": "#ffe6d2",
+          "con": "UMa"
+        },
+        {
+          "x": 898.9,
+          "y": 370.2,
+          "mag": 5.27,
+          "color": "#e5ecff",
+          "con": "UMa"
+        },
+        {
+          "x": 1013.9,
+          "y": 564.9,
+          "mag": 5.28,
+          "color": "#ecf1ff",
+          "con": "Lyn"
+        },
+        {
+          "x": 985.4,
+          "y": 192.6,
+          "mag": 5.28,
+          "color": "#ffdfc5",
+          "con": "UMa"
+        },
+        {
+          "x": 398.0,
+          "y": 358.4,
+          "mag": 5.28,
+          "color": "#ffdec3",
+          "con": "CVn"
+        }
+      ]
     },
     {
-     "name": "Mizar",
-     "hip": 65378,
-     "x": 245.2,
-     "y": 146.4,
-     "mag": 2.23,
-     "color": "#e3ebff"
+      "abbr": "Cas",
+      "name": "Cassiopeia",
+      "season": "Year-round",
+      "bonus": false,
+      "center": {
+        "ra_hours": 0.9898,
+        "dec_deg": 60.3626
+      },
+      "scale_px_per_deg": 30.0,
+      "field_mag_limit": 4.99,
+      "title": "The Queen",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 64.8,
+        "az_deg": 330.2,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look northwest, high up. Never sets in NY."
+      },
+      "stars": [
+        {
+          "name": "Segin",
+          "hip": 8886,
+          "x": 412.3,
+          "y": 194.3,
+          "mag": 3.35,
+          "color": "#dae6ff"
+        },
+        {
+          "name": "Ruchbah",
+          "hip": 6686,
+          "x": 496.6,
+          "y": 312.3,
+          "mag": 2.66,
+          "color": "#e8efff"
+        },
+        {
+          "name": "Cih",
+          "hip": 4427,
+          "x": 604.8,
+          "y": 302.8,
+          "mag": 2.15,
+          "color": "#dfe9ff"
+        },
+        {
+          "name": "Schedar",
+          "hip": 3179,
+          "x": 673.2,
+          "y": 425.7,
+          "mag": 2.24,
+          "color": "#ffe8d6"
+        },
+        {
+          "name": "Caph",
+          "hip": 746,
+          "x": 787.7,
+          "y": 331.6,
+          "mag": 2.28,
+          "color": "#f8f8ff"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4]
+      ],
+      "quiz": [3, 4, 1],
+      "field": [
+        {
+          "x": 35.0,
+          "y": 392.9,
+          "mag": 2.91,
+          "color": "#fff5ed",
+          "con": "Per"
+        },
+        {
+          "x": 636.1,
+          "y": 389.1,
+          "mag": 3.46,
+          "color": "#fffaf5",
+          "con": "Cas",
+          "name": "Achird"
+        },
+        {
+          "x": 980.9,
+          "y": 34.5,
+          "mag": 3.5,
+          "color": "#ffebdc",
+          "con": "Cep"
+        },
+        {
+          "x": 694.6,
+          "y": 504.3,
+          "mag": 3.69,
+          "color": "#d8e5ff",
+          "con": "Cas",
+          "name": "Fulu"
+        },
+        {
+          "x": 128.7,
+          "y": 351.8,
+          "mag": 3.77,
+          "color": "#ffddc1",
+          "con": "Per",
+          "name": "Miram"
+        },
+        {
+          "x": 71.3,
+          "y": 435.1,
+          "mag": 3.93,
+          "color": "#fff4eb",
+          "con": "Per"
+        },
+        {
+          "x": 381.6,
+          "y": 590.2,
+          "mag": 4.01,
+          "color": "#dce7ff",
+          "con": "Per"
+        },
+        {
+          "x": 1175.2,
+          "y": 203.7,
+          "mag": 4.07,
+          "color": "#fff3ea",
+          "con": "Cep"
+        },
+        {
+          "x": 72.1,
+          "y": 557.8,
+          "mag": 4.1,
+          "color": "#fffdf9",
+          "con": "Per"
+        },
+        {
+          "x": 685.0,
+          "y": 231.7,
+          "mag": 4.17,
+          "color": "#e7eeff",
+          "con": "Cas"
+        },
+        {
+          "x": 43.6,
+          "y": 164.5,
+          "mag": 4.21,
+          "color": "#fcfaff",
+          "con": "Cam"
+        },
+        {
+          "x": 544.5,
+          "y": 469.2,
+          "mag": 4.34,
+          "color": "#e9efff",
+          "con": "Cas"
+        },
+        {
+          "x": 337.4,
+          "y": 53.7,
+          "mag": 4.46,
+          "color": "#e8eeff",
+          "con": "Cas"
+        },
+        {
+          "x": 856.5,
+          "y": 367.9,
+          "mag": 4.51,
+          "color": "#ffe8d6",
+          "con": "Cas"
+        },
+        {
+          "x": 1125.5,
+          "y": 548.8,
+          "mag": 4.53,
+          "color": "#f1f4ff",
+          "con": "And"
+        },
+        {
+          "x": 21.8,
+          "y": 190.7,
+          "mag": 4.55,
+          "color": "#fffdfb",
+          "con": "Cam"
+        },
+        {
+          "x": 605.4,
+          "y": 348.8,
+          "mag": 4.62,
+          "color": "#ffeee1",
+          "con": "Cas",
+          "name": "Castula"
+        },
+        {
+          "x": 1157.9,
+          "y": 513.5,
+          "mag": 4.64,
+          "color": "#ffebdc",
+          "con": "And"
+        },
+        {
+          "x": 462.5,
+          "y": 338.8,
+          "mag": 4.68,
+          "color": "#ffeddf",
+          "con": "Cas"
+        },
+        {
+          "x": 520.2,
+          "y": 74.9,
+          "mag": 4.72,
+          "color": "#ffebdc",
+          "con": "Cas"
+        },
+        {
+          "x": 175.6,
+          "y": 556.7,
+          "mag": 4.73,
+          "color": "#ffe0c7",
+          "con": "And"
+        },
+        {
+          "x": 715.7,
+          "y": 483.3,
+          "mag": 4.74,
+          "color": "#dce7ff",
+          "con": "Cas"
+        },
+        {
+          "x": 169.3,
+          "y": 31.0,
+          "mag": 4.74,
+          "color": "#dce7ff",
+          "con": "Cam"
+        },
+        {
+          "x": 875.2,
+          "y": 20.9,
+          "mag": 4.75,
+          "color": "#fff2e7",
+          "con": "Cep"
+        },
+        {
+          "x": 79.7,
+          "y": 301.4,
+          "mag": 4.77,
+          "color": "#ffecde",
+          "con": "Per"
+        },
+        {
+          "x": 51.1,
+          "y": 38.7,
+          "mag": 4.78,
+          "color": "#fff4ec",
+          "con": "Cam"
+        },
+        {
+          "x": 617.8,
+          "y": 290.3,
+          "mag": 4.8,
+          "color": "#fffcf8",
+          "con": "Cas"
+        },
+        {
+          "x": 678.8,
+          "y": 609.4,
+          "mag": 4.8,
+          "color": "#dce7ff",
+          "con": "Cas"
+        },
+        {
+          "x": 1104.7,
+          "y": 569.9,
+          "mag": 4.82,
+          "color": "#ffddc1",
+          "con": "And"
+        },
+        {
+          "x": 611.9,
+          "y": 355.0,
+          "mag": 4.83,
+          "color": "#ffe7d4",
+          "con": "Cas"
+        },
+        {
+          "x": 1020.9,
+          "y": 249.6,
+          "mag": 4.84,
+          "color": "#dee8ff",
+          "con": "Cas"
+        },
+        {
+          "x": 876.2,
+          "y": 326.5,
+          "mag": 4.88,
+          "color": "#ffe9d9",
+          "con": "Cas"
+        },
+        {
+          "x": 850.1,
+          "y": 423.9,
+          "mag": 4.88,
+          "color": "#dee8ff",
+          "con": "Cas"
+        },
+        {
+          "x": 942.7,
+          "y": 309.3,
+          "mag": 4.89,
+          "color": "#dbe7ff",
+          "con": "Cas"
+        },
+        {
+          "x": 645.5,
+          "y": 596.9,
+          "mag": 4.9,
+          "color": "#dde7ff",
+          "con": "Cas"
+        },
+        {
+          "x": 11.1,
+          "y": 18.8,
+          "mag": 4.95,
+          "color": "#dee8ff",
+          "con": "Cam"
+        },
+        {
+          "x": 513.2,
+          "y": 374.3,
+          "mag": 4.95,
+          "color": "#fff6ef",
+          "con": "Cas"
+        },
+        {
+          "x": 922.0,
+          "y": 195.2,
+          "mag": 4.96,
+          "color": "#ffddc1",
+          "con": "Cas"
+        },
+        {
+          "x": 439.7,
+          "y": 43.8,
+          "mag": 4.97,
+          "color": "#dde8ff",
+          "con": "Cas"
+        },
+        {
+          "x": 319.9,
+          "y": 459.2,
+          "mag": 4.99,
+          "color": "#dee8ff",
+          "con": "Per"
+        }
+      ]
     },
     {
-     "name": "Alioth",
-     "hip": 62956,
-     "x": 345.7,
-     "y": 173.5,
-     "mag": 1.76,
-     "color": "#e0e9ff"
+      "abbr": "Ori",
+      "name": "Orion",
+      "season": "Winter",
+      "bonus": false,
+      "center": {
+        "ra_hours": 5.4958,
+        "dec_deg": 6.5263
+      },
+      "scale_px_per_deg": 17.2,
+      "field_mag_limit": 4.3,
+      "title": "The Hunter",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 39.3,
+        "az_deg": 120.7,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look southeast, about halfway up the sky."
+      },
+      "stars": [
+        {
+          "name": "Alnitak",
+          "hip": 26727,
+          "x": 555.8,
+          "y": 435.0,
+          "mag": 1.74,
+          "color": "#d8e5ff"
+        },
+        {
+          "name": "Alnilam",
+          "hip": 26311,
+          "x": 575.6,
+          "y": 421.9,
+          "mag": 1.69,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "Mintaka",
+          "hip": 25930,
+          "x": 593.9,
+          "y": 406.1,
+          "mag": 2.25,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "69 Ori",
+          "hip": 29434,
+          "x": 424.5,
+          "y": 116.7,
+          "mag": 4.95,
+          "color": "#dae6ff"
+        },
+        {
+          "name": "ξ Ori",
+          "hip": 29426,
+          "x": 424.2,
+          "y": 151.1,
+          "mag": 4.45,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "χ² Ori",
+          "hip": 28716,
+          "x": 460.7,
+          "y": 45.7,
+          "mag": 4.64,
+          "color": "#edf1ff"
+        },
+        {
+          "name": "χ¹ Ori",
+          "hip": 27913,
+          "x": 501.0,
+          "y": 45.0,
+          "mag": 4.39,
+          "color": "#fffaf4"
+        },
+        {
+          "name": "ν Ori",
+          "hip": 29038,
+          "x": 443.3,
+          "y": 142.0,
+          "mag": 4.42,
+          "color": "#dae6ff"
+        },
+        {
+          "name": "μ Ori",
+          "hip": 28614,
+          "x": 464.2,
+          "y": 232.7,
+          "mag": 4.12,
+          "color": "#e9efff"
+        },
+        {
+          "name": "Betelgeuse",
+          "hip": 27989,
+          "x": 494.8,
+          "y": 272.2,
+          "mag": 0.45,
+          "color": "#ffe1c8"
+        },
+        {
+          "name": "Saiph",
+          "hip": 27366,
+          "x": 524.0,
+          "y": 575.0,
+          "mag": 2.07,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "Rigel",
+          "hip": 24436,
+          "x": 670.7,
+          "y": 547.6,
+          "mag": 0.18,
+          "color": "#dfe9ff"
+        },
+        {
+          "name": "Bellatrix",
+          "hip": 25336,
+          "x": 623.4,
+          "y": 291.2,
+          "mag": 1.64,
+          "color": "#d7e4ff"
+        },
+        {
+          "name": "Meissa",
+          "hip": 26207,
+          "x": 580.8,
+          "y": 229.4,
+          "mag": 3.39,
+          "color": "#dae6ff"
+        },
+        {
+          "name": "Tabit",
+          "hip": 22449,
+          "x": 775.8,
+          "y": 278.9,
+          "mag": 3.19,
+          "color": "#fffefb"
+        },
+        {
+          "name": "π⁴ Ori",
+          "hip": 22549,
+          "x": 770.2,
+          "y": 302.6,
+          "mag": 3.68,
+          "color": "#dae6ff"
+        },
+        {
+          "name": "π⁵ Ori",
+          "hip": 22797,
+          "x": 757.8,
+          "y": 358.1,
+          "mag": 3.71,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "π⁶ Ori",
+          "hip": 23123,
+          "x": 739.1,
+          "y": 370.9,
+          "mag": 4.47,
+          "color": "#ffe3ce"
+        },
+        {
+          "name": "π² Ori",
+          "hip": 22509,
+          "x": 771.7,
+          "y": 245.1,
+          "mag": 4.35,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "π¹ Ori",
+          "hip": 22845,
+          "x": 752.6,
+          "y": 223.7,
+          "mag": 4.64,
+          "color": "#e5ecff"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [3, 4],
+        [3, 5],
+        [5, 6],
+        [4, 7],
+        [7, 6],
+        [4, 8],
+        [8, 9],
+        [9, 0],
+        [0, 10],
+        [10, 11],
+        [11, 2],
+        [2, 12],
+        [12, 13],
+        [13, 9],
+        [12, 14],
+        [14, 15],
+        [15, 16],
+        [16, 17],
+        [14, 18],
+        [18, 19],
+        [7, 8]
+      ],
+      "quiz": [9, 11, 12],
+      "field": [
+        {
+          "x": 833.1,
+          "y": 106.9,
+          "mag": 0.87,
+          "color": "#ffe0c7",
+          "con": "Tau",
+          "name": "Aldebaran"
+        },
+        {
+          "x": 310.8,
+          "y": 104.1,
+          "mag": 1.93,
+          "color": "#e1eaff",
+          "con": "Gem",
+          "name": "Alhena"
+        },
+        {
+          "x": 578.8,
+          "y": 505.6,
+          "mag": 2.75,
+          "color": "#d8e4ff",
+          "con": "Ori",
+          "name": "Hatysa"
+        },
+        {
+          "x": 699.7,
+          "y": 491.1,
+          "mag": 2.78,
+          "color": "#e8efff",
+          "con": "Eri",
+          "name": "Cursa"
+        },
+        {
+          "x": 56.3,
+          "y": 237.1,
+          "mag": 2.89,
+          "color": "#dde7ff",
+          "con": "CMi",
+          "name": "Gomeisa"
+        },
+        {
+          "x": 570.9,
+          "y": 30.9,
+          "mag": 2.97,
+          "color": "#dae6ff",
+          "con": "Tau",
+          "name": "Tianguan"
+        },
+        {
+          "x": 626.6,
+          "y": 442.9,
+          "mag": 3.35,
+          "color": "#d6e3ff",
+          "con": "Ori"
+        },
+        {
+          "x": 273.4,
+          "y": 165.8,
+          "mag": 3.35,
+          "color": "#fffcff",
+          "con": "Gem",
+          "name": "Alzirr"
+        },
+        {
+          "x": 865.7,
+          "y": 116.2,
+          "mag": 3.4,
+          "color": "#e9efff",
+          "con": "Tau",
+          "name": "Chamukuy"
+        },
+        {
+          "x": 999.1,
+          "y": 168.3,
+          "mag": 3.41,
+          "color": "#dce7ff",
+          "con": "Tau"
+        },
+        {
+          "x": 1112.2,
+          "y": 597.5,
+          "mag": 3.52,
+          "color": "#ffefe3",
+          "con": "Eri",
+          "name": "Rana"
+        },
+        {
+          "x": 864.0,
+          "y": 55.1,
+          "mag": 3.53,
+          "color": "#ffecde",
+          "con": "Tau",
+          "name": "Ain"
+        },
+        {
+          "x": 114.9,
+          "y": 80.1,
+          "mag": 3.58,
+          "color": "#e6edff",
+          "con": "Gem"
+        },
+        {
+          "x": 657.0,
+          "y": 522.6,
+          "mag": 3.59,
+          "color": "#dce7ff",
+          "con": "Ori"
+        },
+        {
+          "x": 906.1,
+          "y": 117.6,
+          "mag": 3.65,
+          "color": "#ffeddf",
+          "con": "Tau",
+          "name": "Prima Hyadum"
+        },
+        {
+          "x": 1170.6,
+          "y": 595.8,
+          "mag": 3.72,
+          "color": "#fff0e4",
+          "con": "Eri",
+          "name": "Ran"
+        },
+        {
+          "x": 1178.4,
+          "y": 206.3,
+          "mag": 3.73,
+          "color": "#dde8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 338.3,
+          "y": 530.2,
+          "mag": 3.76,
+          "color": "#dce7ff",
+          "con": "Mon"
+        },
+        {
+          "x": 564.5,
+          "y": 446.5,
+          "mag": 3.77,
+          "color": "#d9e5ff",
+          "con": "Ori"
+        },
+        {
+          "x": 890.6,
+          "y": 83.3,
+          "mag": 3.77,
+          "color": "#ffeddf",
+          "con": "Tau",
+          "name": "Secunda Hyadum"
+        },
+        {
+          "x": 866.1,
+          "y": 114.5,
+          "mag": 3.84,
+          "color": "#ffeee1",
+          "con": "Tau"
+        },
+        {
+          "x": 992.4,
+          "y": 289.6,
+          "mag": 3.91,
+          "color": "#e2ebff",
+          "con": "Tau"
+        },
+        {
+          "x": 840.9,
+          "y": 461.5,
+          "mag": 3.93,
+          "color": "#d8e4ff",
+          "con": "Eri"
+        },
+        {
+          "x": 403.3,
+          "y": 514.3,
+          "mag": 3.99,
+          "color": "#ffe5d0",
+          "con": "Mon"
+        },
+        {
+          "x": 189.8,
+          "y": 10.3,
+          "mag": 4.01,
+          "color": "#fff0e3",
+          "con": "Gem",
+          "name": "Mekbuda"
+        },
+        {
+          "x": 798.9,
+          "y": 459.2,
+          "mag": 4.01,
+          "color": "#dae6ff",
+          "con": "Eri"
+        },
+        {
+          "x": 959.6,
+          "y": 529.8,
+          "mag": 4.04,
+          "color": "#f3f5ff",
+          "con": "Eri",
+          "name": "Beid"
+        },
+        {
+          "x": 745.3,
+          "y": 164.9,
+          "mag": 4.06,
+          "color": "#ffe9d7",
+          "con": "Ori"
+        },
+        {
+          "x": 573.3,
+          "y": 240.5,
+          "mag": 4.09,
+          "color": "#ffeee1",
+          "con": "Ori"
+        },
+        {
+          "x": 352.4,
+          "y": 36.5,
+          "mag": 4.13,
+          "color": "#dce7ff",
+          "con": "Gem"
+        },
+        {
+          "x": 629.2,
+          "y": 540.1,
+          "mag": 4.13,
+          "color": "#ffeee1",
+          "con": "Ori"
+        },
+        {
+          "x": 1153.4,
+          "y": 144.6,
+          "mag": 4.14,
+          "color": "#ffead9",
+          "con": "Tau"
+        },
+        {
+          "x": 129.3,
+          "y": 410.5,
+          "mag": 4.15,
+          "color": "#e1eaff",
+          "con": "Mon"
+        },
+        {
+          "x": 599.2,
+          "y": 298.1,
+          "mag": 4.2,
+          "color": "#dbe6ff",
+          "con": "Ori"
+        },
+        {
+          "x": 694.7,
+          "y": 558.1,
+          "mag": 4.25,
+          "color": "#d9e5ff",
+          "con": "Eri"
+        },
+        {
+          "x": 837.4,
+          "y": 220.7,
+          "mag": 4.25,
+          "color": "#eaefff",
+          "con": "Tau"
+        },
+        {
+          "x": 825.1,
+          "y": 179.4,
+          "mag": 4.27,
+          "color": "#e6edff",
+          "con": "Tau"
+        },
+        {
+          "x": 930.5,
+          "y": 239.2,
+          "mag": 4.27,
+          "color": "#dee8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 1135.6,
+          "y": 393.0,
+          "mag": 4.29,
+          "color": "#fffaf6",
+          "con": "Tau"
+        },
+        {
+          "x": 878.8,
+          "y": 77.2,
+          "mag": 4.3,
+          "color": "#e3ebff",
+          "con": "Tau"
+        }
+      ]
     },
     {
-     "name": "Megrez",
-     "hip": 59774,
-     "x": 466.6,
-     "y": 196.0,
-     "mag": 3.32,
-     "color": "#e4ecff"
+      "abbr": "Leo",
+      "name": "Leo",
+      "season": "Spring",
+      "bonus": false,
+      "center": {
+        "ra_hours": 10.541,
+        "dec_deg": 19.4243
+      },
+      "scale_px_per_deg": 30.0,
+      "field_mag_limit": 6.0,
+      "title": "The Lion",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": -6.8,
+        "az_deg": 57.3,
+        "visible_tonight": true,
+        "text": "Below the horizon at 9 PM on December 15, 2026. Look south around 4:50 AM, high up."
+      },
+      "stars": [
+        {
+          "name": "Denebola",
+          "hip": 57632,
+          "x": 149.3,
+          "y": 424.2,
+          "mag": 2.14,
+          "color": "#e5ecff"
+        },
+        {
+          "name": "Chertan",
+          "hip": 54879,
+          "x": 420.5,
+          "y": 415.5,
+          "mag": 3.33,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "Regulus",
+          "hip": 49669,
+          "x": 905.1,
+          "y": 525.9,
+          "mag": 1.36,
+          "color": "#dde8ff"
+        },
+        {
+          "name": "η Leo",
+          "hip": 49583,
+          "x": 907.5,
+          "y": 379.9,
+          "mag": 3.48,
+          "color": "#dfe9ff"
+        },
+        {
+          "name": "Algieba",
+          "hip": 50583,
+          "x": 814.4,
+          "y": 289.5,
+          "mag": 2.01,
+          "color": "#ffe9d8"
+        },
+        {
+          "name": "Zosma",
+          "hip": 54872,
+          "x": 431.0,
+          "y": 260.5,
+          "mag": 2.56,
+          "color": "#e7eeff"
+        },
+        {
+          "name": "Adhafera",
+          "hip": 50335,
+          "x": 835.2,
+          "y": 181.4,
+          "mag": 3.43,
+          "color": "#f2f4ff"
+        },
+        {
+          "name": "Rasalas",
+          "hip": 48455,
+          "x": 997.7,
+          "y": 94.1,
+          "mag": 3.88,
+          "color": "#ffe7d4"
+        },
+        {
+          "name": "Ras Elased Australis",
+          "hip": 47908,
+          "x": 1050.7,
+          "y": 158.7,
+          "mag": 2.97,
+          "color": "#fff2e8"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [4, 5],
+        [5, 0],
+        [4, 6],
+        [6, 7],
+        [7, 8],
+        [5, 1]
+      ],
+      "quiz": [2, 0, 4],
+      "field": [
+        {
+          "x": 1116.6,
+          "y": 583.9,
+          "mag": 3.52,
+          "color": "#fffcf9",
+          "con": "Leo",
+          "name": "Subra"
+        },
+        {
+          "x": 723.6,
+          "y": 609.6,
+          "mag": 3.84,
+          "color": "#dae6ff",
+          "con": "Leo"
+        },
+        {
+          "x": 336.2,
+          "y": 563.7,
+          "mag": 4.0,
+          "color": "#fdfaff",
+          "con": "Leo"
+        },
+        {
+          "x": 567.5,
+          "y": 139.3,
+          "mag": 4.3,
+          "color": "#e1eaff",
+          "con": "Leo"
+        },
+        {
+          "x": 1154.6,
+          "y": 174.1,
+          "mag": 4.32,
+          "color": "#ffe0c6",
+          "con": "Leo",
+          "name": "Alterf"
+        },
+        {
+          "x": 910.8,
+          "y": 586.5,
+          "mag": 4.39,
+          "color": "#ffe2ca",
+          "con": "Leo"
+        },
+        {
+          "x": 515.0,
+          "y": 275.4,
+          "mag": 4.42,
+          "color": "#e3ebff",
+          "con": "Leo"
+        },
+        {
+          "x": 178.1,
+          "y": 247.5,
+          "mag": 4.5,
+          "color": "#fffbf7",
+          "con": "Leo"
+        },
+        {
+          "x": 428.0,
+          "y": 181.6,
+          "mag": 4.56,
+          "color": "#ffddc2",
+          "con": "Leo"
+        },
+        {
+          "x": 816.3,
+          "y": 300.6,
+          "mag": 4.78,
+          "color": "#fffcff",
+          "con": "Leo"
+        },
+        {
+          "x": 1185.5,
+          "y": 536.2,
+          "mag": 4.99,
+          "color": "#ffecdc",
+          "con": "Leo"
+        },
+        {
+          "x": 1189.9,
+          "y": 586.4,
+          "mag": 5.07,
+          "color": "#ffe4ce",
+          "con": "Leo"
+        },
+        {
+          "x": 650.5,
+          "y": 189.1,
+          "mag": 5.08,
+          "color": "#e3ebff",
+          "con": "LMi"
+        },
+        {
+          "x": 980.6,
+          "y": 509.2,
+          "mag": 5.26,
+          "color": "#dfe9ff",
+          "con": "Leo"
+        },
+        {
+          "x": 236.8,
+          "y": 218.2,
+          "mag": 5.26,
+          "color": "#ffeddf",
+          "con": "Leo"
+        },
+        {
+          "x": 1006.8,
+          "y": 143.0,
+          "mag": 5.29,
+          "color": "#ecf1ff",
+          "con": "Leo"
+        },
+        {
+          "x": 404.2,
+          "y": 480.0,
+          "mag": 5.31,
+          "color": "#ffe8d6",
+          "con": "Leo"
+        },
+        {
+          "x": 600.7,
+          "y": 570.5,
+          "mag": 5.32,
+          "color": "#e2ebff",
+          "con": "Leo"
+        },
+        {
+          "x": 1087.2,
+          "y": 456.1,
+          "mag": 5.36,
+          "color": "#ffdec4",
+          "con": "Leo"
+        },
+        {
+          "x": 842.0,
+          "y": 473.4,
+          "mag": 5.42,
+          "color": "#ffddc2",
+          "con": "Leo"
+        },
+        {
+          "x": 728.2,
+          "y": 461.9,
+          "mag": 5.43,
+          "color": "#ffdcc0",
+          "con": "Leo"
+        },
+        {
+          "x": 624.2,
+          "y": 459.4,
+          "mag": 5.49,
+          "color": "#ffefe3",
+          "con": "Leo"
+        },
+        {
+          "x": 627.2,
+          "y": 317.9,
+          "mag": 5.5,
+          "color": "#ffe9d8",
+          "con": "Leo"
+        },
+        {
+          "x": 654.6,
+          "y": 94.1,
+          "mag": 5.51,
+          "color": "#e8efff",
+          "con": "LMi"
+        },
+        {
+          "x": 99.9,
+          "y": 385.3,
+          "mag": 5.53,
+          "color": "#e6edff",
+          "con": "Leo"
+        },
+        {
+          "x": 305.7,
+          "y": 316.4,
+          "mag": 5.54,
+          "color": "#ffebdc",
+          "con": "Leo"
+        },
+        {
+          "x": 337.5,
+          "y": 379.1,
+          "mag": 5.58,
+          "color": "#f9f8ff",
+          "con": "Leo"
+        },
+        {
+          "x": 16.1,
+          "y": 40.0,
+          "mag": 5.66,
+          "color": "#ffe3cc",
+          "con": "Com"
+        },
+        {
+          "x": 1071.7,
+          "y": 525.5,
+          "mag": 5.67,
+          "color": "#ffe1c9",
+          "con": "Leo"
+        },
+        {
+          "x": 933.6,
+          "y": 222.0,
+          "mag": 5.68,
+          "color": "#d9e5ff",
+          "con": "Leo"
+        },
+        {
+          "x": 475.7,
+          "y": 137.1,
+          "mag": 5.7,
+          "color": "#e4ecff",
+          "con": "Leo"
+        },
+        {
+          "x": 1132.3,
+          "y": 378.6,
+          "mag": 5.73,
+          "color": "#ffe7d4",
+          "con": "Leo"
+        },
+        {
+          "x": 303.8,
+          "y": 409.3,
+          "mag": 5.74,
+          "color": "#ffe3ce",
+          "con": "Leo"
+        },
+        {
+          "x": 289.4,
+          "y": 21.5,
+          "mag": 5.8,
+          "color": "#eef2ff",
+          "con": "Leo"
+        },
+        {
+          "x": 330.1,
+          "y": 535.1,
+          "mag": 5.8,
+          "color": "#ffe3cd",
+          "con": "Leo"
+        },
+        {
+          "x": 831.6,
+          "y": 190.9,
+          "mag": 5.81,
+          "color": "#fffdfa",
+          "con": "Leo"
+        },
+        {
+          "x": 833.8,
+          "y": 122.2,
+          "mag": 5.84,
+          "color": "#ffe7d5",
+          "con": "Leo"
+        },
+        {
+          "x": 55.3,
+          "y": 191.9,
+          "mag": 5.89,
+          "color": "#eef2ff",
+          "con": "Com"
+        },
+        {
+          "x": 151.6,
+          "y": 433.6,
+          "mag": 5.9,
+          "color": "#f1f4ff",
+          "con": "Leo"
+        },
+        {
+          "x": 269.2,
+          "y": 363.7,
+          "mag": 5.95,
+          "color": "#dae6ff",
+          "con": "Leo"
+        }
+      ]
     },
     {
-     "name": "Dubhe",
-     "hip": 54061,
-     "x": 677.6,
-     "y": 133.0,
-     "mag": 1.81,
-     "color": "#ffebdc"
+      "abbr": "Cyg",
+      "name": "Cygnus",
+      "season": "Summer",
+      "bonus": false,
+      "center": {
+        "ra_hours": 20.3351,
+        "dec_deg": 39.7592
+      },
+      "scale_px_per_deg": 20.1,
+      "field_mag_limit": 4.61,
+      "title": "The Swan",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 21.3,
+        "az_deg": 304.9,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look northwest, low in the sky."
+      },
+      "stars": [
+        {
+          "name": "κ Cyg",
+          "hip": 94779,
+          "x": 875.7,
+          "y": 45.0,
+          "mag": 3.8,
+          "color": "#ffeee1"
+        },
+        {
+          "name": "ι² Cyg",
+          "hip": 95853,
+          "x": 841.3,
+          "y": 87.7,
+          "mag": 3.76,
+          "color": "#e8eeff"
+        },
+        {
+          "name": "Fawaris",
+          "hip": 97165,
+          "x": 805.7,
+          "y": 231.0,
+          "mag": 2.86,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "Sadr",
+          "hip": 100453,
+          "x": 672.2,
+          "y": 336.1,
+          "mag": 2.23,
+          "color": "#fff7f0"
+        },
+        {
+          "name": "Deneb",
+          "hip": 102098,
+          "x": 604.5,
+          "y": 232.3,
+          "mag": 1.25,
+          "color": "#e5edff"
+        },
+        {
+          "name": "Aljanah",
+          "hip": 102488,
+          "x": 570.8,
+          "y": 459.4,
+          "mag": 2.48,
+          "color": "#ffecdd"
+        },
+        {
+          "name": "ζ Cyg",
+          "hip": 104732,
+          "x": 445.6,
+          "y": 525.6,
+          "mag": 3.21,
+          "color": "#ffeddf"
+        },
+        {
+          "name": "μ¹ Cyg",
+          "hip": 107310,
+          "x": 293.9,
+          "y": 535.2,
+          "mag": 4.49,
+          "color": "#fffdf9"
+        },
+        {
+          "name": "η Cyg",
+          "hip": 98110,
+          "x": 778.7,
+          "y": 437.4,
+          "mag": 3.89,
+          "color": "#ffecde"
+        },
+        {
+          "name": "Albireo",
+          "hip": 95947,
+          "x": 906.1,
+          "y": 575.0,
+          "mag": 3.05,
+          "color": "#ffeada"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [3, 5],
+        [5, 6],
+        [6, 7],
+        [3, 8],
+        [8, 9]
+      ],
+      "quiz": [4, 9, 3],
+      "field": [
+        {
+          "x": 1095.8,
+          "y": 306.1,
+          "mag": 0.03,
+          "color": "#e1eaff",
+          "con": "Lyr",
+          "name": "Vega"
+        },
+        {
+          "x": 1033.3,
+          "y": 454.6,
+          "mag": 3.25,
+          "color": "#dfe9ff",
+          "con": "Lyr",
+          "name": "Sulafat"
+        },
+        {
+          "x": 1070.0,
+          "y": 432.3,
+          "mag": 3.52,
+          "color": "#e1eaff",
+          "con": "Lyr",
+          "name": "Sheliak"
+        },
+        {
+          "x": 40.3,
+          "y": 135.5,
+          "mag": 3.62,
+          "color": "#dce7ff",
+          "con": "And"
+        },
+        {
+          "x": 517.0,
+          "y": 251.0,
+          "mag": 3.72,
+          "color": "#ffdec4",
+          "con": "Cyg"
+        },
+        {
+          "x": 462.1,
+          "y": 364.5,
+          "mag": 3.74,
+          "color": "#f9f8ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 239.8,
+          "y": 30.8,
+          "mag": 3.76,
+          "color": "#e2ebff",
+          "con": "Lac"
+        },
+        {
+          "x": 156.9,
+          "y": 587.2,
+          "mag": 3.77,
+          "color": "#fefbff",
+          "con": "Peg"
+        },
+        {
+          "x": 702.8,
+          "y": 204.8,
+          "mag": 3.8,
+          "color": "#ffe6d2",
+          "con": "Cyg"
+        },
+        {
+          "x": 539.6,
+          "y": 310.3,
+          "mag": 3.94,
+          "color": "#e2ebff",
+          "con": "Cyg"
+        },
+        {
+          "x": 696.1,
+          "y": 185.1,
+          "mag": 3.96,
+          "color": "#ffe2ca",
+          "con": "Cyg"
+        },
+        {
+          "x": 416.3,
+          "y": 197.7,
+          "mag": 3.98,
+          "color": "#fff0e4",
+          "con": "Cyg"
+        },
+        {
+          "x": 639.5,
+          "y": 536.2,
+          "mag": 4.01,
+          "color": "#faf9ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 992.6,
+          "y": 221.2,
+          "mag": 4.08,
+          "color": "#ffe3cc",
+          "con": "Lyr"
+        },
+        {
+          "x": 274.8,
+          "y": 601.9,
+          "mag": 4.14,
+          "color": "#fdfaff",
+          "con": "Peg"
+        },
+        {
+          "x": 202.7,
+          "y": 311.0,
+          "mag": 4.14,
+          "color": "#ffe2ca",
+          "con": "Lac"
+        },
+        {
+          "x": 568.3,
+          "y": 526.1,
+          "mag": 4.22,
+          "color": "#ffebdc",
+          "con": "Cyg"
+        },
+        {
+          "x": 1031.7,
+          "y": 363.8,
+          "mag": 4.22,
+          "color": "#ffdfc5",
+          "con": "Lyr"
+        },
+        {
+          "x": 455.9,
+          "y": 335.5,
+          "mag": 4.22,
+          "color": "#e5edff",
+          "con": "Cyg"
+        },
+        {
+          "x": 388.7,
+          "y": 109.4,
+          "mag": 4.23,
+          "color": "#dce7ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 197.5,
+          "y": 414.0,
+          "mag": 4.28,
+          "color": "#fffefc",
+          "con": "Peg"
+        },
+        {
+          "x": 1190.3,
+          "y": 339.7,
+          "mag": 4.33,
+          "color": "#ffe8d7",
+          "con": "Lyr"
+        },
+        {
+          "x": 1069.5,
+          "y": 339.3,
+          "mag": 4.34,
+          "color": "#eaf0ff",
+          "con": "Lyr"
+        },
+        {
+          "x": 224.6,
+          "y": 86.6,
+          "mag": 4.34,
+          "color": "#ffddc1",
+          "con": "Lac"
+        },
+        {
+          "x": 935.0,
+          "y": 356.8,
+          "mag": 4.35,
+          "color": "#ffe6d2",
+          "con": "Lyr"
+        },
+        {
+          "x": 438.9,
+          "y": 426.5,
+          "mag": 4.41,
+          "color": "#dce7ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 941.8,
+          "y": 334.4,
+          "mag": 4.43,
+          "color": "#dae6ff",
+          "con": "Lyr",
+          "name": "Aladfar"
+        },
+        {
+          "x": 664.2,
+          "y": 499.1,
+          "mag": 4.43,
+          "color": "#ffe4cf",
+          "con": "Cyg"
+        },
+        {
+          "x": 823.5,
+          "y": 122.8,
+          "mag": 4.49,
+          "color": "#f9f8ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 226.0,
+          "y": 273.4,
+          "mag": 4.5,
+          "color": "#ffe3cd",
+          "con": "Lac"
+        },
+        {
+          "x": 151.6,
+          "y": 138.0,
+          "mag": 4.5,
+          "color": "#ffe5d0",
+          "con": "Lac"
+        },
+        {
+          "x": 700.0,
+          "y": 589.7,
+          "mag": 4.5,
+          "color": "#ffe6d2",
+          "con": "Vul"
+        },
+        {
+          "x": 182.7,
+          "y": 178.8,
+          "mag": 4.52,
+          "color": "#dde8ff",
+          "con": "Lac"
+        },
+        {
+          "x": 569.6,
+          "y": 408.0,
+          "mag": 4.53,
+          "color": "#dde8ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 257.3,
+          "y": 58.1,
+          "mag": 4.55,
+          "color": "#e5edff",
+          "con": "Lac"
+        },
+        {
+          "x": 247.3,
+          "y": 123.8,
+          "mag": 4.55,
+          "color": "#dce7ff",
+          "con": "Lac"
+        },
+        {
+          "x": 520.8,
+          "y": 174.4,
+          "mag": 4.56,
+          "color": "#ffdfc5",
+          "con": "Cyg"
+        },
+        {
+          "x": 533.0,
+          "y": 600.0,
+          "mag": 4.56,
+          "color": "#fff2e7",
+          "con": "Vul"
+        },
+        {
+          "x": 1059.5,
+          "y": 297.8,
+          "mag": 4.59,
+          "color": "#eaefff",
+          "con": "Lyr"
+        },
+        {
+          "x": 623.5,
+          "y": 435.9,
+          "mag": 4.61,
+          "color": "#ffdfc4",
+          "con": "Cyg"
+        }
+      ]
     },
     {
-     "name": "Merak",
-     "hip": 53910,
-     "x": 677.7,
-     "y": 247.6,
-     "mag": 2.34,
-     "color": "#e2ebff"
+      "abbr": "Sco",
+      "name": "Scorpius",
+      "season": "Summer",
+      "bonus": false,
+      "center": {
+        "ra_hours": 16.8492,
+        "dec_deg": -34.2483
+      },
+      "scale_px_per_deg": 22.28,
+      "field_mag_limit": 4.55,
+      "title": "The Scorpion",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": -63.6,
+        "az_deg": 273.6,
+        "visible_tonight": false,
+        "text": "Not visible on December 15, 2026: it is up during daylight, near the Sun. Look for it on summer evenings."
+      },
+      "stars": [
+        {
+          "name": "Shaula",
+          "hip": 85927,
+          "x": 397.3,
+          "y": 439.5,
+          "mag": 1.62,
+          "color": "#d7e4ff"
+        },
+        {
+          "name": "κ Sco",
+          "hip": 86670,
+          "x": 362.5,
+          "y": 488.0,
+          "mag": 2.39,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "ι¹ Sco",
+          "hip": 87073,
+          "x": 343.3,
+          "y": 516.2,
+          "mag": 2.99,
+          "color": "#fffdfa"
+        },
+        {
+          "name": "Sargas",
+          "hip": 86228,
+          "x": 395.9,
+          "y": 575.0,
+          "mag": 1.86,
+          "color": "#fbf9ff"
+        },
+        {
+          "name": "η Sco",
+          "hip": 84143,
+          "x": 500.9,
+          "y": 569.8,
+          "mag": 3.32,
+          "color": "#fffcff"
+        },
+        {
+          "name": "ζ¹ Sco",
+          "hip": 82671,
+          "x": 575.4,
+          "y": 547.1,
+          "mag": 4.7,
+          "color": "#fffcff"
+        },
+        {
+          "name": "Xamidimura",
+          "hip": 82514,
+          "x": 584.0,
+          "y": 449.9,
+          "mag": 3.0,
+          "color": "#d8e5ff"
+        },
+        {
+          "name": "Larawag",
+          "hip": 82396,
+          "x": 591.7,
+          "y": 366.1,
+          "mag": 2.29,
+          "color": "#ffe9d8"
+        },
+        {
+          "name": "Paikauhale",
+          "hip": 81266,
+          "x": 662.5,
+          "y": 231.4,
+          "mag": 2.82,
+          "color": "#d8e4ff"
+        },
+        {
+          "name": "Antares",
+          "hip": 80763,
+          "x": 696.7,
+          "y": 192.2,
+          "mag": 1.06,
+          "color": "#ffd9ba"
+        },
+        {
+          "name": "Dschubba",
+          "hip": 78401,
+          "x": 856.7,
+          "y": 114.2,
+          "mag": 2.29,
+          "color": "#dce7ff"
+        },
+        {
+          "name": "Fang",
+          "hip": 78265,
+          "x": 854.1,
+          "y": 196.2,
+          "mag": 2.89,
+          "color": "#d9e5ff"
+        },
+        {
+          "name": "Acrab",
+          "hip": 78820,
+          "x": 836.6,
+          "y": 45.0,
+          "mag": 2.56,
+          "color": "#dee8ff"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [4, 5],
+        [5, 6],
+        [6, 7],
+        [7, 8],
+        [8, 9],
+        [9, 10],
+        [9, 11],
+        [9, 12]
+      ],
+      "quiz": [9, 0, 10],
+      "field": [
+        {
+          "x": 146.7,
+          "y": 419.5,
+          "mag": 1.79,
+          "color": "#dfe9ff",
+          "con": "Sgr",
+          "name": "Kaus Australis"
+        },
+        {
+          "x": 410.5,
+          "y": 442.4,
+          "mag": 2.7,
+          "color": "#d9e5ff",
+          "con": "Sco",
+          "name": "Lesath"
+        },
+        {
+          "x": 138.2,
+          "y": 311.1,
+          "mag": 2.72,
+          "color": "#ffe3cd",
+          "con": "Sgr",
+          "name": "Kaus Media"
+        },
+        {
+          "x": 913.5,
+          "y": 556.0,
+          "mag": 2.8,
+          "color": "#d7e4ff",
+          "con": "Lup"
+        },
+        {
+          "x": 74.5,
+          "y": 214.8,
+          "mag": 2.82,
+          "color": "#ffecdd",
+          "con": "Sgr",
+          "name": "Kaus Borealis"
+        },
+        {
+          "x": 739.8,
+          "y": 175.1,
+          "mag": 2.9,
+          "color": "#f1f4ff",
+          "con": "Sco",
+          "name": "Alniyat"
+        },
+        {
+          "x": 220.2,
+          "y": 310.5,
+          "mag": 2.98,
+          "color": "#ffeddf",
+          "con": "Sgr",
+          "name": "Alnasl"
+        },
+        {
+          "x": 191.5,
+          "y": 466.6,
+          "mag": 3.1,
+          "color": "#ffdfc5",
+          "con": "Sgr"
+        },
+        {
+          "x": 323.0,
+          "y": 448.1,
+          "mag": 3.19,
+          "color": "#ffe8d5",
+          "con": "Sco",
+          "name": "Fuyue"
+        },
+        {
+          "x": 977.9,
+          "y": 558.8,
+          "mag": 3.22,
+          "color": "#d7e4ff",
+          "con": "Lup"
+        },
+        {
+          "x": 1159.6,
+          "y": 222.4,
+          "mag": 3.25,
+          "color": "#ffddc1",
+          "con": "Lib",
+          "name": "Brachium"
+        },
+        {
+          "x": 428.6,
+          "y": 161.9,
+          "mag": 3.27,
+          "color": "#d9e5ff",
+          "con": "Oph"
+        },
+        {
+          "x": 812.3,
+          "y": 473.2,
+          "mag": 3.42,
+          "color": "#d8e4ff",
+          "con": "Lup"
+        },
+        {
+          "x": 999.1,
+          "y": 457.9,
+          "mag": 3.57,
+          "color": "#ffe0c7",
+          "con": "Lup"
+        },
+        {
+          "x": 961.0,
+          "y": 257.2,
+          "mag": 3.6,
+          "color": "#ffe4ce",
+          "con": "Lib"
+        },
+        {
+          "x": 945.5,
+          "y": 293.6,
+          "mag": 3.66,
+          "color": "#d9e5ff",
+          "con": "Lib"
+        },
+        {
+          "x": 132.2,
+          "y": 96.7,
+          "mag": 3.84,
+          "color": "#eaf0ff",
+          "con": "Sgr",
+          "name": "Polis"
+        },
+        {
+          "x": 854.8,
+          "y": 268.1,
+          "mag": 3.87,
+          "color": "#d8e5ff",
+          "con": "Sco",
+          "name": "Iklil"
+        },
+        {
+          "x": 826.8,
+          "y": 65.1,
+          "mag": 3.93,
+          "color": "#dfe9ff",
+          "con": "Sco"
+        },
+        {
+          "x": 869.7,
+          "y": 371.8,
+          "mag": 3.97,
+          "color": "#dfe9ff",
+          "con": "Lup"
+        },
+        {
+          "x": 801.1,
+          "y": 34.4,
+          "mag": 4.0,
+          "color": "#e4ecff",
+          "con": "Sco",
+          "name": "Jabbah"
+        },
+        {
+          "x": 1187.8,
+          "y": 550.6,
+          "mag": 4.01,
+          "color": "#dae6ff",
+          "con": "Cen"
+        },
+        {
+          "x": 404.3,
+          "y": 144.3,
+          "mag": 4.16,
+          "color": "#f0f3ff",
+          "con": "Oph"
+        },
+        {
+          "x": 654.4,
+          "y": 388.7,
+          "mag": 4.18,
+          "color": "#ffe0c7",
+          "con": "Sco"
+        },
+        {
+          "x": 787.3,
+          "y": 433.6,
+          "mag": 4.22,
+          "color": "#d9e5ff",
+          "con": "Lup"
+        },
+        {
+          "x": 677.8,
+          "y": 377.4,
+          "mag": 4.24,
+          "color": "#d9e5ff",
+          "con": "Sco"
+        },
+        {
+          "x": 387.9,
+          "y": 475.5,
+          "mag": 4.26,
+          "color": "#ffebdb",
+          "con": "Sco"
+        },
+        {
+          "x": 410.9,
+          "y": 274.3,
+          "mag": 4.28,
+          "color": "#faf9ff",
+          "con": "Oph"
+        },
+        {
+          "x": 823.0,
+          "y": 69.7,
+          "mag": 4.31,
+          "color": "#fff2e7",
+          "con": "Sco"
+        },
+        {
+          "x": 465.2,
+          "y": 196.7,
+          "mag": 4.33,
+          "color": "#fff1e6",
+          "con": "Oph",
+          "name": "Guniibuu"
+        },
+        {
+          "x": 894.6,
+          "y": 585.4,
+          "mag": 4.34,
+          "color": "#ffe2cc",
+          "con": "Lup"
+        },
+        {
+          "x": 1052.5,
+          "y": 321.8,
+          "mag": 4.35,
+          "color": "#ffeada",
+          "con": "Lup"
+        },
+        {
+          "x": 427.1,
+          "y": 71.1,
+          "mag": 4.39,
+          "color": "#f9f8ff",
+          "con": "Oph"
+        },
+        {
+          "x": 688.2,
+          "y": 77.1,
+          "mag": 4.45,
+          "color": "#e7eeff",
+          "con": "Oph"
+        },
+        {
+          "x": 733.4,
+          "y": 44.9,
+          "mag": 4.48,
+          "color": "#ffeddf",
+          "con": "Oph"
+        },
+        {
+          "x": 304.0,
+          "y": 238.1,
+          "mag": 4.53,
+          "color": "#fff9f4",
+          "con": "Sgr"
+        },
+        {
+          "x": 989.5,
+          "y": 470.0,
+          "mag": 4.54,
+          "color": "#dae6ff",
+          "con": "Lup"
+        },
+        {
+          "x": 1147.0,
+          "y": 78.8,
+          "mag": 4.54,
+          "color": "#dee8ff",
+          "con": "Lib"
+        },
+        {
+          "x": 745.1,
+          "y": 142.5,
+          "mag": 4.55,
+          "color": "#fff4eb",
+          "con": "Sco"
+        },
+        {
+          "x": 199.6,
+          "y": 267.2,
+          "mag": 4.55,
+          "color": "#ffefe2",
+          "con": "Sgr"
+        }
+      ]
     },
     {
-     "name": "Phecda",
-     "hip": 58001,
-     "x": 512.4,
-     "y": 282.9,
-     "mag": 2.41,
-     "color": "#e3ebff"
+      "abbr": "Lyr",
+      "name": "Lyra",
+      "season": "Summer",
+      "bonus": false,
+      "center": {
+        "ra_hours": 18.8205,
+        "dec_deg": 35.8832
+      },
+      "scale_px_per_deg": 30.0,
+      "field_mag_limit": 5.14,
+      "title": "The Lyre",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 5.3,
+        "az_deg": 314.2,
+        "visible_tonight": true,
+        "text": "Setting by 9 PM on December 15, 2026. Catch it right after dark: look west around 5:40 PM, about halfway up the sky."
+      },
+      "stars": [
+        {
+          "name": "Vega",
+          "hip": 91262,
+          "x": 666.7,
+          "y": 218.2,
+          "mag": 0.03,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "ζ¹ Lyr",
+          "hip": 91971,
+          "x": 621.2,
+          "y": 254.7,
+          "mag": 4.34,
+          "color": "#eaf0ff"
+        },
+        {
+          "name": "Sheliak",
+          "hip": 92420,
+          "x": 589.4,
+          "y": 382.2,
+          "mag": 3.52,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "Sulafat",
+          "hip": 93194,
+          "x": 533.3,
+          "y": 401.8,
+          "mag": 3.25,
+          "color": "#dfe9ff"
+        },
+        {
+          "name": "δ² Lyr",
+          "hip": 92791,
+          "x": 563.1,
+          "y": 275.9,
+          "mag": 4.22,
+          "color": "#ffdfc5"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [4, 1]
+      ],
+      "quiz": [0, 2, 3],
+      "field": [
+        {
+          "x": 47.9,
+          "y": 102.2,
+          "mag": 2.23,
+          "color": "#fff7f0",
+          "con": "Cyg",
+          "name": "Sadr"
+        },
+        {
+          "x": 315.4,
+          "y": 533.8,
+          "mag": 3.05,
+          "color": "#ffeada",
+          "con": "Cyg",
+          "name": "Albireo"
+        },
+        {
+          "x": 1175.9,
+          "y": 206.2,
+          "mag": 3.16,
+          "color": "#ffe2cb",
+          "con": "Her"
+        },
+        {
+          "x": 1022.0,
+          "y": 525.4,
+          "mag": 3.42,
+          "color": "#fff4eb",
+          "con": "Her"
+        },
+        {
+          "x": 937.0,
+          "y": 487.5,
+          "mag": 3.7,
+          "color": "#ffefe2",
+          "con": "Her"
+        },
+        {
+          "x": 872.7,
+          "y": 509.0,
+          "mag": 3.84,
+          "color": "#e0e9ff",
+          "con": "Her"
+        },
+        {
+          "x": 913.7,
+          "y": 243.1,
+          "mag": 3.86,
+          "color": "#ffe4ce",
+          "con": "Her"
+        },
+        {
+          "x": 177.1,
+          "y": 295.2,
+          "mag": 3.89,
+          "color": "#ffecde",
+          "con": "Cyg"
+        },
+        {
+          "x": 561.4,
+          "y": 62.7,
+          "mag": 4.08,
+          "color": "#ffe3cc",
+          "con": "Lyr"
+        },
+        {
+          "x": 1117.7,
+          "y": 209.0,
+          "mag": 4.15,
+          "color": "#e0eaff",
+          "con": "Her"
+        },
+        {
+          "x": 773.2,
+          "y": 294.4,
+          "mag": 4.33,
+          "color": "#ffe8d7",
+          "con": "Lyr"
+        },
+        {
+          "x": 434.2,
+          "y": 233.1,
+          "mag": 4.35,
+          "color": "#ffe6d2",
+          "con": "Lyr"
+        },
+        {
+          "x": 1144.2,
+          "y": 560.2,
+          "mag": 4.41,
+          "color": "#ffe2cb",
+          "con": "Her",
+          "name": "Maasym"
+        },
+        {
+          "x": 928.2,
+          "y": 459.2,
+          "mag": 4.41,
+          "color": "#f8f8ff",
+          "con": "Her"
+        },
+        {
+          "x": 451.6,
+          "y": 203.7,
+          "mag": 4.43,
+          "color": "#dae6ff",
+          "con": "Lyr",
+          "name": "Aladfar"
+        },
+        {
+          "x": 622.8,
+          "y": 194.3,
+          "mag": 4.59,
+          "color": "#eaefff",
+          "con": "Lyr"
+        },
+        {
+          "x": 1155.2,
+          "y": 195.5,
+          "mag": 4.64,
+          "color": "#e3ebff",
+          "con": "Her"
+        },
+        {
+          "x": 103.4,
+          "y": 515.5,
+          "mag": 4.66,
+          "color": "#eaefff",
+          "con": "Vul"
+        },
+        {
+          "x": 623.0,
+          "y": 192.6,
+          "mag": 4.67,
+          "color": "#e9efff",
+          "con": "Lyr"
+        },
+        {
+          "x": 264.9,
+          "y": 460.7,
+          "mag": 4.68,
+          "color": "#ffeee0",
+          "con": "Cyg"
+        },
+        {
+          "x": 330.0,
+          "y": 335.5,
+          "mag": 4.74,
+          "color": "#dae6ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 58.9,
+          "y": 177.4,
+          "mag": 4.77,
+          "color": "#f8f7ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 1189.5,
+          "y": 324.0,
+          "mag": 4.8,
+          "color": "#dae5ff",
+          "con": "Her"
+        },
+        {
+          "x": 616.1,
+          "y": 585.5,
+          "mag": 4.83,
+          "color": "#ffe8d5",
+          "con": "Lyr"
+        },
+        {
+          "x": 263.5,
+          "y": 238.1,
+          "mag": 4.89,
+          "color": "#ffeee1",
+          "con": "Cyg"
+        },
+        {
+          "x": 70.9,
+          "y": 219.8,
+          "mag": 4.93,
+          "color": "#e8eeff",
+          "con": "Cyg"
+        },
+        {
+          "x": 103.8,
+          "y": 225.8,
+          "mag": 4.93,
+          "color": "#dbe6ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 526.1,
+          "y": 418.0,
+          "mag": 4.94,
+          "color": "#ffe1ca",
+          "con": "Lyr"
+        },
+        {
+          "x": 198.1,
+          "y": 192.2,
+          "mag": 4.95,
+          "color": "#dde8ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 835.5,
+          "y": 430.9,
+          "mag": 4.96,
+          "color": "#ffdec2",
+          "con": "Her"
+        },
+        {
+          "x": 364.8,
+          "y": 486.4,
+          "mag": 4.99,
+          "color": "#dce7ff",
+          "con": "Cyg"
+        },
+        {
+          "x": 825.0,
+          "y": 63.3,
+          "mag": 5.0,
+          "color": "#ffefe3",
+          "con": "Her"
+        },
+        {
+          "x": 233.9,
+          "y": 346.1,
+          "mag": 5.0,
+          "color": "#fffefc",
+          "con": "Cyg"
+        },
+        {
+          "x": 870.2,
+          "y": 453.7,
+          "mag": 5.05,
+          "color": "#fffcf8",
+          "con": "Her"
+        },
+        {
+          "x": 1178.6,
+          "y": 74.8,
+          "mag": 5.07,
+          "color": "#ffe6d2",
+          "con": "Her"
+        },
+        {
+          "x": 1015.9,
+          "y": 593.2,
+          "mag": 5.09,
+          "color": "#ffe9d8",
+          "con": "Her"
+        },
+        {
+          "x": 739.9,
+          "y": 192.6,
+          "mag": 5.11,
+          "color": "#e3ebff",
+          "con": "Lyr"
+        },
+        {
+          "x": 782.0,
+          "y": 512.4,
+          "mag": 5.12,
+          "color": "#ebf0ff",
+          "con": "Her"
+        },
+        {
+          "x": 315.2,
+          "y": 533.6,
+          "mag": 5.12,
+          "color": "#dde7ff",
+          "con": "Cyg",
+          "name": "Albireo B"
+        },
+        {
+          "x": 30.9,
+          "y": 269.7,
+          "mag": 5.14,
+          "color": "#fff7f0",
+          "con": "Cyg"
+        }
+      ]
     },
     {
-     "name": "Taiyangshou",
-     "hip": 57399,
-     "x": 511.5,
-     "y": 413.0,
-     "mag": 3.69,
-     "color": "#ffe8d6"
+      "abbr": "Gem",
+      "name": "Gemini",
+      "season": "Winter",
+      "bonus": false,
+      "center": {
+        "ra_hours": 7.0019,
+        "dec_deg": 24.0347
+      },
+      "scale_px_per_deg": 24.89,
+      "field_mag_limit": 5.18,
+      "title": "The Twins",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 34.1,
+        "az_deg": 86.3,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look east, low in the sky."
+      },
+      "stars": [
+        {
+          "name": "Alhena",
+          "hip": 31681,
+          "x": 699.5,
+          "y": 484.2,
+          "mag": 1.93,
+          "color": "#e1eaff"
+        },
+        {
+          "name": "Mekbuda",
+          "hip": 34088,
+          "x": 541.0,
+          "y": 381.2,
+          "mag": 4.01,
+          "color": "#fff0e3"
+        },
+        {
+          "name": "Wasat",
+          "hip": 35550,
+          "x": 448.5,
+          "y": 344.1,
+          "mag": 3.5,
+          "color": "#f7f7ff"
+        },
+        {
+          "name": "λ Gem",
+          "hip": 35350,
+          "x": 455.9,
+          "y": 481.3,
+          "mag": 3.58,
+          "color": "#e6edff"
+        },
+        {
+          "name": "Alzirr",
+          "hip": 32362,
+          "x": 656.0,
+          "y": 575.0,
+          "mag": 3.35,
+          "color": "#fffcff"
+        },
+        {
+          "name": "υ Gem",
+          "hip": 36962,
+          "x": 364.2,
+          "y": 216.5,
+          "mag": 4.06,
+          "color": "#ffe0c7"
+        },
+        {
+          "name": "κ Gem",
+          "hip": 37740,
+          "x": 310.7,
+          "y": 275.7,
+          "mag": 3.57,
+          "color": "#ffefe2"
+        },
+        {
+          "name": "Pollux",
+          "hip": 37826,
+          "x": 313.1,
+          "y": 183.7,
+          "mag": 1.16,
+          "color": "#ffeddf"
+        },
+        {
+          "name": "ι Gem",
+          "hip": 36046,
+          "x": 422.6,
+          "y": 197.4,
+          "mag": 3.78,
+          "color": "#ffecdd"
+        },
+        {
+          "name": "τ Gem",
+          "hip": 34693,
+          "x": 504.6,
+          "y": 139.0,
+          "mag": 4.41,
+          "color": "#ffe6d2"
+        },
+        {
+          "name": "Castor",
+          "hip": 36850,
+          "x": 379.4,
+          "y": 90.8,
+          "mag": 1.58,
+          "color": "#e2ebff"
+        },
+        {
+          "name": "θ Gem",
+          "hip": 33018,
+          "x": 602.7,
+          "y": 45.0,
+          "mag": 3.6,
+          "color": "#e5edff"
+        },
+        {
+          "name": "Mebsuta",
+          "hip": 32246,
+          "x": 655.6,
+          "y": 266.2,
+          "mag": 3.06,
+          "color": "#ffe3cd"
+        },
+        {
+          "name": "ν Gem",
+          "hip": 30883,
+          "x": 747.5,
+          "y": 385.9,
+          "mag": 4.13,
+          "color": "#dce7ff"
+        },
+        {
+          "name": "Tejat",
+          "hip": 30343,
+          "x": 779.4,
+          "y": 326.1,
+          "mag": 2.87,
+          "color": "#ffdec3"
+        },
+        {
+          "name": "Propus",
+          "hip": 29655,
+          "x": 827.0,
+          "y": 323.0,
+          "mag": 3.31,
+          "color": "#ffdec4"
+        },
+        {
+          "name": "1 Gem",
+          "hip": 28734,
+          "x": 889.3,
+          "y": 298.3,
+          "mag": 4.16,
+          "color": "#fff2e7"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [2, 5],
+        [5, 6],
+        [5, 7],
+        [5, 8],
+        [8, 9],
+        [9, 10],
+        [9, 11],
+        [9, 12],
+        [12, 13],
+        [12, 14],
+        [14, 15],
+        [15, 16]
+      ],
+      "quiz": [10, 7, 0],
+      "field": [
+        {
+          "x": 1099.8,
+          "y": 127.5,
+          "mag": 1.65,
+          "color": "#dbe6ff",
+          "con": "Tau",
+          "name": "Elnath"
+        },
+        {
+          "x": 1060.3,
+          "y": 334.4,
+          "mag": 2.97,
+          "color": "#dae6ff",
+          "con": "Tau",
+          "name": "Tianguan"
+        },
+        {
+          "x": 408.9,
+          "y": 95.6,
+          "mag": 4.16,
+          "color": "#f3f5ff",
+          "con": "Gem"
+        },
+        {
+          "x": 326.1,
+          "y": 163.0,
+          "mag": 4.23,
+          "color": "#ffead9",
+          "con": "Gem"
+        },
+        {
+          "x": 1106.6,
+          "y": 397.0,
+          "mag": 4.32,
+          "color": "#ffd7b5",
+          "con": "Tau"
+        },
+        {
+          "x": 809.8,
+          "y": 146.6,
+          "mag": 4.32,
+          "color": "#ffecdd",
+          "con": "Aur"
+        },
+        {
+          "x": 957.3,
+          "y": 368.9,
+          "mag": 4.39,
+          "color": "#fffaf4",
+          "con": "Ori"
+        },
+        {
+          "x": 889.4,
+          "y": 517.9,
+          "mag": 4.42,
+          "color": "#dae6ff",
+          "con": "Ori"
+        },
+        {
+          "x": 862.9,
+          "y": 534.0,
+          "mag": 4.45,
+          "color": "#d9e5ff",
+          "con": "Ori"
+        },
+        {
+          "x": 663.9,
+          "y": 566.3,
+          "mag": 4.49,
+          "color": "#ffe8d7",
+          "con": "Gem"
+        },
+        {
+          "x": 378.7,
+          "y": 596.2,
+          "mag": 4.55,
+          "color": "#ffe6d2",
+          "con": "CMi"
+        },
+        {
+          "x": 940.9,
+          "y": 180.1,
+          "mag": 4.56,
+          "color": "#e0eaff",
+          "con": "Tau"
+        },
+        {
+          "x": 898.6,
+          "y": 377.8,
+          "mag": 4.64,
+          "color": "#edf1ff",
+          "con": "Ori"
+        },
+        {
+          "x": 122.2,
+          "y": 433.1,
+          "mag": 4.67,
+          "color": "#fffcf8",
+          "con": "Cnc",
+          "name": "Tegmine"
+        },
+        {
+          "x": 1044.9,
+          "y": 40.6,
+          "mag": 4.71,
+          "color": "#f0f3ff",
+          "con": "Aur"
+        },
+        {
+          "x": 598.0,
+          "y": 568.3,
+          "mag": 4.73,
+          "color": "#f3f5ff",
+          "con": "Gem"
+        },
+        {
+          "x": 918.4,
+          "y": 226.0,
+          "mag": 4.81,
+          "color": "#dde8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 1054.5,
+          "y": 458.2,
+          "mag": 4.84,
+          "color": "#dbe7ff",
+          "con": "Tau"
+        },
+        {
+          "x": 976.5,
+          "y": 254.8,
+          "mag": 4.88,
+          "color": "#ffecdd",
+          "con": "Tau"
+        },
+        {
+          "x": 1122.0,
+          "y": 304.5,
+          "mag": 4.88,
+          "color": "#dbe6ff",
+          "con": "Tau"
+        },
+        {
+          "x": 1013.6,
+          "y": 566.4,
+          "mag": 4.89,
+          "color": "#dee8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 288.6,
+          "y": 424.0,
+          "mag": 4.89,
+          "color": "#ffe2cb",
+          "con": "Gem"
+        },
+        {
+          "x": 359.5,
+          "y": 19.2,
+          "mag": 4.89,
+          "color": "#fbfaff",
+          "con": "Gem",
+          "name": "Jishui"
+        },
+        {
+          "x": 208.0,
+          "y": 178.0,
+          "mag": 4.94,
+          "color": "#ffe9d8",
+          "con": "Gem"
+        },
+        {
+          "x": 857.9,
+          "y": 484.2,
+          "mag": 4.95,
+          "color": "#dae6ff",
+          "con": "Ori"
+        },
+        {
+          "x": 1176.7,
+          "y": 291.6,
+          "mag": 4.96,
+          "color": "#ffefe2",
+          "con": "Tau"
+        },
+        {
+          "x": 263.4,
+          "y": 211.0,
+          "mag": 4.97,
+          "color": "#e5edff",
+          "con": "Gem"
+        },
+        {
+          "x": 1165.1,
+          "y": 422.9,
+          "mag": 5.0,
+          "color": "#fffbf7",
+          "con": "Tau"
+        },
+        {
+          "x": 400.0,
+          "y": 193.1,
+          "mag": 5.01,
+          "color": "#ffead9",
+          "con": "Gem"
+        },
+        {
+          "x": 327.6,
+          "y": 447.6,
+          "mag": 5.04,
+          "color": "#ffdec3",
+          "con": "Gem"
+        },
+        {
+          "x": 838.4,
+          "y": 586.1,
+          "mag": 5.04,
+          "color": "#fefbff",
+          "con": "Ori"
+        },
+        {
+          "x": 432.2,
+          "y": 266.8,
+          "mag": 5.04,
+          "color": "#fff0e3",
+          "con": "Gem"
+        },
+        {
+          "x": 402.9,
+          "y": 188.2,
+          "mag": 5.07,
+          "color": "#e6edff",
+          "con": "Gem"
+        },
+        {
+          "x": 484.2,
+          "y": 491.5,
+          "mag": 5.07,
+          "color": "#ffddc2",
+          "con": "Gem"
+        },
+        {
+          "x": 436.4,
+          "y": 382.3,
+          "mag": 5.09,
+          "color": "#ffe0c7",
+          "con": "Gem"
+        },
+        {
+          "x": 107.8,
+          "y": 178.8,
+          "mag": 5.13,
+          "color": "#fffefb",
+          "con": "Cnc"
+        },
+        {
+          "x": 153.9,
+          "y": 556.4,
+          "mag": 5.14,
+          "color": "#e2eaff",
+          "con": "Cnc"
+        },
+        {
+          "x": 902.6,
+          "y": 389.0,
+          "mag": 5.14,
+          "color": "#dde7ff",
+          "con": "Ori"
+        },
+        {
+          "x": 312.4,
+          "y": 44.7,
+          "mag": 5.14,
+          "color": "#ffdec3",
+          "con": "Gem"
+        },
+        {
+          "x": 1028.5,
+          "y": 212.6,
+          "mag": 5.18,
+          "color": "#dae6ff",
+          "con": "Tau"
+        }
+      ]
     },
     {
-     "name": "ψ UMa",
-     "hip": 54539,
-     "x": 637.3,
-     "y": 500.1,
-     "mag": 3.0,
-     "color": "#ffe9d8"
+      "abbr": "Tau",
+      "name": "Taurus",
+      "season": "Winter",
+      "bonus": false,
+      "center": {
+        "ra_hours": 4.4635,
+        "dec_deg": 18.6116
+      },
+      "scale_px_per_deg": 26.18,
+      "field_mag_limit": 4.88,
+      "title": "The Bull",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 58.3,
+        "az_deg": 126.1,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look southeast, high up."
+      },
+      "stars": [
+        {
+          "name": "Elnath",
+          "hip": 25428,
+          "x": 260.5,
+          "y": 45.0,
+          "mag": 1.65,
+          "color": "#dbe6ff"
+        },
+        {
+          "name": "τ Tau",
+          "hip": 21881,
+          "x": 520.2,
+          "y": 216.0,
+          "mag": 4.27,
+          "color": "#dce7ff"
+        },
+        {
+          "name": "Ain",
+          "hip": 20889,
+          "x": 602.6,
+          "y": 316.1,
+          "mag": 3.53,
+          "color": "#ffecde"
+        },
+        {
+          "name": "Aldebaran",
+          "hip": 21421,
+          "x": 556.6,
+          "y": 385.9,
+          "mag": 0.87,
+          "color": "#ffe0c7"
+        },
+        {
+          "name": "Tianguan",
+          "hip": 26451,
+          "x": 169.5,
+          "y": 240.5,
+          "mag": 2.97,
+          "color": "#dae6ff"
+        },
+        {
+          "name": "Prima Hyadum",
+          "hip": 20205,
+          "x": 658.2,
+          "y": 409.0,
+          "mag": 3.65,
+          "color": "#ffeddf"
+        },
+        {
+          "name": "Secunda Hyadum",
+          "hip": 20455,
+          "x": 638.0,
+          "y": 358.9,
+          "mag": 3.77,
+          "color": "#ffeddf"
+        },
+        {
+          "name": "λ Tau",
+          "hip": 18724,
+          "x": 782.7,
+          "y": 489.7,
+          "mag": 3.41,
+          "color": "#dce7ff"
+        },
+        {
+          "name": "ο Tau",
+          "hip": 15900,
+          "x": 1030.5,
+          "y": 575.0,
+          "mag": 3.61,
+          "color": "#fff0e4"
+        },
+        {
+          "name": "Chamukuy",
+          "hip": 20894,
+          "x": 602.2,
+          "y": 402.9,
+          "mag": 3.4,
+          "color": "#e9efff"
+        },
+        {
+          "name": "δ³ Tau",
+          "hip": 20648,
+          "x": 622.0,
+          "y": 348.9,
+          "mag": 4.3,
+          "color": "#e3ebff"
+        },
+        {
+          "name": "Atlas",
+          "hip": 17847,
+          "x": 841.4,
+          "y": 180.0,
+          "mag": 3.62,
+          "color": "#dee8ff"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [3, 4],
+        [5, 6],
+        [5, 7],
+        [7, 8],
+        [3, 2],
+        [3, 9],
+        [9, 5],
+        [2, 10],
+        [10, 6],
+        [6, 11]
+      ],
+      "quiz": [3, 0, 2],
+      "field": [
+        {
+          "x": 851.6,
+          "y": 177.9,
+          "mag": 2.85,
+          "color": "#dde8ff",
+          "con": "Tau",
+          "name": "Alcyone"
+        },
+        {
+          "x": 156.5,
+          "y": 548.3,
+          "mag": 3.39,
+          "color": "#dae6ff",
+          "con": "Ori",
+          "name": "Meissa"
+        },
+        {
+          "x": 867.7,
+          "y": 176.5,
+          "mag": 3.72,
+          "color": "#dce7ff",
+          "con": "Tau",
+          "name": "Electra"
+        },
+        {
+          "x": 1012.2,
+          "y": 556.2,
+          "mag": 3.73,
+          "color": "#dde8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 861.4,
+          "y": 170.2,
+          "mag": 3.87,
+          "color": "#dee8ff",
+          "con": "Tau",
+          "name": "Maia"
+        },
+        {
+          "x": 424.2,
+          "y": 462.2,
+          "mag": 4.06,
+          "color": "#ffe9d7",
+          "con": "Ori"
+        },
+        {
+          "x": 142.2,
+          "y": 565.7,
+          "mag": 4.09,
+          "color": "#ffeee1",
+          "con": "Ori"
+        },
+        {
+          "x": 859.0,
+          "y": 181.6,
+          "mag": 4.14,
+          "color": "#dee9ff",
+          "con": "Tau",
+          "name": "Merope"
+        },
+        {
+          "x": 979.4,
+          "y": 469.7,
+          "mag": 4.14,
+          "color": "#ffead9",
+          "con": "Tau"
+        },
+        {
+          "x": 622.4,
+          "y": 234.5,
+          "mag": 4.21,
+          "color": "#e7eeff",
+          "con": "Tau"
+        },
+        {
+          "x": 556.5,
+          "y": 553.8,
+          "mag": 4.25,
+          "color": "#eaefff",
+          "con": "Tau"
+        },
+        {
+          "x": 541.0,
+          "y": 491.1,
+          "mag": 4.27,
+          "color": "#e6edff",
+          "con": "Tau"
+        },
+        {
+          "x": 688.2,
+          "y": 587.6,
+          "mag": 4.27,
+          "color": "#dee8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 616.7,
+          "y": 220.8,
+          "mag": 4.28,
+          "color": "#eff2ff",
+          "con": "Tau"
+        },
+        {
+          "x": 865.1,
+          "y": 167.2,
+          "mag": 4.3,
+          "color": "#dce7ff",
+          "con": "Tau",
+          "name": "Taygeta"
+        },
+        {
+          "x": 198.9,
+          "y": 313.1,
+          "mag": 4.32,
+          "color": "#ffd7b5",
+          "con": "Tau"
+        },
+        {
+          "x": 1092.1,
+          "y": 274.4,
+          "mag": 4.35,
+          "color": "#ffecdd",
+          "con": "Ari",
+          "name": "Botein"
+        },
+        {
+          "x": 457.5,
+          "y": 586.6,
+          "mag": 4.35,
+          "color": "#e1eaff",
+          "con": "Ori"
+        },
+        {
+          "x": 748.4,
+          "y": 237.4,
+          "mag": 4.36,
+          "color": "#ffebdb",
+          "con": "Tau"
+        },
+        {
+          "x": 157.5,
+          "y": 560.9,
+          "mag": 4.39,
+          "color": "#dae6ff",
+          "con": "Ori"
+        },
+        {
+          "x": 53.6,
+          "y": 250.7,
+          "mag": 4.39,
+          "color": "#fffaf4",
+          "con": "Ori"
+        },
+        {
+          "x": 1009.1,
+          "y": 25.3,
+          "mag": 4.47,
+          "color": "#ffdfc6",
+          "con": "Ari"
+        },
+        {
+          "x": 616.8,
+          "y": 409.5,
+          "mag": 4.48,
+          "color": "#eef2ff",
+          "con": "Tau"
+        },
+        {
+          "x": 86.5,
+          "y": 47.3,
+          "mag": 4.56,
+          "color": "#e0eaff",
+          "con": "Tau"
+        },
+        {
+          "x": 391.1,
+          "y": 246.8,
+          "mag": 4.62,
+          "color": "#e8eeff",
+          "con": "Tau"
+        },
+        {
+          "x": 1171.8,
+          "y": 219.3,
+          "mag": 4.63,
+          "color": "#e3ebff",
+          "con": "Ari"
+        },
+        {
+          "x": 430.4,
+          "y": 552.3,
+          "mag": 4.64,
+          "color": "#e5ecff",
+          "con": "Ori"
+        },
+        {
+          "x": 373.5,
+          "y": 410.1,
+          "mag": 4.65,
+          "color": "#dee8ff",
+          "con": "Ori"
+        },
+        {
+          "x": 569.3,
+          "y": 429.7,
+          "mag": 4.65,
+          "color": "#eef2ff",
+          "con": "Tau"
+        },
+        {
+          "x": 535.3,
+          "y": 401.1,
+          "mag": 4.67,
+          "color": "#e8eeff",
+          "con": "Tau"
+        },
+        {
+          "x": 615.2,
+          "y": 433.3,
+          "mag": 4.69,
+          "color": "#ffeddf",
+          "con": "Tau"
+        },
+        {
+          "x": 449.7,
+          "y": 443.3,
+          "mag": 4.71,
+          "color": "#ffdbbd",
+          "con": "Ori"
+        },
+        {
+          "x": 590.3,
+          "y": 394.4,
+          "mag": 4.78,
+          "color": "#e9efff",
+          "con": "Tau"
+        },
+        {
+          "x": 630.8,
+          "y": 361.6,
+          "mag": 4.8,
+          "color": "#e8eeff",
+          "con": "Tau"
+        },
+        {
+          "x": 49.5,
+          "y": 88.7,
+          "mag": 4.81,
+          "color": "#dde8ff",
+          "con": "Tau"
+        },
+        {
+          "x": 340.5,
+          "y": 403.5,
+          "mag": 4.81,
+          "color": "#f2f4ff",
+          "con": "Ori"
+        },
+        {
+          "x": 698.5,
+          "y": 577.5,
+          "mag": 4.84,
+          "color": "#fff3e9",
+          "con": "Tau"
+        },
+        {
+          "x": 132.0,
+          "y": 363.6,
+          "mag": 4.84,
+          "color": "#dbe7ff",
+          "con": "Tau"
+        },
+        {
+          "x": 1066.3,
+          "y": 240.9,
+          "mag": 4.87,
+          "color": "#e0eaff",
+          "con": "Ari"
+        },
+        {
+          "x": 236.8,
+          "y": 225.7,
+          "mag": 4.88,
+          "color": "#dbe6ff",
+          "con": "Tau"
+        },
+        {
+          "x": 104.6,
+          "y": 136.9,
+          "mag": 4.88,
+          "color": "#ffecdd",
+          "con": "Tau"
+        }
+      ]
     },
     {
-     "name": "Tania Borealis",
-     "hip": 50372,
-     "x": 843.4,
-     "y": 530.5,
-     "mag": 3.45,
-     "color": "#e2ebff"
+      "abbr": "UMi",
+      "name": "Ursa Minor",
+      "season": "Year-round",
+      "bonus": false,
+      "center": {
+        "ra_hours": 15.7633,
+        "dec_deg": 80.0188
+      },
+      "scale_px_per_deg": 27.98,
+      "field_mag_limit": 5.25,
+      "title": "The Little Bear",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 31.0,
+        "az_deg": 356.9,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look north, low in the sky. Never sets in NY."
+      },
+      "stars": [
+        {
+          "name": "Polaris",
+          "hip": 11767,
+          "x": 569.8,
+          "y": 45.0,
+          "mag": 1.97,
+          "color": "#fff8f2"
+        },
+        {
+          "name": "Yildun",
+          "hip": 85822,
+          "x": 533.3,
+          "y": 152.5,
+          "mag": 4.35,
+          "color": "#e2eaff"
+        },
+        {
+          "name": "ε UMi",
+          "hip": 82080,
+          "x": 518.7,
+          "y": 283.3,
+          "mag": 4.21,
+          "color": "#fff0e4"
+        },
+        {
+          "name": "ζ UMi",
+          "hip": 77055,
+          "x": 579.0,
+          "y": 409.6,
+          "mag": 4.29,
+          "color": "#e2ebff"
+        },
+        {
+          "name": "η UMi",
+          "hip": 79822,
+          "x": 521.8,
+          "y": 463.2,
+          "mag": 4.95,
+          "color": "#f9f8ff"
+        },
+        {
+          "name": "Pherkad",
+          "hip": 75097,
+          "x": 631.6,
+          "y": 575.0,
+          "mag": 3.0,
+          "color": "#e3ecff"
+        },
+        {
+          "name": "Kochab",
+          "hip": 72607,
+          "x": 681.3,
+          "y": 499.7,
+          "mag": 2.07,
+          "color": "#ffe1ca"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [3, 4],
+        [4, 5],
+        [5, 6],
+        [6, 3]
+      ],
+      "quiz": [0, 6, 5],
+      "field": [
+        {
+          "x": 74.1,
+          "y": 468.1,
+          "mag": 3.07,
+          "color": "#ffeddf",
+          "con": "Dra",
+          "name": "Altais"
+        },
+        {
+          "x": 272.2,
+          "y": 449.1,
+          "mag": 3.55,
+          "color": "#fffdfb",
+          "con": "Dra"
+        },
+        {
+          "x": 1110.7,
+          "y": 334.5,
+          "mag": 3.82,
+          "color": "#ffdec4",
+          "con": "Dra",
+          "name": "Giausar"
+        },
+        {
+          "x": 83.1,
+          "y": 347.5,
+          "mag": 3.84,
+          "color": "#fff0e4",
+          "con": "Dra"
+        },
+        {
+          "x": 1003.8,
+          "y": 454.9,
+          "mag": 3.85,
+          "color": "#dce7ff",
+          "con": "Dra"
+        },
+        {
+          "x": 247.6,
+          "y": 481.3,
+          "mag": 4.22,
+          "color": "#dde7ff",
+          "con": "Dra"
+        },
+        {
+          "x": 709.8,
+          "y": 446.1,
+          "mag": 4.25,
+          "color": "#ffe2cb",
+          "con": "UMi"
+        },
+        {
+          "x": 824.8,
+          "y": 55.6,
+          "mag": 4.28,
+          "color": "#ffe1c9",
+          "con": "Dra"
+        },
+        {
+          "x": 258.1,
+          "y": 210.6,
+          "mag": 4.38,
+          "color": "#dfe9ff",
+          "con": "Cep"
+        },
+        {
+          "x": 202.6,
+          "y": 357.0,
+          "mag": 4.45,
+          "color": "#ffe6d3",
+          "con": "Dra"
+        },
+        {
+          "x": 1175.5,
+          "y": 35.1,
+          "mag": 4.54,
+          "color": "#fff3ea",
+          "con": "UMa"
+        },
+        {
+          "x": 26.4,
+          "y": 74.6,
+          "mag": 4.55,
+          "color": "#ffead9",
+          "con": "Cep"
+        },
+        {
+          "x": 334.0,
+          "y": 508.6,
+          "mag": 4.57,
+          "color": "#fefbff",
+          "con": "Dra",
+          "name": "Dziban"
+        },
+        {
+          "x": 10.9,
+          "y": 486.7,
+          "mag": 4.6,
+          "color": "#e2ebff",
+          "con": "Dra"
+        },
+        {
+          "x": 89.9,
+          "y": 390.4,
+          "mag": 4.67,
+          "color": "#fff3e9",
+          "con": "Dra",
+          "name": "Alsafi"
+        },
+        {
+          "x": 421.6,
+          "y": 16.7,
+          "mag": 4.7,
+          "color": "#ffe2cc",
+          "con": "Cep"
+        },
+        {
+          "x": 387.0,
+          "y": 12.1,
+          "mag": 4.77,
+          "color": "#ffe6d3",
+          "con": "Cep"
+        },
+        {
+          "x": 298.3,
+          "y": 601.1,
+          "mag": 4.77,
+          "color": "#fefbff",
+          "con": "Dra"
+        },
+        {
+          "x": 58.0,
+          "y": 9.8,
+          "mag": 4.79,
+          "color": "#ffefe2",
+          "con": "Cep"
+        },
+        {
+          "x": 718.9,
+          "y": 386.6,
+          "mag": 4.8,
+          "color": "#ffe3ce",
+          "con": "UMi"
+        },
+        {
+          "x": 188.1,
+          "y": 430.9,
+          "mag": 4.82,
+          "color": "#ffe9d7",
+          "con": "Dra"
+        },
+        {
+          "x": 128.0,
+          "y": 606.9,
+          "mag": 4.82,
+          "color": "#ffe8d6",
+          "con": "Dra",
+          "name": "Fafnir"
+        },
+        {
+          "x": 977.6,
+          "y": 154.2,
+          "mag": 4.86,
+          "color": "#ffeee1",
+          "con": "Dra"
+        },
+        {
+          "x": 996.5,
+          "y": 452.4,
+          "mag": 4.95,
+          "color": "#ffe5d0",
+          "con": "Dra"
+        },
+        {
+          "x": 598.5,
+          "y": 421.4,
+          "mag": 5.0,
+          "color": "#ffe0c6",
+          "con": "UMi"
+        },
+        {
+          "x": 1169.6,
+          "y": 218.9,
+          "mag": 5.01,
+          "color": "#ffe3cc",
+          "con": "UMa"
+        },
+        {
+          "x": 1022.9,
+          "y": 460.3,
+          "mag": 5.01,
+          "color": "#ffdec3",
+          "con": "Dra"
+        },
+        {
+          "x": 389.3,
+          "y": 382.4,
+          "mag": 5.02,
+          "color": "#fffcf9",
+          "con": "Dra"
+        },
+        {
+          "x": 639.5,
+          "y": 574.4,
+          "mag": 5.02,
+          "color": "#ffe3ce",
+          "con": "UMi"
+        },
+        {
+          "x": 83.6,
+          "y": 35.8,
+          "mag": 5.04,
+          "color": "#fffbff",
+          "con": "Cep"
+        },
+        {
+          "x": 649.2,
+          "y": 20.2,
+          "mag": 5.05,
+          "color": "#ffdec4",
+          "con": "Cep"
+        },
+        {
+          "x": 282.6,
+          "y": 308.1,
+          "mag": 5.11,
+          "color": "#f2f4ff",
+          "con": "Dra"
+        },
+        {
+          "x": 856.9,
+          "y": 276.7,
+          "mag": 5.14,
+          "color": "#f6f6ff",
+          "con": "Cam"
+        },
+        {
+          "x": 1097.7,
+          "y": 58.6,
+          "mag": 5.15,
+          "color": "#ffecdd",
+          "con": "UMa"
+        },
+        {
+          "x": 805.4,
+          "y": 601.7,
+          "mag": 5.18,
+          "color": "#ffdfc4",
+          "con": "UMi"
+        },
+        {
+          "x": 57.9,
+          "y": 71.4,
+          "mag": 5.18,
+          "color": "#ffebdb",
+          "con": "Cep"
+        },
+        {
+          "x": 167.8,
+          "y": 204.6,
+          "mag": 5.18,
+          "color": "#e5edff",
+          "con": "Dra"
+        },
+        {
+          "x": 1104.8,
+          "y": 345.2,
+          "mag": 5.19,
+          "color": "#ffede0",
+          "con": "Dra"
+        },
+        {
+          "x": 1051.6,
+          "y": 590.3,
+          "mag": 5.23,
+          "color": "#f1f4ff",
+          "con": "Dra",
+          "name": "Taiyi"
+        },
+        {
+          "x": 259.5,
+          "y": 387.0,
+          "mag": 5.25,
+          "color": "#ffeee1",
+          "con": "Dra"
+        },
+        {
+          "x": 784.0,
+          "y": 107.4,
+          "mag": 5.25,
+          "color": "#faf9ff",
+          "con": "Cam"
+        }
+      ]
     },
     {
-     "name": "Tania Australis",
-     "hip": 50801,
-     "x": 825.8,
-     "y": 563.8,
-     "mag": 3.06,
-     "color": "#ffdec4"
-    },
-    {
-     "name": "φ UMa",
-     "hip": 48402,
-     "x": 892.3,
-     "y": 278.6,
-     "mag": 4.55,
-     "color": "#e2ebff"
-    },
-    {
-     "name": "θ UMa",
-     "hip": 46853,
-     "x": 966.4,
-     "y": 313.7,
-     "mag": 3.17,
-     "color": "#fffefc"
-    },
-    {
-     "name": "Alkaphrah",
-     "hip": 44471,
-     "x": 1101.6,
-     "y": 376.0,
-     "mag": 3.57,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "Talitha",
-     "hip": 44127,
-     "x": 1110.0,
-     "y": 351.6,
-     "mag": 3.12,
-     "color": "#ecf1ff"
-    },
-    {
-     "name": "υ UMa",
-     "hip": 48319,
-     "x": 873.2,
-     "y": 173.7,
-     "mag": 3.78,
-     "color": "#f0f3ff"
-    },
-    {
-     "name": "Muscida",
-     "hip": 41704,
-     "x": 1072.0,
-     "y": 56.2,
-     "mag": 3.35,
-     "color": "#fff1e6"
-    },
-    {
-     "name": "23 UMa",
-     "hip": 46733,
-     "x": 901.4,
-     "y": 75.9,
-     "mag": 3.65,
-     "color": "#f6f6ff"
+      "abbr": "And",
+      "name": "Andromeda",
+      "season": "Autumn",
+      "bonus": true,
+      "center": {
+        "ra_hours": 0.9366,
+        "dec_deg": 36.5622
+      },
+      "scale_px_per_deg": 30.0,
+      "field_mag_limit": 5.45,
+      "title": "The Chained Princess",
+      "nyc": {
+        "time": "9:00 PM EST, Dec 15, 2026",
+        "alt_deg": 69.2,
+        "az_deg": 267.5,
+        "visible_tonight": true,
+        "text": "At 9 PM on December 15, 2026, look west, high up."
+      },
+      "stars": [
+        {
+          "name": "Alpheratz",
+          "hip": 677,
+          "x": 950.2,
+          "y": 520.6,
+          "mag": 2.07,
+          "color": "#dfe9ff"
+        },
+        {
+          "name": "δ And",
+          "hip": 3092,
+          "x": 740.8,
+          "y": 481.0,
+          "mag": 3.27,
+          "color": "#ffe6d2"
+        },
+        {
+          "name": "Mirach",
+          "hip": 5447,
+          "x": 549.0,
+          "y": 338.3,
+          "mag": 2.07,
+          "color": "#ffdfc5"
+        },
+        {
+          "name": "Almach",
+          "hip": 9640,
+          "x": 249.8,
+          "y": 99.4,
+          "mag": 2.1,
+          "color": "#ffe3ce"
+        },
+        {
+          "name": "μ And",
+          "hip": 4436,
+          "x": 628.3,
+          "y": 253.3,
+          "mag": 3.86,
+          "color": "#e7eeff"
+        },
+        {
+          "name": "ν And",
+          "hip": 3881,
+          "x": 667.7,
+          "y": 175.4,
+          "mag": 4.53,
+          "color": "#dbe6ff"
+        }
+      ],
+      "links": [
+        [0, 1],
+        [1, 2],
+        [3, 2],
+        [2, 4],
+        [4, 5]
+      ],
+      "quiz": [0, 2, 3],
+      "field": [
+        {
+          "x": 173.0,
+          "y": 316.3,
+          "mag": 3.0,
+          "color": "#e7eeff",
+          "con": "Tri"
+        },
+        {
+          "x": 253.4,
+          "y": 498.6,
+          "mag": 3.42,
+          "color": "#fffefb",
+          "con": "Tri",
+          "name": "Mothallah"
+        },
+        {
+          "x": 114.8,
+          "y": 341.5,
+          "mag": 4.03,
+          "color": "#e2eaff",
+          "con": "Tri"
+        },
+        {
+          "x": 401.3,
+          "y": 152.3,
+          "mag": 4.1,
+          "color": "#fffcf8",
+          "con": "And",
+          "name": "Titawin"
+        },
+        {
+          "x": 1047.5,
+          "y": 27.9,
+          "mag": 4.15,
+          "color": "#dee8ff",
+          "con": "And"
+        },
+        {
+          "x": 1067.3,
+          "y": 57.7,
+          "mag": 4.29,
+          "color": "#dde8ff",
+          "con": "And"
+        },
+        {
+          "x": 752.3,
+          "y": 394.0,
+          "mag": 4.34,
+          "color": "#dbe7ff",
+          "con": "And"
+        },
+        {
+          "x": 748.0,
+          "y": 528.0,
+          "mag": 4.34,
+          "color": "#fff0e5",
+          "con": "And"
+        },
+        {
+          "x": 860.0,
+          "y": 293.5,
+          "mag": 4.51,
+          "color": "#e3ebff",
+          "con": "And"
+        },
+        {
+          "x": 530.5,
+          "y": 504.8,
+          "mag": 4.51,
+          "color": "#ffeada",
+          "con": "Psc"
+        },
+        {
+          "x": 861.6,
+          "y": 235.6,
+          "mag": 4.61,
+          "color": "#e3ecff",
+          "con": "And"
+        },
+        {
+          "x": 474.0,
+          "y": 589.2,
+          "mag": 4.74,
+          "color": "#e2ebff",
+          "con": "Psc"
+        },
+        {
+          "x": 196.8,
+          "y": 230.1,
+          "mag": 4.78,
+          "color": "#e6edff",
+          "con": "And"
+        },
+        {
+          "x": 463.5,
+          "y": 35.7,
+          "mag": 4.83,
+          "color": "#fcfaff",
+          "con": "And"
+        },
+        {
+          "x": 119.1,
+          "y": 330.2,
+          "mag": 4.84,
+          "color": "#fff9f4",
+          "con": "Tri"
+        },
+        {
+          "x": 207.9,
+          "y": 29.4,
+          "mag": 4.84,
+          "color": "#ffe1c9",
+          "con": "And"
+        },
+        {
+          "x": 492.3,
+          "y": 34.5,
+          "mag": 4.87,
+          "color": "#ffebdb",
+          "con": "And",
+          "name": "Adhil"
+        },
+        {
+          "x": 1116.3,
+          "y": 490.6,
+          "mag": 4.93,
+          "color": "#ffefe2",
+          "con": "Peg"
+        },
+        {
+          "x": 125.1,
+          "y": 456.9,
+          "mag": 4.94,
+          "color": "#fff4ea",
+          "con": "Tri"
+        },
+        {
+          "x": 377.2,
+          "y": 112.0,
+          "mag": 4.96,
+          "color": "#fff9f3",
+          "con": "And"
+        },
+        {
+          "x": 376.8,
+          "y": 174.7,
+          "mag": 4.96,
+          "color": "#dee8ff",
+          "con": "And"
+        },
+        {
+          "x": 1173.1,
+          "y": 417.7,
+          "mag": 4.97,
+          "color": "#ffe3cd",
+          "con": "Peg"
+        },
+        {
+          "x": 118.5,
+          "y": 597.1,
+          "mag": 4.98,
+          "color": "#f4f5ff",
+          "con": "Ari"
+        },
+        {
+          "x": 397.0,
+          "y": 59.7,
+          "mag": 5.01,
+          "color": "#fff0e4",
+          "con": "And"
+        },
+        {
+          "x": 567.2,
+          "y": 87.7,
+          "mag": 5.04,
+          "color": "#e6edff",
+          "con": "And"
+        },
+        {
+          "x": 736.6,
+          "y": 69.0,
+          "mag": 5.14,
+          "color": "#ffdfc5",
+          "con": "And"
+        },
+        {
+          "x": 34.1,
+          "y": 249.1,
+          "mag": 5.15,
+          "color": "#ffe1c9",
+          "con": "Tri"
+        },
+        {
+          "x": 535.6,
+          "y": 464.4,
+          "mag": 5.15,
+          "color": "#eef2ff",
+          "con": "Psc"
+        },
+        {
+          "x": 839.7,
+          "y": 259.5,
+          "mag": 5.16,
+          "color": "#fffcff",
+          "con": "And"
+        },
+        {
+          "x": 783.1,
+          "y": 68.5,
+          "mag": 5.18,
+          "color": "#e3ebff",
+          "con": "And"
+        },
+        {
+          "x": 802.9,
+          "y": 511.9,
+          "mag": 5.2,
+          "color": "#eff2ff",
+          "con": "And"
+        },
+        {
+          "x": 1135.4,
+          "y": 171.4,
+          "mag": 5.22,
+          "color": "#ffecdd",
+          "con": "And",
+          "name": "Veritate"
+        },
+        {
+          "x": 465.7,
+          "y": 543.3,
+          "mag": 5.23,
+          "color": "#ffe3cc",
+          "con": "Psc"
+        },
+        {
+          "x": 120.7,
+          "y": 358.2,
+          "mag": 5.25,
+          "color": "#e1eaff",
+          "con": "Tri"
+        },
+        {
+          "x": 9.1,
+          "y": 456.2,
+          "mag": 5.29,
+          "color": "#f2f4ff",
+          "con": "Tri"
+        },
+        {
+          "x": 67.6,
+          "y": 500.8,
+          "mag": 5.29,
+          "color": "#e2ebff",
+          "con": "Tri"
+        },
+        {
+          "x": 719.0,
+          "y": 222.7,
+          "mag": 5.3,
+          "color": "#fff0e4",
+          "con": "And"
+        },
+        {
+          "x": 303.4,
+          "y": 159.4,
+          "mag": 5.42,
+          "color": "#ffe5d0",
+          "con": "And"
+        },
+        {
+          "x": 620.7,
+          "y": 539.9,
+          "mag": 5.44,
+          "color": "#ffebdb",
+          "con": "Psc"
+        },
+        {
+          "x": 746.9,
+          "y": 343.6,
+          "mag": 5.45,
+          "color": "#fff0e4",
+          "con": "And"
+        }
+      ]
     }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     4,
-     5
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     6,
-     3
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     8,
-     9
-    ],
-    [
-     8,
-     10
-    ],
-    [
-     5,
-     11
-    ],
-    [
-     11,
-     12
-    ],
-    [
-     12,
-     13
-    ],
-    [
-     12,
-     14
-    ],
-    [
-     11,
-     15
-    ],
-    [
-     15,
-     16
-    ],
-    [
-     16,
-     17
-    ],
-    [
-     17,
-     4
-    ]
-   ],
-   "quiz": [
-    4,
-    1
-   ],
-   "field": [
-    {
-     "x": 155.5,
-     "y": 539.8,
-     "mag": 2.89,
-     "color": "#dce7ff",
-     "con": "CVn",
-     "name": "Cor Caroli"
-    },
-    {
-     "x": 1161.5,
-     "y": 487.0,
-     "mag": 3.96,
-     "color": "#fffffd",
-     "con": "Lyn"
-    },
-    {
-     "x": 284.2,
-     "y": 505.3,
-     "mag": 4.24,
-     "color": "#fffaf5",
-     "con": "CVn",
-     "name": "Chara"
-    },
-    {
-     "x": 1046.3,
-     "y": 290.2,
-     "mag": 4.46,
-     "color": "#f0f3ff",
-     "con": "UMa"
-    },
-    {
-     "x": 957.8,
-     "y": 307.6,
-     "mag": 4.47,
-     "color": "#e2ebff",
-     "con": "UMa"
-    },
-    {
-     "x": 41.5,
-     "y": 95.6,
-     "mag": 4.53,
-     "color": "#edf1ff",
-     "con": "Boo"
-    },
-    {
-     "x": 1166.6,
-     "y": 569.6,
-     "mag": 4.56,
-     "color": "#ffecdd",
-     "con": "Lyn"
-    },
-    {
-     "x": 191.1,
-     "y": 118.9,
-     "mag": 4.63,
-     "color": "#ffdec3",
-     "con": "UMa"
-    },
-    {
-     "x": 697.2,
-     "y": 531.0,
-     "mag": 4.66,
-     "color": "#dfe9ff",
-     "con": "UMa"
-    },
-    {
-     "x": 947.0,
-     "y": 48.8,
-     "mag": 4.67,
-     "color": "#f8f8ff",
-     "con": "UMa"
-    },
-    {
-     "x": 132.6,
-     "y": 240.5,
-     "mag": 4.68,
-     "color": "#e7eeff",
-     "con": "CVn"
-    },
-    {
-     "x": 85.7,
-     "y": 449.9,
-     "mag": 4.72,
-     "color": "#f2f4ff",
-     "con": "CVn"
-    },
-    {
-     "x": 782.7,
-     "y": 591.0,
-     "mag": 4.72,
-     "color": "#ecf1ff",
-     "con": "UMa"
-    },
-    {
-     "x": 25.0,
-     "y": 95.9,
-     "mag": 4.75,
-     "color": "#edf1ff",
-     "con": "Boo"
-    },
-    {
-     "x": 402.1,
-     "y": 300.2,
-     "mag": 4.76,
-     "color": "#fff0e5",
-     "con": "CVn"
-    },
-    {
-     "x": 1004.3,
-     "y": 248.8,
-     "mag": 4.8,
-     "color": "#ebf0ff",
-     "con": "UMa"
-    },
-    {
-     "x": 1031.8,
-     "y": 575.8,
-     "mag": 4.81,
-     "color": "#ffeddf",
-     "con": "Lyn"
-    },
-    {
-     "x": 769.8,
-     "y": 254.7,
-     "mag": 4.82,
-     "color": "#fffcf8",
-     "con": "UMa"
-    },
-    {
-     "x": 330.2,
-     "y": 155.9,
-     "mag": 4.93,
-     "color": "#f7f7ff",
-     "con": "UMa"
-    },
-    {
-     "x": 769.7,
-     "y": 48.1,
-     "mag": 4.94,
-     "color": "#dee9ff",
-     "con": "UMa"
-    },
-    {
-     "x": 97.3,
-     "y": 466.6,
-     "mag": 4.94,
-     "color": "#ffebdc",
-     "con": "CVn"
-    },
-    {
-     "x": 584.1,
-     "y": 518.3,
-     "mag": 4.99,
-     "color": "#ffeddf",
-     "con": "UMa"
-    },
-    {
-     "x": 298.5,
-     "y": 567.7,
-     "mag": 5.01,
-     "color": "#ffeee1",
-     "con": "CVn"
-    },
-    {
-     "x": 673.5,
-     "y": 592.2,
-     "mag": 5.03,
-     "color": "#fff8f3",
-     "con": "UMa",
-     "name": "Chalawan"
-    },
-    {
-     "x": 941.8,
-     "y": 446.3,
-     "mag": 5.08,
-     "color": "#fff9f3",
-     "con": "UMa"
-    },
-    {
-     "x": 894.7,
-     "y": 210.8,
-     "mag": 5.09,
-     "color": "#ffdfc4",
-     "con": "UMa"
-    },
-    {
-     "x": 928.6,
-     "y": 561.6,
-     "mag": 5.11,
-     "color": "#fffefb",
-     "con": "LMi"
-    },
-    {
-     "x": 729.9,
-     "y": 47.6,
-     "mag": 5.12,
-     "color": "#ffe7d5",
-     "con": "UMa"
-    },
-    {
-     "x": 701.5,
-     "y": 286.3,
-     "mag": 5.12,
-     "color": "#ffe4ce",
-     "con": "UMa"
-    },
-    {
-     "x": 198.9,
-     "y": 259.4,
-     "mag": 5.14,
-     "color": "#dfe9ff",
-     "con": "CVn"
-    },
-    {
-     "x": 1178.6,
-     "y": 432.1,
-     "mag": 5.15,
-     "color": "#ffeee0",
-     "con": "Lyn"
-    },
-    {
-     "x": 755.1,
-     "y": 232.2,
-     "mag": 5.16,
-     "color": "#f5f6ff",
-     "con": "UMa"
-    },
-    {
-     "x": 954.7,
-     "y": 95.1,
-     "mag": 5.18,
-     "color": "#fff9f4",
-     "con": "UMa"
-    },
-    {
-     "x": 736.6,
-     "y": 464.9,
-     "mag": 5.18,
-     "color": "#f3f5ff",
-     "con": "UMa"
-    },
-    {
-     "x": 78.7,
-     "y": 580.7,
-     "mag": 5.2,
-     "color": "#dee8ff",
-     "con": "CVn"
-    },
-    {
-     "x": 426.5,
-     "y": 503.0,
-     "mag": 5.22,
-     "color": "#f0f3ff",
-     "con": "UMa"
-    },
-    {
-     "x": 18.1,
-     "y": 151.5,
-     "mag": 5.26,
-     "color": "#ffdec3",
-     "con": "Boo"
-    },
-    {
-     "x": 542.4,
-     "y": 247.0,
-     "mag": 5.27,
-     "color": "#ffe6d2",
-     "con": "UMa"
-    },
-    {
-     "x": 898.9,
-     "y": 370.2,
-     "mag": 5.27,
-     "color": "#e5ecff",
-     "con": "UMa"
-    },
-    {
-     "x": 1013.9,
-     "y": 564.9,
-     "mag": 5.28,
-     "color": "#ecf1ff",
-     "con": "Lyn"
-    },
-    {
-     "x": 985.4,
-     "y": 192.6,
-     "mag": 5.28,
-     "color": "#ffdfc5",
-     "con": "UMa"
-    },
-    {
-     "x": 398.0,
-     "y": 358.4,
-     "mag": 5.28,
-     "color": "#ffdec3",
-     "con": "CVn"
-    }
-   ]
-  },
-  {
-   "abbr": "Cas",
-   "name": "Cassiopeia",
-   "season": "Year-round",
-   "bonus": false,
-   "center": {
-    "ra_hours": 0.9898,
-    "dec_deg": 60.3626
-   },
-   "scale_px_per_deg": 30.0,
-   "field_mag_limit": 4.99,
-   "stars": [
-    {
-     "name": "Segin",
-     "hip": 8886,
-     "x": 412.3,
-     "y": 194.3,
-     "mag": 3.35,
-     "color": "#dae6ff"
-    },
-    {
-     "name": "Ruchbah",
-     "hip": 6686,
-     "x": 496.6,
-     "y": 312.3,
-     "mag": 2.66,
-     "color": "#e8efff"
-    },
-    {
-     "name": "Cih",
-     "hip": 4427,
-     "x": 604.8,
-     "y": 302.8,
-     "mag": 2.15,
-     "color": "#dfe9ff"
-    },
-    {
-     "name": "Schedar",
-     "hip": 3179,
-     "x": 673.2,
-     "y": 425.7,
-     "mag": 2.24,
-     "color": "#ffe8d6"
-    },
-    {
-     "name": "Caph",
-     "hip": 746,
-     "x": 787.7,
-     "y": 331.6,
-     "mag": 2.28,
-     "color": "#f8f8ff"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ]
-   ],
-   "quiz": [
-    3,
-    4
-   ],
-   "field": [
-    {
-     "x": 35.0,
-     "y": 392.9,
-     "mag": 2.91,
-     "color": "#fff5ed",
-     "con": "Per"
-    },
-    {
-     "x": 636.1,
-     "y": 389.1,
-     "mag": 3.46,
-     "color": "#fffaf5",
-     "con": "Cas",
-     "name": "Achird"
-    },
-    {
-     "x": 980.9,
-     "y": 34.5,
-     "mag": 3.5,
-     "color": "#ffebdc",
-     "con": "Cep"
-    },
-    {
-     "x": 694.6,
-     "y": 504.3,
-     "mag": 3.69,
-     "color": "#d8e5ff",
-     "con": "Cas",
-     "name": "Fulu"
-    },
-    {
-     "x": 128.7,
-     "y": 351.8,
-     "mag": 3.77,
-     "color": "#ffddc1",
-     "con": "Per",
-     "name": "Miram"
-    },
-    {
-     "x": 71.3,
-     "y": 435.1,
-     "mag": 3.93,
-     "color": "#fff4eb",
-     "con": "Per"
-    },
-    {
-     "x": 381.6,
-     "y": 590.2,
-     "mag": 4.01,
-     "color": "#dce7ff",
-     "con": "Per"
-    },
-    {
-     "x": 1175.2,
-     "y": 203.7,
-     "mag": 4.07,
-     "color": "#fff3ea",
-     "con": "Cep"
-    },
-    {
-     "x": 72.1,
-     "y": 557.8,
-     "mag": 4.1,
-     "color": "#fffdf9",
-     "con": "Per"
-    },
-    {
-     "x": 685.0,
-     "y": 231.7,
-     "mag": 4.17,
-     "color": "#e7eeff",
-     "con": "Cas"
-    },
-    {
-     "x": 43.6,
-     "y": 164.5,
-     "mag": 4.21,
-     "color": "#fcfaff",
-     "con": "Cam"
-    },
-    {
-     "x": 544.5,
-     "y": 469.2,
-     "mag": 4.34,
-     "color": "#e9efff",
-     "con": "Cas"
-    },
-    {
-     "x": 337.4,
-     "y": 53.7,
-     "mag": 4.46,
-     "color": "#e8eeff",
-     "con": "Cas"
-    },
-    {
-     "x": 856.5,
-     "y": 367.9,
-     "mag": 4.51,
-     "color": "#ffe8d6",
-     "con": "Cas"
-    },
-    {
-     "x": 1125.5,
-     "y": 548.8,
-     "mag": 4.53,
-     "color": "#f1f4ff",
-     "con": "And"
-    },
-    {
-     "x": 21.8,
-     "y": 190.7,
-     "mag": 4.55,
-     "color": "#fffdfb",
-     "con": "Cam"
-    },
-    {
-     "x": 605.4,
-     "y": 348.8,
-     "mag": 4.62,
-     "color": "#ffeee1",
-     "con": "Cas",
-     "name": "Castula"
-    },
-    {
-     "x": 1157.9,
-     "y": 513.5,
-     "mag": 4.64,
-     "color": "#ffebdc",
-     "con": "And"
-    },
-    {
-     "x": 462.5,
-     "y": 338.8,
-     "mag": 4.68,
-     "color": "#ffeddf",
-     "con": "Cas"
-    },
-    {
-     "x": 520.2,
-     "y": 74.9,
-     "mag": 4.72,
-     "color": "#ffebdc",
-     "con": "Cas"
-    },
-    {
-     "x": 175.6,
-     "y": 556.7,
-     "mag": 4.73,
-     "color": "#ffe0c7",
-     "con": "And"
-    },
-    {
-     "x": 715.7,
-     "y": 483.3,
-     "mag": 4.74,
-     "color": "#dce7ff",
-     "con": "Cas"
-    },
-    {
-     "x": 169.3,
-     "y": 31.0,
-     "mag": 4.74,
-     "color": "#dce7ff",
-     "con": "Cam"
-    },
-    {
-     "x": 875.2,
-     "y": 20.9,
-     "mag": 4.75,
-     "color": "#fff2e7",
-     "con": "Cep"
-    },
-    {
-     "x": 79.7,
-     "y": 301.4,
-     "mag": 4.77,
-     "color": "#ffecde",
-     "con": "Per"
-    },
-    {
-     "x": 51.1,
-     "y": 38.7,
-     "mag": 4.78,
-     "color": "#fff4ec",
-     "con": "Cam"
-    },
-    {
-     "x": 617.8,
-     "y": 290.3,
-     "mag": 4.8,
-     "color": "#fffcf8",
-     "con": "Cas"
-    },
-    {
-     "x": 678.8,
-     "y": 609.4,
-     "mag": 4.8,
-     "color": "#dce7ff",
-     "con": "Cas"
-    },
-    {
-     "x": 1104.7,
-     "y": 569.9,
-     "mag": 4.82,
-     "color": "#ffddc1",
-     "con": "And"
-    },
-    {
-     "x": 611.9,
-     "y": 355.0,
-     "mag": 4.83,
-     "color": "#ffe7d4",
-     "con": "Cas"
-    },
-    {
-     "x": 1020.9,
-     "y": 249.6,
-     "mag": 4.84,
-     "color": "#dee8ff",
-     "con": "Cas"
-    },
-    {
-     "x": 876.2,
-     "y": 326.5,
-     "mag": 4.88,
-     "color": "#ffe9d9",
-     "con": "Cas"
-    },
-    {
-     "x": 850.1,
-     "y": 423.9,
-     "mag": 4.88,
-     "color": "#dee8ff",
-     "con": "Cas"
-    },
-    {
-     "x": 942.7,
-     "y": 309.3,
-     "mag": 4.89,
-     "color": "#dbe7ff",
-     "con": "Cas"
-    },
-    {
-     "x": 645.5,
-     "y": 596.9,
-     "mag": 4.9,
-     "color": "#dde7ff",
-     "con": "Cas"
-    },
-    {
-     "x": 11.1,
-     "y": 18.8,
-     "mag": 4.95,
-     "color": "#dee8ff",
-     "con": "Cam"
-    },
-    {
-     "x": 513.2,
-     "y": 374.3,
-     "mag": 4.95,
-     "color": "#fff6ef",
-     "con": "Cas"
-    },
-    {
-     "x": 922.0,
-     "y": 195.2,
-     "mag": 4.96,
-     "color": "#ffddc1",
-     "con": "Cas"
-    },
-    {
-     "x": 439.7,
-     "y": 43.8,
-     "mag": 4.97,
-     "color": "#dde8ff",
-     "con": "Cas"
-    },
-    {
-     "x": 319.9,
-     "y": 459.2,
-     "mag": 4.99,
-     "color": "#dee8ff",
-     "con": "Per"
-    }
-   ]
-  },
-  {
-   "abbr": "Ori",
-   "name": "Orion",
-   "season": "Winter",
-   "bonus": false,
-   "center": {
-    "ra_hours": 5.4958,
-    "dec_deg": 6.5263
-   },
-   "scale_px_per_deg": 17.2,
-   "field_mag_limit": 4.3,
-   "stars": [
-    {
-     "name": "Alnitak",
-     "hip": 26727,
-     "x": 555.8,
-     "y": 435.0,
-     "mag": 1.74,
-     "color": "#d8e5ff"
-    },
-    {
-     "name": "Alnilam",
-     "hip": 26311,
-     "x": 575.6,
-     "y": 421.9,
-     "mag": 1.69,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "Mintaka",
-     "hip": 25930,
-     "x": 593.9,
-     "y": 406.1,
-     "mag": 2.25,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "69 Ori",
-     "hip": 29434,
-     "x": 424.5,
-     "y": 116.7,
-     "mag": 4.95,
-     "color": "#dae6ff"
-    },
-    {
-     "name": "ξ Ori",
-     "hip": 29426,
-     "x": 424.2,
-     "y": 151.1,
-     "mag": 4.45,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "χ² Ori",
-     "hip": 28716,
-     "x": 460.7,
-     "y": 45.7,
-     "mag": 4.64,
-     "color": "#edf1ff"
-    },
-    {
-     "name": "χ¹ Ori",
-     "hip": 27913,
-     "x": 501.0,
-     "y": 45.0,
-     "mag": 4.39,
-     "color": "#fffaf4"
-    },
-    {
-     "name": "ν Ori",
-     "hip": 29038,
-     "x": 443.3,
-     "y": 142.0,
-     "mag": 4.42,
-     "color": "#dae6ff"
-    },
-    {
-     "name": "μ Ori",
-     "hip": 28614,
-     "x": 464.2,
-     "y": 232.7,
-     "mag": 4.12,
-     "color": "#e9efff"
-    },
-    {
-     "name": "Betelgeuse",
-     "hip": 27989,
-     "x": 494.8,
-     "y": 272.2,
-     "mag": 0.45,
-     "color": "#ffe1c8"
-    },
-    {
-     "name": "Saiph",
-     "hip": 27366,
-     "x": 524.0,
-     "y": 575.0,
-     "mag": 2.07,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "Rigel",
-     "hip": 24436,
-     "x": 670.7,
-     "y": 547.6,
-     "mag": 0.18,
-     "color": "#dfe9ff"
-    },
-    {
-     "name": "Bellatrix",
-     "hip": 25336,
-     "x": 623.4,
-     "y": 291.2,
-     "mag": 1.64,
-     "color": "#d7e4ff"
-    },
-    {
-     "name": "Meissa",
-     "hip": 26207,
-     "x": 580.8,
-     "y": 229.4,
-     "mag": 3.39,
-     "color": "#dae6ff"
-    },
-    {
-     "name": "Tabit",
-     "hip": 22449,
-     "x": 775.8,
-     "y": 278.9,
-     "mag": 3.19,
-     "color": "#fffefb"
-    },
-    {
-     "name": "π⁴ Ori",
-     "hip": 22549,
-     "x": 770.2,
-     "y": 302.6,
-     "mag": 3.68,
-     "color": "#dae6ff"
-    },
-    {
-     "name": "π⁵ Ori",
-     "hip": 22797,
-     "x": 757.8,
-     "y": 358.1,
-     "mag": 3.71,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "π⁶ Ori",
-     "hip": 23123,
-     "x": 739.1,
-     "y": 370.9,
-     "mag": 4.47,
-     "color": "#ffe3ce"
-    },
-    {
-     "name": "π² Ori",
-     "hip": 22509,
-     "x": 771.7,
-     "y": 245.1,
-     "mag": 4.35,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "π¹ Ori",
-     "hip": 22845,
-     "x": 752.6,
-     "y": 223.7,
-     "mag": 4.64,
-     "color": "#e5ecff"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     3,
-     5
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     4,
-     7
-    ],
-    [
-     7,
-     6
-    ],
-    [
-     4,
-     8
-    ],
-    [
-     8,
-     9
-    ],
-    [
-     9,
-     0
-    ],
-    [
-     0,
-     10
-    ],
-    [
-     10,
-     11
-    ],
-    [
-     11,
-     2
-    ],
-    [
-     2,
-     12
-    ],
-    [
-     12,
-     13
-    ],
-    [
-     13,
-     9
-    ],
-    [
-     12,
-     14
-    ],
-    [
-     14,
-     15
-    ],
-    [
-     15,
-     16
-    ],
-    [
-     16,
-     17
-    ],
-    [
-     14,
-     18
-    ],
-    [
-     18,
-     19
-    ],
-    [
-     7,
-     8
-    ]
-   ],
-   "quiz": [
-    9,
-    11
-   ],
-   "field": [
-    {
-     "x": 833.1,
-     "y": 106.9,
-     "mag": 0.87,
-     "color": "#ffe0c7",
-     "con": "Tau",
-     "name": "Aldebaran"
-    },
-    {
-     "x": 310.8,
-     "y": 104.1,
-     "mag": 1.93,
-     "color": "#e1eaff",
-     "con": "Gem",
-     "name": "Alhena"
-    },
-    {
-     "x": 578.8,
-     "y": 505.6,
-     "mag": 2.75,
-     "color": "#d8e4ff",
-     "con": "Ori",
-     "name": "Hatysa"
-    },
-    {
-     "x": 699.7,
-     "y": 491.1,
-     "mag": 2.78,
-     "color": "#e8efff",
-     "con": "Eri",
-     "name": "Cursa"
-    },
-    {
-     "x": 56.3,
-     "y": 237.1,
-     "mag": 2.89,
-     "color": "#dde7ff",
-     "con": "CMi",
-     "name": "Gomeisa"
-    },
-    {
-     "x": 570.9,
-     "y": 30.9,
-     "mag": 2.97,
-     "color": "#dae6ff",
-     "con": "Tau",
-     "name": "Tianguan"
-    },
-    {
-     "x": 626.6,
-     "y": 442.9,
-     "mag": 3.35,
-     "color": "#d6e3ff",
-     "con": "Ori"
-    },
-    {
-     "x": 273.4,
-     "y": 165.8,
-     "mag": 3.35,
-     "color": "#fffcff",
-     "con": "Gem",
-     "name": "Alzirr"
-    },
-    {
-     "x": 865.7,
-     "y": 116.2,
-     "mag": 3.4,
-     "color": "#e9efff",
-     "con": "Tau",
-     "name": "Chamukuy"
-    },
-    {
-     "x": 999.1,
-     "y": 168.3,
-     "mag": 3.41,
-     "color": "#dce7ff",
-     "con": "Tau"
-    },
-    {
-     "x": 1112.2,
-     "y": 597.5,
-     "mag": 3.52,
-     "color": "#ffefe3",
-     "con": "Eri",
-     "name": "Rana"
-    },
-    {
-     "x": 864.0,
-     "y": 55.1,
-     "mag": 3.53,
-     "color": "#ffecde",
-     "con": "Tau",
-     "name": "Ain"
-    },
-    {
-     "x": 114.9,
-     "y": 80.1,
-     "mag": 3.58,
-     "color": "#e6edff",
-     "con": "Gem"
-    },
-    {
-     "x": 657.0,
-     "y": 522.6,
-     "mag": 3.59,
-     "color": "#dce7ff",
-     "con": "Ori"
-    },
-    {
-     "x": 906.1,
-     "y": 117.6,
-     "mag": 3.65,
-     "color": "#ffeddf",
-     "con": "Tau",
-     "name": "Prima Hyadum"
-    },
-    {
-     "x": 1170.6,
-     "y": 595.8,
-     "mag": 3.72,
-     "color": "#fff0e4",
-     "con": "Eri",
-     "name": "Ran"
-    },
-    {
-     "x": 1178.4,
-     "y": 206.3,
-     "mag": 3.73,
-     "color": "#dde8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 338.3,
-     "y": 530.2,
-     "mag": 3.76,
-     "color": "#dce7ff",
-     "con": "Mon"
-    },
-    {
-     "x": 564.5,
-     "y": 446.5,
-     "mag": 3.77,
-     "color": "#d9e5ff",
-     "con": "Ori"
-    },
-    {
-     "x": 890.6,
-     "y": 83.3,
-     "mag": 3.77,
-     "color": "#ffeddf",
-     "con": "Tau",
-     "name": "Secunda Hyadum"
-    },
-    {
-     "x": 866.1,
-     "y": 114.5,
-     "mag": 3.84,
-     "color": "#ffeee1",
-     "con": "Tau"
-    },
-    {
-     "x": 992.4,
-     "y": 289.6,
-     "mag": 3.91,
-     "color": "#e2ebff",
-     "con": "Tau"
-    },
-    {
-     "x": 840.9,
-     "y": 461.5,
-     "mag": 3.93,
-     "color": "#d8e4ff",
-     "con": "Eri"
-    },
-    {
-     "x": 403.3,
-     "y": 514.3,
-     "mag": 3.99,
-     "color": "#ffe5d0",
-     "con": "Mon"
-    },
-    {
-     "x": 189.8,
-     "y": 10.3,
-     "mag": 4.01,
-     "color": "#fff0e3",
-     "con": "Gem",
-     "name": "Mekbuda"
-    },
-    {
-     "x": 798.9,
-     "y": 459.2,
-     "mag": 4.01,
-     "color": "#dae6ff",
-     "con": "Eri"
-    },
-    {
-     "x": 959.6,
-     "y": 529.8,
-     "mag": 4.04,
-     "color": "#f3f5ff",
-     "con": "Eri",
-     "name": "Beid"
-    },
-    {
-     "x": 745.3,
-     "y": 164.9,
-     "mag": 4.06,
-     "color": "#ffe9d7",
-     "con": "Ori"
-    },
-    {
-     "x": 573.3,
-     "y": 240.5,
-     "mag": 4.09,
-     "color": "#ffeee1",
-     "con": "Ori"
-    },
-    {
-     "x": 352.4,
-     "y": 36.5,
-     "mag": 4.13,
-     "color": "#dce7ff",
-     "con": "Gem"
-    },
-    {
-     "x": 629.2,
-     "y": 540.1,
-     "mag": 4.13,
-     "color": "#ffeee1",
-     "con": "Ori"
-    },
-    {
-     "x": 1153.4,
-     "y": 144.6,
-     "mag": 4.14,
-     "color": "#ffead9",
-     "con": "Tau"
-    },
-    {
-     "x": 129.3,
-     "y": 410.5,
-     "mag": 4.15,
-     "color": "#e1eaff",
-     "con": "Mon"
-    },
-    {
-     "x": 599.2,
-     "y": 298.1,
-     "mag": 4.2,
-     "color": "#dbe6ff",
-     "con": "Ori"
-    },
-    {
-     "x": 694.7,
-     "y": 558.1,
-     "mag": 4.25,
-     "color": "#d9e5ff",
-     "con": "Eri"
-    },
-    {
-     "x": 837.4,
-     "y": 220.7,
-     "mag": 4.25,
-     "color": "#eaefff",
-     "con": "Tau"
-    },
-    {
-     "x": 825.1,
-     "y": 179.4,
-     "mag": 4.27,
-     "color": "#e6edff",
-     "con": "Tau"
-    },
-    {
-     "x": 930.5,
-     "y": 239.2,
-     "mag": 4.27,
-     "color": "#dee8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 1135.6,
-     "y": 393.0,
-     "mag": 4.29,
-     "color": "#fffaf6",
-     "con": "Tau"
-    },
-    {
-     "x": 878.8,
-     "y": 77.2,
-     "mag": 4.3,
-     "color": "#e3ebff",
-     "con": "Tau"
-    }
-   ]
-  },
-  {
-   "abbr": "Leo",
-   "name": "Leo",
-   "season": "Spring",
-   "bonus": false,
-   "center": {
-    "ra_hours": 10.541,
-    "dec_deg": 19.4243
-   },
-   "scale_px_per_deg": 30.0,
-   "field_mag_limit": 6.0,
-   "stars": [
-    {
-     "name": "Denebola",
-     "hip": 57632,
-     "x": 149.3,
-     "y": 424.2,
-     "mag": 2.14,
-     "color": "#e5ecff"
-    },
-    {
-     "name": "Chertan",
-     "hip": 54879,
-     "x": 420.5,
-     "y": 415.5,
-     "mag": 3.33,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "Regulus",
-     "hip": 49669,
-     "x": 905.1,
-     "y": 525.9,
-     "mag": 1.36,
-     "color": "#dde8ff"
-    },
-    {
-     "name": "η Leo",
-     "hip": 49583,
-     "x": 907.5,
-     "y": 379.9,
-     "mag": 3.48,
-     "color": "#dfe9ff"
-    },
-    {
-     "name": "Algieba",
-     "hip": 50583,
-     "x": 814.4,
-     "y": 289.5,
-     "mag": 2.01,
-     "color": "#ffe9d8"
-    },
-    {
-     "name": "Zosma",
-     "hip": 54872,
-     "x": 431.0,
-     "y": 260.5,
-     "mag": 2.56,
-     "color": "#e7eeff"
-    },
-    {
-     "name": "Adhafera",
-     "hip": 50335,
-     "x": 835.2,
-     "y": 181.4,
-     "mag": 3.43,
-     "color": "#f2f4ff"
-    },
-    {
-     "name": "Rasalas",
-     "hip": 48455,
-     "x": 997.7,
-     "y": 94.1,
-     "mag": 3.88,
-     "color": "#ffe7d4"
-    },
-    {
-     "name": "Ras Elased Australis",
-     "hip": 47908,
-     "x": 1050.7,
-     "y": 158.7,
-     "mag": 2.97,
-     "color": "#fff2e8"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     4,
-     5
-    ],
-    [
-     5,
-     0
-    ],
-    [
-     4,
-     6
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     5,
-     1
-    ]
-   ],
-   "quiz": [
-    2,
-    0
-   ],
-   "field": [
-    {
-     "x": 1116.6,
-     "y": 583.9,
-     "mag": 3.52,
-     "color": "#fffcf9",
-     "con": "Leo",
-     "name": "Subra"
-    },
-    {
-     "x": 723.6,
-     "y": 609.6,
-     "mag": 3.84,
-     "color": "#dae6ff",
-     "con": "Leo"
-    },
-    {
-     "x": 336.2,
-     "y": 563.7,
-     "mag": 4.0,
-     "color": "#fdfaff",
-     "con": "Leo"
-    },
-    {
-     "x": 567.5,
-     "y": 139.3,
-     "mag": 4.3,
-     "color": "#e1eaff",
-     "con": "Leo"
-    },
-    {
-     "x": 1154.6,
-     "y": 174.1,
-     "mag": 4.32,
-     "color": "#ffe0c6",
-     "con": "Leo",
-     "name": "Alterf"
-    },
-    {
-     "x": 910.8,
-     "y": 586.5,
-     "mag": 4.39,
-     "color": "#ffe2ca",
-     "con": "Leo"
-    },
-    {
-     "x": 515.0,
-     "y": 275.4,
-     "mag": 4.42,
-     "color": "#e3ebff",
-     "con": "Leo"
-    },
-    {
-     "x": 178.1,
-     "y": 247.5,
-     "mag": 4.5,
-     "color": "#fffbf7",
-     "con": "Leo"
-    },
-    {
-     "x": 428.0,
-     "y": 181.6,
-     "mag": 4.56,
-     "color": "#ffddc2",
-     "con": "Leo"
-    },
-    {
-     "x": 816.3,
-     "y": 300.6,
-     "mag": 4.78,
-     "color": "#fffcff",
-     "con": "Leo"
-    },
-    {
-     "x": 1185.5,
-     "y": 536.2,
-     "mag": 4.99,
-     "color": "#ffecdc",
-     "con": "Leo"
-    },
-    {
-     "x": 1189.9,
-     "y": 586.4,
-     "mag": 5.07,
-     "color": "#ffe4ce",
-     "con": "Leo"
-    },
-    {
-     "x": 650.5,
-     "y": 189.1,
-     "mag": 5.08,
-     "color": "#e3ebff",
-     "con": "LMi"
-    },
-    {
-     "x": 980.6,
-     "y": 509.2,
-     "mag": 5.26,
-     "color": "#dfe9ff",
-     "con": "Leo"
-    },
-    {
-     "x": 236.8,
-     "y": 218.2,
-     "mag": 5.26,
-     "color": "#ffeddf",
-     "con": "Leo"
-    },
-    {
-     "x": 1006.8,
-     "y": 143.0,
-     "mag": 5.29,
-     "color": "#ecf1ff",
-     "con": "Leo"
-    },
-    {
-     "x": 404.2,
-     "y": 480.0,
-     "mag": 5.31,
-     "color": "#ffe8d6",
-     "con": "Leo"
-    },
-    {
-     "x": 600.7,
-     "y": 570.5,
-     "mag": 5.32,
-     "color": "#e2ebff",
-     "con": "Leo"
-    },
-    {
-     "x": 1087.2,
-     "y": 456.1,
-     "mag": 5.36,
-     "color": "#ffdec4",
-     "con": "Leo"
-    },
-    {
-     "x": 842.0,
-     "y": 473.4,
-     "mag": 5.42,
-     "color": "#ffddc2",
-     "con": "Leo"
-    },
-    {
-     "x": 728.2,
-     "y": 461.9,
-     "mag": 5.43,
-     "color": "#ffdcc0",
-     "con": "Leo"
-    },
-    {
-     "x": 624.2,
-     "y": 459.4,
-     "mag": 5.49,
-     "color": "#ffefe3",
-     "con": "Leo"
-    },
-    {
-     "x": 627.2,
-     "y": 317.9,
-     "mag": 5.5,
-     "color": "#ffe9d8",
-     "con": "Leo"
-    },
-    {
-     "x": 654.6,
-     "y": 94.1,
-     "mag": 5.51,
-     "color": "#e8efff",
-     "con": "LMi"
-    },
-    {
-     "x": 99.9,
-     "y": 385.3,
-     "mag": 5.53,
-     "color": "#e6edff",
-     "con": "Leo"
-    },
-    {
-     "x": 305.7,
-     "y": 316.4,
-     "mag": 5.54,
-     "color": "#ffebdc",
-     "con": "Leo"
-    },
-    {
-     "x": 337.5,
-     "y": 379.1,
-     "mag": 5.58,
-     "color": "#f9f8ff",
-     "con": "Leo"
-    },
-    {
-     "x": 16.1,
-     "y": 40.0,
-     "mag": 5.66,
-     "color": "#ffe3cc",
-     "con": "Com"
-    },
-    {
-     "x": 1071.7,
-     "y": 525.5,
-     "mag": 5.67,
-     "color": "#ffe1c9",
-     "con": "Leo"
-    },
-    {
-     "x": 933.6,
-     "y": 222.0,
-     "mag": 5.68,
-     "color": "#d9e5ff",
-     "con": "Leo"
-    },
-    {
-     "x": 475.7,
-     "y": 137.1,
-     "mag": 5.7,
-     "color": "#e4ecff",
-     "con": "Leo"
-    },
-    {
-     "x": 1132.3,
-     "y": 378.6,
-     "mag": 5.73,
-     "color": "#ffe7d4",
-     "con": "Leo"
-    },
-    {
-     "x": 303.8,
-     "y": 409.3,
-     "mag": 5.74,
-     "color": "#ffe3ce",
-     "con": "Leo"
-    },
-    {
-     "x": 289.4,
-     "y": 21.5,
-     "mag": 5.8,
-     "color": "#eef2ff",
-     "con": "Leo"
-    },
-    {
-     "x": 330.1,
-     "y": 535.1,
-     "mag": 5.8,
-     "color": "#ffe3cd",
-     "con": "Leo"
-    },
-    {
-     "x": 831.6,
-     "y": 190.9,
-     "mag": 5.81,
-     "color": "#fffdfa",
-     "con": "Leo"
-    },
-    {
-     "x": 833.8,
-     "y": 122.2,
-     "mag": 5.84,
-     "color": "#ffe7d5",
-     "con": "Leo"
-    },
-    {
-     "x": 55.3,
-     "y": 191.9,
-     "mag": 5.89,
-     "color": "#eef2ff",
-     "con": "Com"
-    },
-    {
-     "x": 151.6,
-     "y": 433.6,
-     "mag": 5.9,
-     "color": "#f1f4ff",
-     "con": "Leo"
-    },
-    {
-     "x": 269.2,
-     "y": 363.7,
-     "mag": 5.95,
-     "color": "#dae6ff",
-     "con": "Leo"
-    }
-   ]
-  },
-  {
-   "abbr": "Cyg",
-   "name": "Cygnus",
-   "season": "Summer",
-   "bonus": false,
-   "center": {
-    "ra_hours": 20.3351,
-    "dec_deg": 39.7592
-   },
-   "scale_px_per_deg": 20.1,
-   "field_mag_limit": 4.61,
-   "stars": [
-    {
-     "name": "κ Cyg",
-     "hip": 94779,
-     "x": 875.7,
-     "y": 45.0,
-     "mag": 3.8,
-     "color": "#ffeee1"
-    },
-    {
-     "name": "ι² Cyg",
-     "hip": 95853,
-     "x": 841.3,
-     "y": 87.7,
-     "mag": 3.76,
-     "color": "#e8eeff"
-    },
-    {
-     "name": "Fawaris",
-     "hip": 97165,
-     "x": 805.7,
-     "y": 231.0,
-     "mag": 2.86,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "Sadr",
-     "hip": 100453,
-     "x": 672.2,
-     "y": 336.1,
-     "mag": 2.23,
-     "color": "#fff7f0"
-    },
-    {
-     "name": "Deneb",
-     "hip": 102098,
-     "x": 604.5,
-     "y": 232.3,
-     "mag": 1.25,
-     "color": "#e5edff"
-    },
-    {
-     "name": "Aljanah",
-     "hip": 102488,
-     "x": 570.8,
-     "y": 459.4,
-     "mag": 2.48,
-     "color": "#ffecdd"
-    },
-    {
-     "name": "ζ Cyg",
-     "hip": 104732,
-     "x": 445.6,
-     "y": 525.6,
-     "mag": 3.21,
-     "color": "#ffeddf"
-    },
-    {
-     "name": "μ¹ Cyg",
-     "hip": 107310,
-     "x": 293.9,
-     "y": 535.2,
-     "mag": 4.49,
-     "color": "#fffdf9"
-    },
-    {
-     "name": "η Cyg",
-     "hip": 98110,
-     "x": 778.7,
-     "y": 437.4,
-     "mag": 3.89,
-     "color": "#ffecde"
-    },
-    {
-     "name": "Albireo",
-     "hip": 95947,
-     "x": 906.1,
-     "y": 575.0,
-     "mag": 3.05,
-     "color": "#ffeada"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     3,
-     5
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     3,
-     8
-    ],
-    [
-     8,
-     9
-    ]
-   ],
-   "quiz": [
-    4,
-    9
-   ],
-   "field": [
-    {
-     "x": 1095.8,
-     "y": 306.1,
-     "mag": 0.03,
-     "color": "#e1eaff",
-     "con": "Lyr",
-     "name": "Vega"
-    },
-    {
-     "x": 1033.3,
-     "y": 454.6,
-     "mag": 3.25,
-     "color": "#dfe9ff",
-     "con": "Lyr",
-     "name": "Sulafat"
-    },
-    {
-     "x": 1070.0,
-     "y": 432.3,
-     "mag": 3.52,
-     "color": "#e1eaff",
-     "con": "Lyr",
-     "name": "Sheliak"
-    },
-    {
-     "x": 40.3,
-     "y": 135.5,
-     "mag": 3.62,
-     "color": "#dce7ff",
-     "con": "And"
-    },
-    {
-     "x": 517.0,
-     "y": 251.0,
-     "mag": 3.72,
-     "color": "#ffdec4",
-     "con": "Cyg"
-    },
-    {
-     "x": 462.1,
-     "y": 364.5,
-     "mag": 3.74,
-     "color": "#f9f8ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 239.8,
-     "y": 30.8,
-     "mag": 3.76,
-     "color": "#e2ebff",
-     "con": "Lac"
-    },
-    {
-     "x": 156.9,
-     "y": 587.2,
-     "mag": 3.77,
-     "color": "#fefbff",
-     "con": "Peg"
-    },
-    {
-     "x": 702.8,
-     "y": 204.8,
-     "mag": 3.8,
-     "color": "#ffe6d2",
-     "con": "Cyg"
-    },
-    {
-     "x": 539.6,
-     "y": 310.3,
-     "mag": 3.94,
-     "color": "#e2ebff",
-     "con": "Cyg"
-    },
-    {
-     "x": 696.1,
-     "y": 185.1,
-     "mag": 3.96,
-     "color": "#ffe2ca",
-     "con": "Cyg"
-    },
-    {
-     "x": 416.3,
-     "y": 197.7,
-     "mag": 3.98,
-     "color": "#fff0e4",
-     "con": "Cyg"
-    },
-    {
-     "x": 639.5,
-     "y": 536.2,
-     "mag": 4.01,
-     "color": "#faf9ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 992.6,
-     "y": 221.2,
-     "mag": 4.08,
-     "color": "#ffe3cc",
-     "con": "Lyr"
-    },
-    {
-     "x": 274.8,
-     "y": 601.9,
-     "mag": 4.14,
-     "color": "#fdfaff",
-     "con": "Peg"
-    },
-    {
-     "x": 202.7,
-     "y": 311.0,
-     "mag": 4.14,
-     "color": "#ffe2ca",
-     "con": "Lac"
-    },
-    {
-     "x": 568.3,
-     "y": 526.1,
-     "mag": 4.22,
-     "color": "#ffebdc",
-     "con": "Cyg"
-    },
-    {
-     "x": 1031.7,
-     "y": 363.8,
-     "mag": 4.22,
-     "color": "#ffdfc5",
-     "con": "Lyr"
-    },
-    {
-     "x": 455.9,
-     "y": 335.5,
-     "mag": 4.22,
-     "color": "#e5edff",
-     "con": "Cyg"
-    },
-    {
-     "x": 388.7,
-     "y": 109.4,
-     "mag": 4.23,
-     "color": "#dce7ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 197.5,
-     "y": 414.0,
-     "mag": 4.28,
-     "color": "#fffefc",
-     "con": "Peg"
-    },
-    {
-     "x": 1190.3,
-     "y": 339.7,
-     "mag": 4.33,
-     "color": "#ffe8d7",
-     "con": "Lyr"
-    },
-    {
-     "x": 1069.5,
-     "y": 339.3,
-     "mag": 4.34,
-     "color": "#eaf0ff",
-     "con": "Lyr"
-    },
-    {
-     "x": 224.6,
-     "y": 86.6,
-     "mag": 4.34,
-     "color": "#ffddc1",
-     "con": "Lac"
-    },
-    {
-     "x": 935.0,
-     "y": 356.8,
-     "mag": 4.35,
-     "color": "#ffe6d2",
-     "con": "Lyr"
-    },
-    {
-     "x": 438.9,
-     "y": 426.5,
-     "mag": 4.41,
-     "color": "#dce7ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 941.8,
-     "y": 334.4,
-     "mag": 4.43,
-     "color": "#dae6ff",
-     "con": "Lyr",
-     "name": "Aladfar"
-    },
-    {
-     "x": 664.2,
-     "y": 499.1,
-     "mag": 4.43,
-     "color": "#ffe4cf",
-     "con": "Cyg"
-    },
-    {
-     "x": 823.5,
-     "y": 122.8,
-     "mag": 4.49,
-     "color": "#f9f8ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 226.0,
-     "y": 273.4,
-     "mag": 4.5,
-     "color": "#ffe3cd",
-     "con": "Lac"
-    },
-    {
-     "x": 151.6,
-     "y": 138.0,
-     "mag": 4.5,
-     "color": "#ffe5d0",
-     "con": "Lac"
-    },
-    {
-     "x": 700.0,
-     "y": 589.7,
-     "mag": 4.5,
-     "color": "#ffe6d2",
-     "con": "Vul"
-    },
-    {
-     "x": 182.7,
-     "y": 178.8,
-     "mag": 4.52,
-     "color": "#dde8ff",
-     "con": "Lac"
-    },
-    {
-     "x": 569.6,
-     "y": 408.0,
-     "mag": 4.53,
-     "color": "#dde8ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 257.3,
-     "y": 58.1,
-     "mag": 4.55,
-     "color": "#e5edff",
-     "con": "Lac"
-    },
-    {
-     "x": 247.3,
-     "y": 123.8,
-     "mag": 4.55,
-     "color": "#dce7ff",
-     "con": "Lac"
-    },
-    {
-     "x": 520.8,
-     "y": 174.4,
-     "mag": 4.56,
-     "color": "#ffdfc5",
-     "con": "Cyg"
-    },
-    {
-     "x": 533.0,
-     "y": 600.0,
-     "mag": 4.56,
-     "color": "#fff2e7",
-     "con": "Vul"
-    },
-    {
-     "x": 1059.5,
-     "y": 297.8,
-     "mag": 4.59,
-     "color": "#eaefff",
-     "con": "Lyr"
-    },
-    {
-     "x": 623.5,
-     "y": 435.9,
-     "mag": 4.61,
-     "color": "#ffdfc4",
-     "con": "Cyg"
-    }
-   ]
-  },
-  {
-   "abbr": "Sco",
-   "name": "Scorpius",
-   "season": "Summer",
-   "bonus": false,
-   "center": {
-    "ra_hours": 16.8492,
-    "dec_deg": -34.2483
-   },
-   "scale_px_per_deg": 22.28,
-   "field_mag_limit": 4.55,
-   "stars": [
-    {
-     "name": "Shaula",
-     "hip": 85927,
-     "x": 397.3,
-     "y": 439.5,
-     "mag": 1.62,
-     "color": "#d7e4ff"
-    },
-    {
-     "name": "κ Sco",
-     "hip": 86670,
-     "x": 362.5,
-     "y": 488.0,
-     "mag": 2.39,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "ι¹ Sco",
-     "hip": 87073,
-     "x": 343.3,
-     "y": 516.2,
-     "mag": 2.99,
-     "color": "#fffdfa"
-    },
-    {
-     "name": "Sargas",
-     "hip": 86228,
-     "x": 395.9,
-     "y": 575.0,
-     "mag": 1.86,
-     "color": "#fbf9ff"
-    },
-    {
-     "name": "η Sco",
-     "hip": 84143,
-     "x": 500.9,
-     "y": 569.8,
-     "mag": 3.32,
-     "color": "#fffcff"
-    },
-    {
-     "name": "ζ¹ Sco",
-     "hip": 82671,
-     "x": 575.4,
-     "y": 547.1,
-     "mag": 4.7,
-     "color": "#fffcff"
-    },
-    {
-     "name": "Xamidimura",
-     "hip": 82514,
-     "x": 584.0,
-     "y": 449.9,
-     "mag": 3.0,
-     "color": "#d8e5ff"
-    },
-    {
-     "name": "Larawag",
-     "hip": 82396,
-     "x": 591.7,
-     "y": 366.1,
-     "mag": 2.29,
-     "color": "#ffe9d8"
-    },
-    {
-     "name": "Paikauhale",
-     "hip": 81266,
-     "x": 662.5,
-     "y": 231.4,
-     "mag": 2.82,
-     "color": "#d8e4ff"
-    },
-    {
-     "name": "Antares",
-     "hip": 80763,
-     "x": 696.7,
-     "y": 192.2,
-     "mag": 1.06,
-     "color": "#ffd9ba"
-    },
-    {
-     "name": "Dschubba",
-     "hip": 78401,
-     "x": 856.7,
-     "y": 114.2,
-     "mag": 2.29,
-     "color": "#dce7ff"
-    },
-    {
-     "name": "Fang",
-     "hip": 78265,
-     "x": 854.1,
-     "y": 196.2,
-     "mag": 2.89,
-     "color": "#d9e5ff"
-    },
-    {
-     "name": "Acrab",
-     "hip": 78820,
-     "x": 836.6,
-     "y": 45.0,
-     "mag": 2.56,
-     "color": "#dee8ff"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     4,
-     5
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     8,
-     9
-    ],
-    [
-     9,
-     10
-    ],
-    [
-     9,
-     11
-    ],
-    [
-     9,
-     12
-    ]
-   ],
-   "quiz": [
-    9,
-    0
-   ],
-   "field": [
-    {
-     "x": 146.7,
-     "y": 419.5,
-     "mag": 1.79,
-     "color": "#dfe9ff",
-     "con": "Sgr",
-     "name": "Kaus Australis"
-    },
-    {
-     "x": 410.5,
-     "y": 442.4,
-     "mag": 2.7,
-     "color": "#d9e5ff",
-     "con": "Sco",
-     "name": "Lesath"
-    },
-    {
-     "x": 138.2,
-     "y": 311.1,
-     "mag": 2.72,
-     "color": "#ffe3cd",
-     "con": "Sgr",
-     "name": "Kaus Media"
-    },
-    {
-     "x": 913.5,
-     "y": 556.0,
-     "mag": 2.8,
-     "color": "#d7e4ff",
-     "con": "Lup"
-    },
-    {
-     "x": 74.5,
-     "y": 214.8,
-     "mag": 2.82,
-     "color": "#ffecdd",
-     "con": "Sgr",
-     "name": "Kaus Borealis"
-    },
-    {
-     "x": 739.8,
-     "y": 175.1,
-     "mag": 2.9,
-     "color": "#f1f4ff",
-     "con": "Sco",
-     "name": "Alniyat"
-    },
-    {
-     "x": 220.2,
-     "y": 310.5,
-     "mag": 2.98,
-     "color": "#ffeddf",
-     "con": "Sgr",
-     "name": "Alnasl"
-    },
-    {
-     "x": 191.5,
-     "y": 466.6,
-     "mag": 3.1,
-     "color": "#ffdfc5",
-     "con": "Sgr"
-    },
-    {
-     "x": 323.0,
-     "y": 448.1,
-     "mag": 3.19,
-     "color": "#ffe8d5",
-     "con": "Sco",
-     "name": "Fuyue"
-    },
-    {
-     "x": 977.9,
-     "y": 558.8,
-     "mag": 3.22,
-     "color": "#d7e4ff",
-     "con": "Lup"
-    },
-    {
-     "x": 1159.6,
-     "y": 222.4,
-     "mag": 3.25,
-     "color": "#ffddc1",
-     "con": "Lib",
-     "name": "Brachium"
-    },
-    {
-     "x": 428.6,
-     "y": 161.9,
-     "mag": 3.27,
-     "color": "#d9e5ff",
-     "con": "Oph"
-    },
-    {
-     "x": 812.3,
-     "y": 473.2,
-     "mag": 3.42,
-     "color": "#d8e4ff",
-     "con": "Lup"
-    },
-    {
-     "x": 999.1,
-     "y": 457.9,
-     "mag": 3.57,
-     "color": "#ffe0c7",
-     "con": "Lup"
-    },
-    {
-     "x": 961.0,
-     "y": 257.2,
-     "mag": 3.6,
-     "color": "#ffe4ce",
-     "con": "Lib"
-    },
-    {
-     "x": 945.5,
-     "y": 293.6,
-     "mag": 3.66,
-     "color": "#d9e5ff",
-     "con": "Lib"
-    },
-    {
-     "x": 132.2,
-     "y": 96.7,
-     "mag": 3.84,
-     "color": "#eaf0ff",
-     "con": "Sgr",
-     "name": "Polis"
-    },
-    {
-     "x": 854.8,
-     "y": 268.1,
-     "mag": 3.87,
-     "color": "#d8e5ff",
-     "con": "Sco",
-     "name": "Iklil"
-    },
-    {
-     "x": 826.8,
-     "y": 65.1,
-     "mag": 3.93,
-     "color": "#dfe9ff",
-     "con": "Sco"
-    },
-    {
-     "x": 869.7,
-     "y": 371.8,
-     "mag": 3.97,
-     "color": "#dfe9ff",
-     "con": "Lup"
-    },
-    {
-     "x": 801.1,
-     "y": 34.4,
-     "mag": 4.0,
-     "color": "#e4ecff",
-     "con": "Sco",
-     "name": "Jabbah"
-    },
-    {
-     "x": 1187.8,
-     "y": 550.6,
-     "mag": 4.01,
-     "color": "#dae6ff",
-     "con": "Cen"
-    },
-    {
-     "x": 404.3,
-     "y": 144.3,
-     "mag": 4.16,
-     "color": "#f0f3ff",
-     "con": "Oph"
-    },
-    {
-     "x": 654.4,
-     "y": 388.7,
-     "mag": 4.18,
-     "color": "#ffe0c7",
-     "con": "Sco"
-    },
-    {
-     "x": 787.3,
-     "y": 433.6,
-     "mag": 4.22,
-     "color": "#d9e5ff",
-     "con": "Lup"
-    },
-    {
-     "x": 677.8,
-     "y": 377.4,
-     "mag": 4.24,
-     "color": "#d9e5ff",
-     "con": "Sco"
-    },
-    {
-     "x": 387.9,
-     "y": 475.5,
-     "mag": 4.26,
-     "color": "#ffebdb",
-     "con": "Sco"
-    },
-    {
-     "x": 410.9,
-     "y": 274.3,
-     "mag": 4.28,
-     "color": "#faf9ff",
-     "con": "Oph"
-    },
-    {
-     "x": 823.0,
-     "y": 69.7,
-     "mag": 4.31,
-     "color": "#fff2e7",
-     "con": "Sco"
-    },
-    {
-     "x": 465.2,
-     "y": 196.7,
-     "mag": 4.33,
-     "color": "#fff1e6",
-     "con": "Oph",
-     "name": "Guniibuu"
-    },
-    {
-     "x": 894.6,
-     "y": 585.4,
-     "mag": 4.34,
-     "color": "#ffe2cc",
-     "con": "Lup"
-    },
-    {
-     "x": 1052.5,
-     "y": 321.8,
-     "mag": 4.35,
-     "color": "#ffeada",
-     "con": "Lup"
-    },
-    {
-     "x": 427.1,
-     "y": 71.1,
-     "mag": 4.39,
-     "color": "#f9f8ff",
-     "con": "Oph"
-    },
-    {
-     "x": 688.2,
-     "y": 77.1,
-     "mag": 4.45,
-     "color": "#e7eeff",
-     "con": "Oph"
-    },
-    {
-     "x": 733.4,
-     "y": 44.9,
-     "mag": 4.48,
-     "color": "#ffeddf",
-     "con": "Oph"
-    },
-    {
-     "x": 304.0,
-     "y": 238.1,
-     "mag": 4.53,
-     "color": "#fff9f4",
-     "con": "Sgr"
-    },
-    {
-     "x": 989.5,
-     "y": 470.0,
-     "mag": 4.54,
-     "color": "#dae6ff",
-     "con": "Lup"
-    },
-    {
-     "x": 1147.0,
-     "y": 78.8,
-     "mag": 4.54,
-     "color": "#dee8ff",
-     "con": "Lib"
-    },
-    {
-     "x": 745.1,
-     "y": 142.5,
-     "mag": 4.55,
-     "color": "#fff4eb",
-     "con": "Sco"
-    },
-    {
-     "x": 199.6,
-     "y": 267.2,
-     "mag": 4.55,
-     "color": "#ffefe2",
-     "con": "Sgr"
-    }
-   ]
-  },
-  {
-   "abbr": "Lyr",
-   "name": "Lyra",
-   "season": "Summer",
-   "bonus": false,
-   "center": {
-    "ra_hours": 18.8205,
-    "dec_deg": 35.8832
-   },
-   "scale_px_per_deg": 30.0,
-   "field_mag_limit": 5.14,
-   "stars": [
-    {
-     "name": "Vega",
-     "hip": 91262,
-     "x": 666.7,
-     "y": 218.2,
-     "mag": 0.03,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "ζ¹ Lyr",
-     "hip": 91971,
-     "x": 621.2,
-     "y": 254.7,
-     "mag": 4.34,
-     "color": "#eaf0ff"
-    },
-    {
-     "name": "Sheliak",
-     "hip": 92420,
-     "x": 589.4,
-     "y": 382.2,
-     "mag": 3.52,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "Sulafat",
-     "hip": 93194,
-     "x": 533.3,
-     "y": 401.8,
-     "mag": 3.25,
-     "color": "#dfe9ff"
-    },
-    {
-     "name": "δ² Lyr",
-     "hip": 92791,
-     "x": 563.1,
-     "y": 275.9,
-     "mag": 4.22,
-     "color": "#ffdfc5"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     4,
-     1
-    ]
-   ],
-   "quiz": [
-    0
-   ],
-   "field": [
-    {
-     "x": 47.9,
-     "y": 102.2,
-     "mag": 2.23,
-     "color": "#fff7f0",
-     "con": "Cyg",
-     "name": "Sadr"
-    },
-    {
-     "x": 315.4,
-     "y": 533.8,
-     "mag": 3.05,
-     "color": "#ffeada",
-     "con": "Cyg",
-     "name": "Albireo"
-    },
-    {
-     "x": 1175.9,
-     "y": 206.2,
-     "mag": 3.16,
-     "color": "#ffe2cb",
-     "con": "Her"
-    },
-    {
-     "x": 1022.0,
-     "y": 525.4,
-     "mag": 3.42,
-     "color": "#fff4eb",
-     "con": "Her"
-    },
-    {
-     "x": 937.0,
-     "y": 487.5,
-     "mag": 3.7,
-     "color": "#ffefe2",
-     "con": "Her"
-    },
-    {
-     "x": 872.7,
-     "y": 509.0,
-     "mag": 3.84,
-     "color": "#e0e9ff",
-     "con": "Her"
-    },
-    {
-     "x": 913.7,
-     "y": 243.1,
-     "mag": 3.86,
-     "color": "#ffe4ce",
-     "con": "Her"
-    },
-    {
-     "x": 177.1,
-     "y": 295.2,
-     "mag": 3.89,
-     "color": "#ffecde",
-     "con": "Cyg"
-    },
-    {
-     "x": 561.4,
-     "y": 62.7,
-     "mag": 4.08,
-     "color": "#ffe3cc",
-     "con": "Lyr"
-    },
-    {
-     "x": 1117.7,
-     "y": 209.0,
-     "mag": 4.15,
-     "color": "#e0eaff",
-     "con": "Her"
-    },
-    {
-     "x": 773.2,
-     "y": 294.4,
-     "mag": 4.33,
-     "color": "#ffe8d7",
-     "con": "Lyr"
-    },
-    {
-     "x": 434.2,
-     "y": 233.1,
-     "mag": 4.35,
-     "color": "#ffe6d2",
-     "con": "Lyr"
-    },
-    {
-     "x": 1144.2,
-     "y": 560.2,
-     "mag": 4.41,
-     "color": "#ffe2cb",
-     "con": "Her",
-     "name": "Maasym"
-    },
-    {
-     "x": 928.2,
-     "y": 459.2,
-     "mag": 4.41,
-     "color": "#f8f8ff",
-     "con": "Her"
-    },
-    {
-     "x": 451.6,
-     "y": 203.7,
-     "mag": 4.43,
-     "color": "#dae6ff",
-     "con": "Lyr",
-     "name": "Aladfar"
-    },
-    {
-     "x": 622.8,
-     "y": 194.3,
-     "mag": 4.59,
-     "color": "#eaefff",
-     "con": "Lyr"
-    },
-    {
-     "x": 1155.2,
-     "y": 195.5,
-     "mag": 4.64,
-     "color": "#e3ebff",
-     "con": "Her"
-    },
-    {
-     "x": 103.4,
-     "y": 515.5,
-     "mag": 4.66,
-     "color": "#eaefff",
-     "con": "Vul"
-    },
-    {
-     "x": 623.0,
-     "y": 192.6,
-     "mag": 4.67,
-     "color": "#e9efff",
-     "con": "Lyr"
-    },
-    {
-     "x": 264.9,
-     "y": 460.7,
-     "mag": 4.68,
-     "color": "#ffeee0",
-     "con": "Cyg"
-    },
-    {
-     "x": 330.0,
-     "y": 335.5,
-     "mag": 4.74,
-     "color": "#dae6ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 58.9,
-     "y": 177.4,
-     "mag": 4.77,
-     "color": "#f8f7ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 1189.5,
-     "y": 324.0,
-     "mag": 4.8,
-     "color": "#dae5ff",
-     "con": "Her"
-    },
-    {
-     "x": 616.1,
-     "y": 585.5,
-     "mag": 4.83,
-     "color": "#ffe8d5",
-     "con": "Lyr"
-    },
-    {
-     "x": 263.5,
-     "y": 238.1,
-     "mag": 4.89,
-     "color": "#ffeee1",
-     "con": "Cyg"
-    },
-    {
-     "x": 70.9,
-     "y": 219.8,
-     "mag": 4.93,
-     "color": "#e8eeff",
-     "con": "Cyg"
-    },
-    {
-     "x": 103.8,
-     "y": 225.8,
-     "mag": 4.93,
-     "color": "#dbe6ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 526.1,
-     "y": 418.0,
-     "mag": 4.94,
-     "color": "#ffe1ca",
-     "con": "Lyr"
-    },
-    {
-     "x": 198.1,
-     "y": 192.2,
-     "mag": 4.95,
-     "color": "#dde8ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 835.5,
-     "y": 430.9,
-     "mag": 4.96,
-     "color": "#ffdec2",
-     "con": "Her"
-    },
-    {
-     "x": 364.8,
-     "y": 486.4,
-     "mag": 4.99,
-     "color": "#dce7ff",
-     "con": "Cyg"
-    },
-    {
-     "x": 825.0,
-     "y": 63.3,
-     "mag": 5.0,
-     "color": "#ffefe3",
-     "con": "Her"
-    },
-    {
-     "x": 233.9,
-     "y": 346.1,
-     "mag": 5.0,
-     "color": "#fffefc",
-     "con": "Cyg"
-    },
-    {
-     "x": 870.2,
-     "y": 453.7,
-     "mag": 5.05,
-     "color": "#fffcf8",
-     "con": "Her"
-    },
-    {
-     "x": 1178.6,
-     "y": 74.8,
-     "mag": 5.07,
-     "color": "#ffe6d2",
-     "con": "Her"
-    },
-    {
-     "x": 1015.9,
-     "y": 593.2,
-     "mag": 5.09,
-     "color": "#ffe9d8",
-     "con": "Her"
-    },
-    {
-     "x": 739.9,
-     "y": 192.6,
-     "mag": 5.11,
-     "color": "#e3ebff",
-     "con": "Lyr"
-    },
-    {
-     "x": 782.0,
-     "y": 512.4,
-     "mag": 5.12,
-     "color": "#ebf0ff",
-     "con": "Her"
-    },
-    {
-     "x": 315.2,
-     "y": 533.6,
-     "mag": 5.12,
-     "color": "#dde7ff",
-     "con": "Cyg",
-     "name": "Albireo B"
-    },
-    {
-     "x": 30.9,
-     "y": 269.7,
-     "mag": 5.14,
-     "color": "#fff7f0",
-     "con": "Cyg"
-    }
-   ]
-  },
-  {
-   "abbr": "Gem",
-   "name": "Gemini",
-   "season": "Winter",
-   "bonus": false,
-   "center": {
-    "ra_hours": 7.0019,
-    "dec_deg": 24.0347
-   },
-   "scale_px_per_deg": 24.89,
-   "field_mag_limit": 5.18,
-   "stars": [
-    {
-     "name": "Alhena",
-     "hip": 31681,
-     "x": 699.5,
-     "y": 484.2,
-     "mag": 1.93,
-     "color": "#e1eaff"
-    },
-    {
-     "name": "Mekbuda",
-     "hip": 34088,
-     "x": 541.0,
-     "y": 381.2,
-     "mag": 4.01,
-     "color": "#fff0e3"
-    },
-    {
-     "name": "Wasat",
-     "hip": 35550,
-     "x": 448.5,
-     "y": 344.1,
-     "mag": 3.5,
-     "color": "#f7f7ff"
-    },
-    {
-     "name": "λ Gem",
-     "hip": 35350,
-     "x": 455.9,
-     "y": 481.3,
-     "mag": 3.58,
-     "color": "#e6edff"
-    },
-    {
-     "name": "Alzirr",
-     "hip": 32362,
-     "x": 656.0,
-     "y": 575.0,
-     "mag": 3.35,
-     "color": "#fffcff"
-    },
-    {
-     "name": "υ Gem",
-     "hip": 36962,
-     "x": 364.2,
-     "y": 216.5,
-     "mag": 4.06,
-     "color": "#ffe0c7"
-    },
-    {
-     "name": "κ Gem",
-     "hip": 37740,
-     "x": 310.7,
-     "y": 275.7,
-     "mag": 3.57,
-     "color": "#ffefe2"
-    },
-    {
-     "name": "Pollux",
-     "hip": 37826,
-     "x": 313.1,
-     "y": 183.7,
-     "mag": 1.16,
-     "color": "#ffeddf"
-    },
-    {
-     "name": "ι Gem",
-     "hip": 36046,
-     "x": 422.6,
-     "y": 197.4,
-     "mag": 3.78,
-     "color": "#ffecdd"
-    },
-    {
-     "name": "τ Gem",
-     "hip": 34693,
-     "x": 504.6,
-     "y": 139.0,
-     "mag": 4.41,
-     "color": "#ffe6d2"
-    },
-    {
-     "name": "Castor",
-     "hip": 36850,
-     "x": 379.4,
-     "y": 90.8,
-     "mag": 1.58,
-     "color": "#e2ebff"
-    },
-    {
-     "name": "θ Gem",
-     "hip": 33018,
-     "x": 602.7,
-     "y": 45.0,
-     "mag": 3.6,
-     "color": "#e5edff"
-    },
-    {
-     "name": "Mebsuta",
-     "hip": 32246,
-     "x": 655.6,
-     "y": 266.2,
-     "mag": 3.06,
-     "color": "#ffe3cd"
-    },
-    {
-     "name": "ν Gem",
-     "hip": 30883,
-     "x": 747.5,
-     "y": 385.9,
-     "mag": 4.13,
-     "color": "#dce7ff"
-    },
-    {
-     "name": "Tejat",
-     "hip": 30343,
-     "x": 779.4,
-     "y": 326.1,
-     "mag": 2.87,
-     "color": "#ffdec3"
-    },
-    {
-     "name": "Propus",
-     "hip": 29655,
-     "x": 827.0,
-     "y": 323.0,
-     "mag": 3.31,
-     "color": "#ffdec4"
-    },
-    {
-     "name": "1 Gem",
-     "hip": 28734,
-     "x": 889.3,
-     "y": 298.3,
-     "mag": 4.16,
-     "color": "#fff2e7"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     2,
-     5
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     5,
-     7
-    ],
-    [
-     5,
-     8
-    ],
-    [
-     8,
-     9
-    ],
-    [
-     9,
-     10
-    ],
-    [
-     9,
-     11
-    ],
-    [
-     9,
-     12
-    ],
-    [
-     12,
-     13
-    ],
-    [
-     12,
-     14
-    ],
-    [
-     14,
-     15
-    ],
-    [
-     15,
-     16
-    ]
-   ],
-   "quiz": [
-    10,
-    7
-   ],
-   "field": [
-    {
-     "x": 1099.8,
-     "y": 127.5,
-     "mag": 1.65,
-     "color": "#dbe6ff",
-     "con": "Tau",
-     "name": "Elnath"
-    },
-    {
-     "x": 1060.3,
-     "y": 334.4,
-     "mag": 2.97,
-     "color": "#dae6ff",
-     "con": "Tau",
-     "name": "Tianguan"
-    },
-    {
-     "x": 408.9,
-     "y": 95.6,
-     "mag": 4.16,
-     "color": "#f3f5ff",
-     "con": "Gem"
-    },
-    {
-     "x": 326.1,
-     "y": 163.0,
-     "mag": 4.23,
-     "color": "#ffead9",
-     "con": "Gem"
-    },
-    {
-     "x": 1106.6,
-     "y": 397.0,
-     "mag": 4.32,
-     "color": "#ffd7b5",
-     "con": "Tau"
-    },
-    {
-     "x": 809.8,
-     "y": 146.6,
-     "mag": 4.32,
-     "color": "#ffecdd",
-     "con": "Aur"
-    },
-    {
-     "x": 957.3,
-     "y": 368.9,
-     "mag": 4.39,
-     "color": "#fffaf4",
-     "con": "Ori"
-    },
-    {
-     "x": 889.4,
-     "y": 517.9,
-     "mag": 4.42,
-     "color": "#dae6ff",
-     "con": "Ori"
-    },
-    {
-     "x": 862.9,
-     "y": 534.0,
-     "mag": 4.45,
-     "color": "#d9e5ff",
-     "con": "Ori"
-    },
-    {
-     "x": 663.9,
-     "y": 566.3,
-     "mag": 4.49,
-     "color": "#ffe8d7",
-     "con": "Gem"
-    },
-    {
-     "x": 378.7,
-     "y": 596.2,
-     "mag": 4.55,
-     "color": "#ffe6d2",
-     "con": "CMi"
-    },
-    {
-     "x": 940.9,
-     "y": 180.1,
-     "mag": 4.56,
-     "color": "#e0eaff",
-     "con": "Tau"
-    },
-    {
-     "x": 898.6,
-     "y": 377.8,
-     "mag": 4.64,
-     "color": "#edf1ff",
-     "con": "Ori"
-    },
-    {
-     "x": 122.2,
-     "y": 433.1,
-     "mag": 4.67,
-     "color": "#fffcf8",
-     "con": "Cnc",
-     "name": "Tegmine"
-    },
-    {
-     "x": 1044.9,
-     "y": 40.6,
-     "mag": 4.71,
-     "color": "#f0f3ff",
-     "con": "Aur"
-    },
-    {
-     "x": 598.0,
-     "y": 568.3,
-     "mag": 4.73,
-     "color": "#f3f5ff",
-     "con": "Gem"
-    },
-    {
-     "x": 918.4,
-     "y": 226.0,
-     "mag": 4.81,
-     "color": "#dde8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 1054.5,
-     "y": 458.2,
-     "mag": 4.84,
-     "color": "#dbe7ff",
-     "con": "Tau"
-    },
-    {
-     "x": 976.5,
-     "y": 254.8,
-     "mag": 4.88,
-     "color": "#ffecdd",
-     "con": "Tau"
-    },
-    {
-     "x": 1122.0,
-     "y": 304.5,
-     "mag": 4.88,
-     "color": "#dbe6ff",
-     "con": "Tau"
-    },
-    {
-     "x": 1013.6,
-     "y": 566.4,
-     "mag": 4.89,
-     "color": "#dee8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 288.6,
-     "y": 424.0,
-     "mag": 4.89,
-     "color": "#ffe2cb",
-     "con": "Gem"
-    },
-    {
-     "x": 359.5,
-     "y": 19.2,
-     "mag": 4.89,
-     "color": "#fbfaff",
-     "con": "Gem",
-     "name": "Jishui"
-    },
-    {
-     "x": 208.0,
-     "y": 178.0,
-     "mag": 4.94,
-     "color": "#ffe9d8",
-     "con": "Gem"
-    },
-    {
-     "x": 857.9,
-     "y": 484.2,
-     "mag": 4.95,
-     "color": "#dae6ff",
-     "con": "Ori"
-    },
-    {
-     "x": 1176.7,
-     "y": 291.6,
-     "mag": 4.96,
-     "color": "#ffefe2",
-     "con": "Tau"
-    },
-    {
-     "x": 263.4,
-     "y": 211.0,
-     "mag": 4.97,
-     "color": "#e5edff",
-     "con": "Gem"
-    },
-    {
-     "x": 1165.1,
-     "y": 422.9,
-     "mag": 5.0,
-     "color": "#fffbf7",
-     "con": "Tau"
-    },
-    {
-     "x": 400.0,
-     "y": 193.1,
-     "mag": 5.01,
-     "color": "#ffead9",
-     "con": "Gem"
-    },
-    {
-     "x": 327.6,
-     "y": 447.6,
-     "mag": 5.04,
-     "color": "#ffdec3",
-     "con": "Gem"
-    },
-    {
-     "x": 838.4,
-     "y": 586.1,
-     "mag": 5.04,
-     "color": "#fefbff",
-     "con": "Ori"
-    },
-    {
-     "x": 432.2,
-     "y": 266.8,
-     "mag": 5.04,
-     "color": "#fff0e3",
-     "con": "Gem"
-    },
-    {
-     "x": 402.9,
-     "y": 188.2,
-     "mag": 5.07,
-     "color": "#e6edff",
-     "con": "Gem"
-    },
-    {
-     "x": 484.2,
-     "y": 491.5,
-     "mag": 5.07,
-     "color": "#ffddc2",
-     "con": "Gem"
-    },
-    {
-     "x": 436.4,
-     "y": 382.3,
-     "mag": 5.09,
-     "color": "#ffe0c7",
-     "con": "Gem"
-    },
-    {
-     "x": 107.8,
-     "y": 178.8,
-     "mag": 5.13,
-     "color": "#fffefb",
-     "con": "Cnc"
-    },
-    {
-     "x": 153.9,
-     "y": 556.4,
-     "mag": 5.14,
-     "color": "#e2eaff",
-     "con": "Cnc"
-    },
-    {
-     "x": 902.6,
-     "y": 389.0,
-     "mag": 5.14,
-     "color": "#dde7ff",
-     "con": "Ori"
-    },
-    {
-     "x": 312.4,
-     "y": 44.7,
-     "mag": 5.14,
-     "color": "#ffdec3",
-     "con": "Gem"
-    },
-    {
-     "x": 1028.5,
-     "y": 212.6,
-     "mag": 5.18,
-     "color": "#dae6ff",
-     "con": "Tau"
-    }
-   ]
-  },
-  {
-   "abbr": "Tau",
-   "name": "Taurus",
-   "season": "Winter",
-   "bonus": false,
-   "center": {
-    "ra_hours": 4.4635,
-    "dec_deg": 18.6116
-   },
-   "scale_px_per_deg": 26.18,
-   "field_mag_limit": 4.88,
-   "stars": [
-    {
-     "name": "Elnath",
-     "hip": 25428,
-     "x": 260.5,
-     "y": 45.0,
-     "mag": 1.65,
-     "color": "#dbe6ff"
-    },
-    {
-     "name": "τ Tau",
-     "hip": 21881,
-     "x": 520.2,
-     "y": 216.0,
-     "mag": 4.27,
-     "color": "#dce7ff"
-    },
-    {
-     "name": "Ain",
-     "hip": 20889,
-     "x": 602.6,
-     "y": 316.1,
-     "mag": 3.53,
-     "color": "#ffecde"
-    },
-    {
-     "name": "Aldebaran",
-     "hip": 21421,
-     "x": 556.6,
-     "y": 385.9,
-     "mag": 0.87,
-     "color": "#ffe0c7"
-    },
-    {
-     "name": "Tianguan",
-     "hip": 26451,
-     "x": 169.5,
-     "y": 240.5,
-     "mag": 2.97,
-     "color": "#dae6ff"
-    },
-    {
-     "name": "Prima Hyadum",
-     "hip": 20205,
-     "x": 658.2,
-     "y": 409.0,
-     "mag": 3.65,
-     "color": "#ffeddf"
-    },
-    {
-     "name": "Secunda Hyadum",
-     "hip": 20455,
-     "x": 638.0,
-     "y": 358.9,
-     "mag": 3.77,
-     "color": "#ffeddf"
-    },
-    {
-     "name": "λ Tau",
-     "hip": 18724,
-     "x": 782.7,
-     "y": 489.7,
-     "mag": 3.41,
-     "color": "#dce7ff"
-    },
-    {
-     "name": "ο Tau",
-     "hip": 15900,
-     "x": 1030.5,
-     "y": 575.0,
-     "mag": 3.61,
-     "color": "#fff0e4"
-    },
-    {
-     "name": "Chamukuy",
-     "hip": 20894,
-     "x": 602.2,
-     "y": 402.9,
-     "mag": 3.4,
-     "color": "#e9efff"
-    },
-    {
-     "name": "δ³ Tau",
-     "hip": 20648,
-     "x": 622.0,
-     "y": 348.9,
-     "mag": 4.3,
-     "color": "#e3ebff"
-    },
-    {
-     "name": "Atlas",
-     "hip": 17847,
-     "x": 841.4,
-     "y": 180.0,
-     "mag": 3.62,
-     "color": "#dee8ff"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     5,
-     7
-    ],
-    [
-     7,
-     8
-    ],
-    [
-     3,
-     2
-    ],
-    [
-     3,
-     9
-    ],
-    [
-     9,
-     5
-    ],
-    [
-     2,
-     10
-    ],
-    [
-     10,
-     6
-    ],
-    [
-     6,
-     11
-    ]
-   ],
-   "quiz": [
-    3,
-    0
-   ],
-   "field": [
-    {
-     "x": 851.6,
-     "y": 177.9,
-     "mag": 2.85,
-     "color": "#dde8ff",
-     "con": "Tau",
-     "name": "Alcyone"
-    },
-    {
-     "x": 156.5,
-     "y": 548.3,
-     "mag": 3.39,
-     "color": "#dae6ff",
-     "con": "Ori",
-     "name": "Meissa"
-    },
-    {
-     "x": 867.7,
-     "y": 176.5,
-     "mag": 3.72,
-     "color": "#dce7ff",
-     "con": "Tau",
-     "name": "Electra"
-    },
-    {
-     "x": 1012.2,
-     "y": 556.2,
-     "mag": 3.73,
-     "color": "#dde8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 861.4,
-     "y": 170.2,
-     "mag": 3.87,
-     "color": "#dee8ff",
-     "con": "Tau",
-     "name": "Maia"
-    },
-    {
-     "x": 424.2,
-     "y": 462.2,
-     "mag": 4.06,
-     "color": "#ffe9d7",
-     "con": "Ori"
-    },
-    {
-     "x": 142.2,
-     "y": 565.7,
-     "mag": 4.09,
-     "color": "#ffeee1",
-     "con": "Ori"
-    },
-    {
-     "x": 859.0,
-     "y": 181.6,
-     "mag": 4.14,
-     "color": "#dee9ff",
-     "con": "Tau",
-     "name": "Merope"
-    },
-    {
-     "x": 979.4,
-     "y": 469.7,
-     "mag": 4.14,
-     "color": "#ffead9",
-     "con": "Tau"
-    },
-    {
-     "x": 622.4,
-     "y": 234.5,
-     "mag": 4.21,
-     "color": "#e7eeff",
-     "con": "Tau"
-    },
-    {
-     "x": 556.5,
-     "y": 553.8,
-     "mag": 4.25,
-     "color": "#eaefff",
-     "con": "Tau"
-    },
-    {
-     "x": 541.0,
-     "y": 491.1,
-     "mag": 4.27,
-     "color": "#e6edff",
-     "con": "Tau"
-    },
-    {
-     "x": 688.2,
-     "y": 587.6,
-     "mag": 4.27,
-     "color": "#dee8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 616.7,
-     "y": 220.8,
-     "mag": 4.28,
-     "color": "#eff2ff",
-     "con": "Tau"
-    },
-    {
-     "x": 865.1,
-     "y": 167.2,
-     "mag": 4.3,
-     "color": "#dce7ff",
-     "con": "Tau",
-     "name": "Taygeta"
-    },
-    {
-     "x": 198.9,
-     "y": 313.1,
-     "mag": 4.32,
-     "color": "#ffd7b5",
-     "con": "Tau"
-    },
-    {
-     "x": 1092.1,
-     "y": 274.4,
-     "mag": 4.35,
-     "color": "#ffecdd",
-     "con": "Ari",
-     "name": "Botein"
-    },
-    {
-     "x": 457.5,
-     "y": 586.6,
-     "mag": 4.35,
-     "color": "#e1eaff",
-     "con": "Ori"
-    },
-    {
-     "x": 748.4,
-     "y": 237.4,
-     "mag": 4.36,
-     "color": "#ffebdb",
-     "con": "Tau"
-    },
-    {
-     "x": 157.5,
-     "y": 560.9,
-     "mag": 4.39,
-     "color": "#dae6ff",
-     "con": "Ori"
-    },
-    {
-     "x": 53.6,
-     "y": 250.7,
-     "mag": 4.39,
-     "color": "#fffaf4",
-     "con": "Ori"
-    },
-    {
-     "x": 1009.1,
-     "y": 25.3,
-     "mag": 4.47,
-     "color": "#ffdfc6",
-     "con": "Ari"
-    },
-    {
-     "x": 616.8,
-     "y": 409.5,
-     "mag": 4.48,
-     "color": "#eef2ff",
-     "con": "Tau"
-    },
-    {
-     "x": 86.5,
-     "y": 47.3,
-     "mag": 4.56,
-     "color": "#e0eaff",
-     "con": "Tau"
-    },
-    {
-     "x": 391.1,
-     "y": 246.8,
-     "mag": 4.62,
-     "color": "#e8eeff",
-     "con": "Tau"
-    },
-    {
-     "x": 1171.8,
-     "y": 219.3,
-     "mag": 4.63,
-     "color": "#e3ebff",
-     "con": "Ari"
-    },
-    {
-     "x": 430.4,
-     "y": 552.3,
-     "mag": 4.64,
-     "color": "#e5ecff",
-     "con": "Ori"
-    },
-    {
-     "x": 373.5,
-     "y": 410.1,
-     "mag": 4.65,
-     "color": "#dee8ff",
-     "con": "Ori"
-    },
-    {
-     "x": 569.3,
-     "y": 429.7,
-     "mag": 4.65,
-     "color": "#eef2ff",
-     "con": "Tau"
-    },
-    {
-     "x": 535.3,
-     "y": 401.1,
-     "mag": 4.67,
-     "color": "#e8eeff",
-     "con": "Tau"
-    },
-    {
-     "x": 615.2,
-     "y": 433.3,
-     "mag": 4.69,
-     "color": "#ffeddf",
-     "con": "Tau"
-    },
-    {
-     "x": 449.7,
-     "y": 443.3,
-     "mag": 4.71,
-     "color": "#ffdbbd",
-     "con": "Ori"
-    },
-    {
-     "x": 590.3,
-     "y": 394.4,
-     "mag": 4.78,
-     "color": "#e9efff",
-     "con": "Tau"
-    },
-    {
-     "x": 630.8,
-     "y": 361.6,
-     "mag": 4.8,
-     "color": "#e8eeff",
-     "con": "Tau"
-    },
-    {
-     "x": 49.5,
-     "y": 88.7,
-     "mag": 4.81,
-     "color": "#dde8ff",
-     "con": "Tau"
-    },
-    {
-     "x": 340.5,
-     "y": 403.5,
-     "mag": 4.81,
-     "color": "#f2f4ff",
-     "con": "Ori"
-    },
-    {
-     "x": 698.5,
-     "y": 577.5,
-     "mag": 4.84,
-     "color": "#fff3e9",
-     "con": "Tau"
-    },
-    {
-     "x": 132.0,
-     "y": 363.6,
-     "mag": 4.84,
-     "color": "#dbe7ff",
-     "con": "Tau"
-    },
-    {
-     "x": 1066.3,
-     "y": 240.9,
-     "mag": 4.87,
-     "color": "#e0eaff",
-     "con": "Ari"
-    },
-    {
-     "x": 236.8,
-     "y": 225.7,
-     "mag": 4.88,
-     "color": "#dbe6ff",
-     "con": "Tau"
-    },
-    {
-     "x": 104.6,
-     "y": 136.9,
-     "mag": 4.88,
-     "color": "#ffecdd",
-     "con": "Tau"
-    }
-   ]
-  },
-  {
-   "abbr": "UMi",
-   "name": "Ursa Minor",
-   "season": "Year-round",
-   "bonus": false,
-   "center": {
-    "ra_hours": 15.7633,
-    "dec_deg": 80.0188
-   },
-   "scale_px_per_deg": 27.98,
-   "field_mag_limit": 5.25,
-   "stars": [
-    {
-     "name": "Polaris",
-     "hip": 11767,
-     "x": 569.8,
-     "y": 45.0,
-     "mag": 1.97,
-     "color": "#fff8f2"
-    },
-    {
-     "name": "Yildun",
-     "hip": 85822,
-     "x": 533.3,
-     "y": 152.5,
-     "mag": 4.35,
-     "color": "#e2eaff"
-    },
-    {
-     "name": "ε UMi",
-     "hip": 82080,
-     "x": 518.7,
-     "y": 283.3,
-     "mag": 4.21,
-     "color": "#fff0e4"
-    },
-    {
-     "name": "ζ UMi",
-     "hip": 77055,
-     "x": 579.0,
-     "y": 409.6,
-     "mag": 4.29,
-     "color": "#e2ebff"
-    },
-    {
-     "name": "η UMi",
-     "hip": 79822,
-     "x": 521.8,
-     "y": 463.2,
-     "mag": 4.95,
-     "color": "#f9f8ff"
-    },
-    {
-     "name": "Pherkad",
-     "hip": 75097,
-     "x": 631.6,
-     "y": 575.0,
-     "mag": 3.0,
-     "color": "#e3ecff"
-    },
-    {
-     "name": "Kochab",
-     "hip": 72607,
-     "x": 681.3,
-     "y": 499.7,
-     "mag": 2.07,
-     "color": "#ffe1ca"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     3,
-     4
-    ],
-    [
-     4,
-     5
-    ],
-    [
-     5,
-     6
-    ],
-    [
-     6,
-     3
-    ]
-   ],
-   "quiz": [
-    0,
-    6
-   ],
-   "field": [
-    {
-     "x": 74.1,
-     "y": 468.1,
-     "mag": 3.07,
-     "color": "#ffeddf",
-     "con": "Dra",
-     "name": "Altais"
-    },
-    {
-     "x": 272.2,
-     "y": 449.1,
-     "mag": 3.55,
-     "color": "#fffdfb",
-     "con": "Dra"
-    },
-    {
-     "x": 1110.7,
-     "y": 334.5,
-     "mag": 3.82,
-     "color": "#ffdec4",
-     "con": "Dra",
-     "name": "Giausar"
-    },
-    {
-     "x": 83.1,
-     "y": 347.5,
-     "mag": 3.84,
-     "color": "#fff0e4",
-     "con": "Dra"
-    },
-    {
-     "x": 1003.8,
-     "y": 454.9,
-     "mag": 3.85,
-     "color": "#dce7ff",
-     "con": "Dra"
-    },
-    {
-     "x": 247.6,
-     "y": 481.3,
-     "mag": 4.22,
-     "color": "#dde7ff",
-     "con": "Dra"
-    },
-    {
-     "x": 709.8,
-     "y": 446.1,
-     "mag": 4.25,
-     "color": "#ffe2cb",
-     "con": "UMi"
-    },
-    {
-     "x": 824.8,
-     "y": 55.6,
-     "mag": 4.28,
-     "color": "#ffe1c9",
-     "con": "Dra"
-    },
-    {
-     "x": 258.1,
-     "y": 210.6,
-     "mag": 4.38,
-     "color": "#dfe9ff",
-     "con": "Cep"
-    },
-    {
-     "x": 202.6,
-     "y": 357.0,
-     "mag": 4.45,
-     "color": "#ffe6d3",
-     "con": "Dra"
-    },
-    {
-     "x": 1175.5,
-     "y": 35.1,
-     "mag": 4.54,
-     "color": "#fff3ea",
-     "con": "UMa"
-    },
-    {
-     "x": 26.4,
-     "y": 74.6,
-     "mag": 4.55,
-     "color": "#ffead9",
-     "con": "Cep"
-    },
-    {
-     "x": 334.0,
-     "y": 508.6,
-     "mag": 4.57,
-     "color": "#fefbff",
-     "con": "Dra",
-     "name": "Dziban"
-    },
-    {
-     "x": 10.9,
-     "y": 486.7,
-     "mag": 4.6,
-     "color": "#e2ebff",
-     "con": "Dra"
-    },
-    {
-     "x": 89.9,
-     "y": 390.4,
-     "mag": 4.67,
-     "color": "#fff3e9",
-     "con": "Dra",
-     "name": "Alsafi"
-    },
-    {
-     "x": 421.6,
-     "y": 16.7,
-     "mag": 4.7,
-     "color": "#ffe2cc",
-     "con": "Cep"
-    },
-    {
-     "x": 387.0,
-     "y": 12.1,
-     "mag": 4.77,
-     "color": "#ffe6d3",
-     "con": "Cep"
-    },
-    {
-     "x": 298.3,
-     "y": 601.1,
-     "mag": 4.77,
-     "color": "#fefbff",
-     "con": "Dra"
-    },
-    {
-     "x": 58.0,
-     "y": 9.8,
-     "mag": 4.79,
-     "color": "#ffefe2",
-     "con": "Cep"
-    },
-    {
-     "x": 718.9,
-     "y": 386.6,
-     "mag": 4.8,
-     "color": "#ffe3ce",
-     "con": "UMi"
-    },
-    {
-     "x": 188.1,
-     "y": 430.9,
-     "mag": 4.82,
-     "color": "#ffe9d7",
-     "con": "Dra"
-    },
-    {
-     "x": 128.0,
-     "y": 606.9,
-     "mag": 4.82,
-     "color": "#ffe8d6",
-     "con": "Dra",
-     "name": "Fafnir"
-    },
-    {
-     "x": 977.6,
-     "y": 154.2,
-     "mag": 4.86,
-     "color": "#ffeee1",
-     "con": "Dra"
-    },
-    {
-     "x": 996.5,
-     "y": 452.4,
-     "mag": 4.95,
-     "color": "#ffe5d0",
-     "con": "Dra"
-    },
-    {
-     "x": 598.5,
-     "y": 421.4,
-     "mag": 5.0,
-     "color": "#ffe0c6",
-     "con": "UMi"
-    },
-    {
-     "x": 1169.6,
-     "y": 218.9,
-     "mag": 5.01,
-     "color": "#ffe3cc",
-     "con": "UMa"
-    },
-    {
-     "x": 1022.9,
-     "y": 460.3,
-     "mag": 5.01,
-     "color": "#ffdec3",
-     "con": "Dra"
-    },
-    {
-     "x": 389.3,
-     "y": 382.4,
-     "mag": 5.02,
-     "color": "#fffcf9",
-     "con": "Dra"
-    },
-    {
-     "x": 639.5,
-     "y": 574.4,
-     "mag": 5.02,
-     "color": "#ffe3ce",
-     "con": "UMi"
-    },
-    {
-     "x": 83.6,
-     "y": 35.8,
-     "mag": 5.04,
-     "color": "#fffbff",
-     "con": "Cep"
-    },
-    {
-     "x": 649.2,
-     "y": 20.2,
-     "mag": 5.05,
-     "color": "#ffdec4",
-     "con": "Cep"
-    },
-    {
-     "x": 282.6,
-     "y": 308.1,
-     "mag": 5.11,
-     "color": "#f2f4ff",
-     "con": "Dra"
-    },
-    {
-     "x": 856.9,
-     "y": 276.7,
-     "mag": 5.14,
-     "color": "#f6f6ff",
-     "con": "Cam"
-    },
-    {
-     "x": 1097.7,
-     "y": 58.6,
-     "mag": 5.15,
-     "color": "#ffecdd",
-     "con": "UMa"
-    },
-    {
-     "x": 805.4,
-     "y": 601.7,
-     "mag": 5.18,
-     "color": "#ffdfc4",
-     "con": "UMi"
-    },
-    {
-     "x": 57.9,
-     "y": 71.4,
-     "mag": 5.18,
-     "color": "#ffebdb",
-     "con": "Cep"
-    },
-    {
-     "x": 167.8,
-     "y": 204.6,
-     "mag": 5.18,
-     "color": "#e5edff",
-     "con": "Dra"
-    },
-    {
-     "x": 1104.8,
-     "y": 345.2,
-     "mag": 5.19,
-     "color": "#ffede0",
-     "con": "Dra"
-    },
-    {
-     "x": 1051.6,
-     "y": 590.3,
-     "mag": 5.23,
-     "color": "#f1f4ff",
-     "con": "Dra",
-     "name": "Taiyi"
-    },
-    {
-     "x": 259.5,
-     "y": 387.0,
-     "mag": 5.25,
-     "color": "#ffeee1",
-     "con": "Dra"
-    },
-    {
-     "x": 784.0,
-     "y": 107.4,
-     "mag": 5.25,
-     "color": "#faf9ff",
-     "con": "Cam"
-    }
-   ]
-  },
-  {
-   "abbr": "And",
-   "name": "Andromeda",
-   "season": "Autumn",
-   "bonus": true,
-   "center": {
-    "ra_hours": 0.9366,
-    "dec_deg": 36.5622
-   },
-   "scale_px_per_deg": 30.0,
-   "field_mag_limit": 5.45,
-   "stars": [
-    {
-     "name": "Alpheratz",
-     "hip": 677,
-     "x": 950.2,
-     "y": 520.6,
-     "mag": 2.07,
-     "color": "#dfe9ff"
-    },
-    {
-     "name": "δ And",
-     "hip": 3092,
-     "x": 740.8,
-     "y": 481.0,
-     "mag": 3.27,
-     "color": "#ffe6d2"
-    },
-    {
-     "name": "Mirach",
-     "hip": 5447,
-     "x": 549.0,
-     "y": 338.3,
-     "mag": 2.07,
-     "color": "#ffdfc5"
-    },
-    {
-     "name": "Almach",
-     "hip": 9640,
-     "x": 249.8,
-     "y": 99.4,
-     "mag": 2.1,
-     "color": "#ffe3ce"
-    },
-    {
-     "name": "μ And",
-     "hip": 4436,
-     "x": 628.3,
-     "y": 253.3,
-     "mag": 3.86,
-     "color": "#e7eeff"
-    },
-    {
-     "name": "ν And",
-     "hip": 3881,
-     "x": 667.7,
-     "y": 175.4,
-     "mag": 4.53,
-     "color": "#dbe6ff"
-    }
-   ],
-   "links": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     3,
-     2
-    ],
-    [
-     2,
-     4
-    ],
-    [
-     4,
-     5
-    ]
-   ],
-   "quiz": [
-    0,
-    2
-   ],
-   "field": [
-    {
-     "x": 173.0,
-     "y": 316.3,
-     "mag": 3.0,
-     "color": "#e7eeff",
-     "con": "Tri"
-    },
-    {
-     "x": 253.4,
-     "y": 498.6,
-     "mag": 3.42,
-     "color": "#fffefb",
-     "con": "Tri",
-     "name": "Mothallah"
-    },
-    {
-     "x": 114.8,
-     "y": 341.5,
-     "mag": 4.03,
-     "color": "#e2eaff",
-     "con": "Tri"
-    },
-    {
-     "x": 401.3,
-     "y": 152.3,
-     "mag": 4.1,
-     "color": "#fffcf8",
-     "con": "And",
-     "name": "Titawin"
-    },
-    {
-     "x": 1047.5,
-     "y": 27.9,
-     "mag": 4.15,
-     "color": "#dee8ff",
-     "con": "And"
-    },
-    {
-     "x": 1067.3,
-     "y": 57.7,
-     "mag": 4.29,
-     "color": "#dde8ff",
-     "con": "And"
-    },
-    {
-     "x": 752.3,
-     "y": 394.0,
-     "mag": 4.34,
-     "color": "#dbe7ff",
-     "con": "And"
-    },
-    {
-     "x": 748.0,
-     "y": 528.0,
-     "mag": 4.34,
-     "color": "#fff0e5",
-     "con": "And"
-    },
-    {
-     "x": 860.0,
-     "y": 293.5,
-     "mag": 4.51,
-     "color": "#e3ebff",
-     "con": "And"
-    },
-    {
-     "x": 530.5,
-     "y": 504.8,
-     "mag": 4.51,
-     "color": "#ffeada",
-     "con": "Psc"
-    },
-    {
-     "x": 861.6,
-     "y": 235.6,
-     "mag": 4.61,
-     "color": "#e3ecff",
-     "con": "And"
-    },
-    {
-     "x": 474.0,
-     "y": 589.2,
-     "mag": 4.74,
-     "color": "#e2ebff",
-     "con": "Psc"
-    },
-    {
-     "x": 196.8,
-     "y": 230.1,
-     "mag": 4.78,
-     "color": "#e6edff",
-     "con": "And"
-    },
-    {
-     "x": 463.5,
-     "y": 35.7,
-     "mag": 4.83,
-     "color": "#fcfaff",
-     "con": "And"
-    },
-    {
-     "x": 119.1,
-     "y": 330.2,
-     "mag": 4.84,
-     "color": "#fff9f4",
-     "con": "Tri"
-    },
-    {
-     "x": 207.9,
-     "y": 29.4,
-     "mag": 4.84,
-     "color": "#ffe1c9",
-     "con": "And"
-    },
-    {
-     "x": 492.3,
-     "y": 34.5,
-     "mag": 4.87,
-     "color": "#ffebdb",
-     "con": "And",
-     "name": "Adhil"
-    },
-    {
-     "x": 1116.3,
-     "y": 490.6,
-     "mag": 4.93,
-     "color": "#ffefe2",
-     "con": "Peg"
-    },
-    {
-     "x": 125.1,
-     "y": 456.9,
-     "mag": 4.94,
-     "color": "#fff4ea",
-     "con": "Tri"
-    },
-    {
-     "x": 377.2,
-     "y": 112.0,
-     "mag": 4.96,
-     "color": "#fff9f3",
-     "con": "And"
-    },
-    {
-     "x": 376.8,
-     "y": 174.7,
-     "mag": 4.96,
-     "color": "#dee8ff",
-     "con": "And"
-    },
-    {
-     "x": 1173.1,
-     "y": 417.7,
-     "mag": 4.97,
-     "color": "#ffe3cd",
-     "con": "Peg"
-    },
-    {
-     "x": 118.5,
-     "y": 597.1,
-     "mag": 4.98,
-     "color": "#f4f5ff",
-     "con": "Ari"
-    },
-    {
-     "x": 397.0,
-     "y": 59.7,
-     "mag": 5.01,
-     "color": "#fff0e4",
-     "con": "And"
-    },
-    {
-     "x": 567.2,
-     "y": 87.7,
-     "mag": 5.04,
-     "color": "#e6edff",
-     "con": "And"
-    },
-    {
-     "x": 736.6,
-     "y": 69.0,
-     "mag": 5.14,
-     "color": "#ffdfc5",
-     "con": "And"
-    },
-    {
-     "x": 34.1,
-     "y": 249.1,
-     "mag": 5.15,
-     "color": "#ffe1c9",
-     "con": "Tri"
-    },
-    {
-     "x": 535.6,
-     "y": 464.4,
-     "mag": 5.15,
-     "color": "#eef2ff",
-     "con": "Psc"
-    },
-    {
-     "x": 839.7,
-     "y": 259.5,
-     "mag": 5.16,
-     "color": "#fffcff",
-     "con": "And"
-    },
-    {
-     "x": 783.1,
-     "y": 68.5,
-     "mag": 5.18,
-     "color": "#e3ebff",
-     "con": "And"
-    },
-    {
-     "x": 802.9,
-     "y": 511.9,
-     "mag": 5.2,
-     "color": "#eff2ff",
-     "con": "And"
-    },
-    {
-     "x": 1135.4,
-     "y": 171.4,
-     "mag": 5.22,
-     "color": "#ffecdd",
-     "con": "And",
-     "name": "Veritate"
-    },
-    {
-     "x": 465.7,
-     "y": 543.3,
-     "mag": 5.23,
-     "color": "#ffe3cc",
-     "con": "Psc"
-    },
-    {
-     "x": 120.7,
-     "y": 358.2,
-     "mag": 5.25,
-     "color": "#e1eaff",
-     "con": "Tri"
-    },
-    {
-     "x": 9.1,
-     "y": 456.2,
-     "mag": 5.29,
-     "color": "#f2f4ff",
-     "con": "Tri"
-    },
-    {
-     "x": 67.6,
-     "y": 500.8,
-     "mag": 5.29,
-     "color": "#e2ebff",
-     "con": "Tri"
-    },
-    {
-     "x": 719.0,
-     "y": 222.7,
-     "mag": 5.3,
-     "color": "#fff0e4",
-     "con": "And"
-    },
-    {
-     "x": 303.4,
-     "y": 159.4,
-     "mag": 5.42,
-     "color": "#ffe5d0",
-     "con": "And"
-    },
-    {
-     "x": 620.7,
-     "y": 539.9,
-     "mag": 5.44,
-     "color": "#ffebdb",
-     "con": "Psc"
-    },
-    {
-     "x": 746.9,
-     "y": 343.6,
-     "mag": 5.45,
-     "color": "#fff0e4",
-     "con": "And"
-    }
-   ]
-  }
- ]
+  ]
 }
