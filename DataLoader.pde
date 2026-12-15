@@ -1,6 +1,7 @@
 // DataLoader.pde — reads data/constellations.json and turns it into Constellation objects
-// Caluclated by python file using 
+// Caluclated by python file using build_constellations.py (on github) into a reliable .json format
 // Does not calculate the links between stars; 
+
 class DataLoader {
 
   ArrayList<Constellation> loadAll(String file) {
