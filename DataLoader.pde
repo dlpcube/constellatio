@@ -15,9 +15,10 @@ class DataLoader {
       JSONObject o = arr.getJSONObject(i);
       Constellation c = new Constellation(o.getString("name"), o.getString("season"));
       JSONArray paras = infoFile.getJSONArray(c.name);
-      if (paras != null) for (int k = 0; k < paras.size(); k++) c.info.add(paras.getString(k));
-      c.isBonus = o.getBoolean("bonus");
 
+      if (paras != null) for (int k = 0; k < paras.size(); k++) c.info.add(paras.getString(k));
+
+      c.isBonus = o.getBoolean("bonus");
       c.title   = o.getString("title", "");
       c.nycText = o.getJSONObject("nyc").getString("text", "");
 
@@ -42,6 +43,7 @@ class DataLoader {
       for (int j = 0; j < quiz.size(); j++) c.quizStars.add(c.stars.get(quiz.getInt(j)));
 
       // real background stars (replaces the random decoys)
+      
       JSONArray field = o.getJSONArray("field");
       for (int j = 0; j < field.size(); j++) {
         JSONObject f = field.getJSONObject(j);

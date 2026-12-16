@@ -1,3 +1,4 @@
+/* The Game Manager */
 class GameManager {
   final float PLAY_H = 620;
   int infoPage = 0;
