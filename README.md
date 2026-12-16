@@ -1,3 +1,7 @@
+## How to run
+
+Open folder in Processing and run Constellatio.pde
+
 ## UML Diagram
 
 ```mermaid
